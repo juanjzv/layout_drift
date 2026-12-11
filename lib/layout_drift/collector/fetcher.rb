@@ -240,11 +240,9 @@ module LayoutDrift
 
       def body_of(response)
         length = response['content-length']
-        return discard(response) if length && length.to_i > Fetcher::BODY_CAP
+        return :too_large if length && length.to_i > Fetcher::BODY_CAP
 
         read_chunks(response)
-      rescue IOError
-        cached_body(response)
       end
 
       def read_chunks(response)
@@ -252,25 +250,11 @@ module LayoutDrift
         chunks = []
         response.read_body do |chunk|
           size += chunk.bytesize
-          return discard(response) if size > Fetcher::BODY_CAP
+          return :too_large if size > Fetcher::BODY_CAP
 
           chunks << chunk
         end
         chunks.join
-      end
-
-      def cached_body(response)
-        text = response.body.to_s
-        text.bytesize > Fetcher::BODY_CAP ? :too_large : text
-      end
-
-      def discard(response)
-        # Net::HTTP reads the rest of the body after the request block unless @read is set.
-        socket = response.instance_variable_get(:@socket)
-        response.instance_variable_set(:@read, true)
-        response.body = nil
-        socket.close if socket.respond_to?(:close)
-        :too_large
       end
     end
   end
