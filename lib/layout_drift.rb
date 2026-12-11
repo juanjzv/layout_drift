@@ -7,6 +7,7 @@ require_relative 'layout_drift/selector'
 require_relative 'layout_drift/selector_set'
 require_relative 'layout_drift/signature'
 require_relative 'layout_drift/snapshot'
+require_relative 'layout_drift/detector'
 
 module LayoutDrift
   class Error < StandardError; end
