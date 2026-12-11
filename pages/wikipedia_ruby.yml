@@ -1,0 +1,15 @@
+name: wikipedia_ruby
+url: https://en.wikipedia.org/wiki/Ruby_(programming_language)
+selectors:
+  title:
+    css: "h1#firstHeading"
+  site_sub:
+    css: "#siteSub"
+  infobox:
+    css: "table.infobox"
+  lead:
+    css: "#mw-content-text p"
+  section_headings:
+    xpath: "//div[@id='mw-content-text']//div[contains(@class,'mw-heading')]/h2"
+  toc:
+    css: "#vector-toc"

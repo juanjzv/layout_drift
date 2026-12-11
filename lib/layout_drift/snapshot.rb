@@ -23,6 +23,11 @@ module LayoutDrift
     field :captured_at, type: Time
     field :html, type: String
     field :signature, type: Hash
+    field :page, type: String
+    field :selector_results, type: Array
+    field :verdict, type: String
+
+    index({ url: 1, captured_at: -1 })
 
     # @param url [String]
     # @param html [String]

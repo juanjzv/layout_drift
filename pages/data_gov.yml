@@ -1,0 +1,13 @@
+name: data_gov
+url: https://data.gov/
+selectors:
+  hero:
+    css: "#main-content h1"
+  search:
+    css: "#search-field"
+  banner:
+    css: "#gov-banner"
+  nav:
+    css: "#menu-navigation a"
+  datasets_chart:
+    css: "#datagov-bar-chart-datasets"
