@@ -13,10 +13,12 @@ Gem::Specification.new do |spec|
   spec.metadata['rubygems_mfa_required'] = 'true'
   spec.files = IO.popen(%w[git ls-files -z], chdir: __dir__, &:read).split("\x0").reject do |file|
     file == File.basename(__FILE__) ||
-      file.start_with?(*%w[spec/ test/ features/ .git .github Gemfile bin/])
+      file.start_with?(*%w[spec/ test/ features/ script/ .git .github Gemfile bin/])
   end
   spec.require_paths = ['lib']
   spec.add_dependency 'mongoid', '~> 9.0'
+  spec.add_dependency 'nokogiri', '~> 1.16'
+  spec.add_dependency 'nokolexbor', '~> 0.8.0'
   spec.add_development_dependency 'rake'
   spec.add_development_dependency 'rspec'
   spec.add_development_dependency 'rubocop'
