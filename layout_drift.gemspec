@@ -15,6 +15,8 @@ Gem::Specification.new do |spec|
     file == File.basename(__FILE__) ||
       file.start_with?(*%w[spec/ test/ features/ script/ .git .github Gemfile bin/])
   end
+  spec.bindir = 'exe'
+  spec.executables = ['layout_drift']
   spec.require_paths = ['lib']
   spec.add_dependency 'mongoid', '~> 9.0'
   spec.add_dependency 'nokogiri', '~> 1.16'
