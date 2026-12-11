@@ -158,6 +158,6 @@ RSpec.describe LayoutDrift::Collector::Run, :mongo do
     collect_output
 
     expect(collect_output).to eq([1, ['aaa_string: failed (LayoutDrift::Error: xpath must return nodes: string(//h1))',
-                                      'bbb_good: stored (baseline)', 'stored 1, skipped 0, failed 1']])
+                                      'bbb_good: stored (layout unchanged)', 'stored 1, skipped 0, failed 1']])
   end
 end
