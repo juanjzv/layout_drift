@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 module LayoutDrift
-  # Scheduled fetches of public pages.
+  # Fetches public pages and stores layout snapshots.
   module Collector
     # Allow and disallow rules read from a robots.txt body.
     class Robots

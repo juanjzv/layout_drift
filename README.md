@@ -84,7 +84,7 @@ A snapshot stores the raw HTML, the signature, the page name, and a verdict. The
 
 `pages/` has seven pages. They are the Wikipedia main page, the Wikipedia Ruby article, Hacker News, GitHub trending, data.gov, RubyGems, and rubyonrails.org.
 
-The fetcher loads `robots.txt` once per host. Its user agent is `layout_drift-collector/<version> (+https://github.com/juanjzv/layout_drift)`. It waits at least 3 seconds between requests to one host, or that host's Crawl-delay when the delay is longer. It retries HTTP 429 and 5xx up to 3 times. A Retry-After value in seconds is capped at 60.
+The fetcher reads `robots.txt` once per host and skips a path that file disallows. Its user agent is `layout_drift-collector/<version> (+https://github.com/juanjzv/layout_drift)`. It waits at least 3 seconds between requests to one host, or that host's Crawl-delay when the delay is longer. It retries HTTP 429 and 5xx up to 3 times. A numeric Retry-After sets that wait, and the wait is never longer than 60 seconds.
 
 `.github/workflows/collect.yml` runs `layout_drift collect pages` every 6 hours when the repository secret `MONGODB_URI` is set.
 
