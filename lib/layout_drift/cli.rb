@@ -6,8 +6,8 @@ module LayoutDrift
   #
   # The `layout_drift` executable calls {.run} and exits with that status.
   # For `check`: exit 0 when every selector is ok, 1 when a selector broke.
-  # For `collect`: exit 0 when at least one page was stored, 1 when none was
-  # stored or MongoDB was unreachable. Exit 2 when the arguments, the files or
+  # For `collect`: exit 0 when at least one page was stored and none failed,
+  # 1 when a page failed, none was stored, or MongoDB was unreachable. Exit 2 when the arguments, the files or
   # `MONGODB_URI` are wrong.
   #
   # @example Check two saved pages
