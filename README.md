@@ -72,6 +72,22 @@ ids removed
 depth +5
 ```
 
+## Collector
+
+Fetch the pages in `pages/` and store each snapshot in MongoDB.
+
+	bundle exec layout_drift collect PAGES_DIR
+
+`MONGODB_URI` must be a `mongodb` or `mongodb+srv` URI with a database name. The command never prints the URI. A missing URI, a blank URI, or a URI with no database name exits 2.
+
+A snapshot stores the raw HTML, the signature, the page name, and a verdict. The first snapshot for a URL has verdict `baseline`. Each later snapshot stores selector results for the change since the previous HTML.
+
+`pages/` has seven pages. They are the Wikipedia main page, the Wikipedia Ruby article, Hacker News, GitHub trending, data.gov, RubyGems, and rubyonrails.org.
+
+The fetcher loads `robots.txt` once per host. Its user agent is `layout_drift-collector/<version> (+https://github.com/juanjzv/layout_drift)`. It waits at least 3 seconds between requests to one host, or that host's Crawl-delay when the delay is longer. It retries HTTP 429 and 5xx up to 3 times. A Retry-After value in seconds is capped at 60.
+
+`.github/workflows/collect.yml` runs `layout_drift collect pages` every 6 hours when the repository secret `MONGODB_URI` is set.
+
 ## Installation
 
 Add this line to your Gemfile.
