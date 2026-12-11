@@ -1,0 +1,6 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+require 'layout_drift'
+
+exit LayoutDrift::CLI.run(ARGV)

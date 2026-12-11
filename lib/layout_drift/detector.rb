@@ -1,0 +1,115 @@
+# frozen_string_literal: true
+
+module LayoutDrift
+  SelectorResult = Struct.new(
+    :name, :status, :baseline_count, :new_count,
+    keyword_init: true
+  )
+
+  # Page structure and selector results for one comparison.
+  class Report
+    attr_reader :results, :diff
+
+    def initialize(results, diff)
+      @results = results
+      @diff = diff
+    end
+
+    def page_changed?
+      !diff.empty?
+    end
+
+    def broken
+      results.reject { |result| result.status == 'ok' }
+    end
+
+    def verdict
+      count = broken.length
+      label = count == 1 ? 'selector' : 'selectors'
+      return 'layout unchanged' if !page_changed? && count.zero?
+      return 'page changed, selectors still match' if page_changed? && count.zero?
+      return "page changed, #{count} #{label} broke" if page_changed?
+
+      "layout unchanged, #{count} #{label} broke"
+    end
+  end
+
+  # Compares a baseline page with a new page for one selector set.
+  class Detector
+    def initialize(selector_set)
+      @selector_set = selector_set
+    end
+
+    def compare(baseline_html, new_html)
+      baseline = Nokolexbor::HTML(baseline_html)
+      current = Nokolexbor::HTML(new_html)
+      results = @selector_set.selectors.map { |selector| evaluate(selector, baseline, current) }
+      Report.new(results, Signature.diff(Signature.compute(baseline_html), Signature.compute(new_html)))
+    end
+
+    def evaluate(selector, baseline, current)
+      before_nodes = nodes(baseline, selector)
+      after_nodes = nodes(current, selector)
+      status = classify(before_nodes.length, after_nodes.length, texts(before_nodes) == texts(after_nodes))
+      SelectorResult.new(
+        name: selector.name,
+        status: status,
+        baseline_count: before_nodes.length,
+        new_count: after_nodes.length
+      )
+    end
+    private :evaluate
+
+    def nodes(document, selector)
+      case selector.kind
+      when 'css' then document.css(selector.query)
+      when 'xpath' then xpath_nodes(document, selector.query)
+      else raise Error, "unknown selector kind #{selector.kind}"
+      end
+    end
+    private :nodes
+
+    # Nokolexbor 0.8 evaluates node-set XPath on the Wikipedia fixtures.
+    # //h2, predicates, attributes, unions, and following-sibling matched
+    # Nokogiri's counts. string() aborts the process, so this method does
+    # not retry a query with Nokogiri. count() and boolean() are rejected
+    # because a selector needs nodes. A string result aborts the process, so a
+    # top-level call to one of these functions is rejected before it runs.
+
+    STRING_FUNCTIONS = %w[
+      string concat substring substring-before substring-after normalize-space
+      translate name local-name namespace-uri
+    ].freeze
+
+    def xpath_nodes(document, query)
+      reject_string_xpath(query)
+      result = document.xpath(query)
+      return result if result.is_a?(Nokolexbor::NodeSet)
+
+      raise Error, 'xpath must return nodes'
+    end
+
+    def reject_string_xpath(query)
+      expression = query.strip
+      expression = expression[1..-2].strip while expression.start_with?('(') && expression.end_with?(')')
+      return unless expression.match?(/\A(#{STRING_FUNCTIONS.join('|')})\s*\(/)
+
+      raise Error, "xpath must return nodes: #{query}"
+    end
+    private :xpath_nodes, :reject_string_xpath
+
+    def texts(nodes)
+      nodes.map { |node| node.text.to_s.gsub(/\s+/, ' ').strip }
+    end
+    private :texts
+
+    def classify(baseline_count, new_count, same_text)
+      return 'missing' if baseline_count.zero? || new_count.zero?
+      return 'count_changed' if baseline_count != new_count
+      return 'content_changed' unless same_text
+
+      'ok'
+    end
+    private :classify
+  end
+end

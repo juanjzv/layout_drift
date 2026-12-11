@@ -15,8 +15,11 @@ Gem::Specification.new do |spec|
     file == File.basename(__FILE__) ||
       file.start_with?(*%w[spec/ test/ features/ .git .github Gemfile bin/])
   end
+  spec.bindir = 'exe'
+  spec.executables = ['layout_drift']
   spec.require_paths = ['lib']
   spec.add_dependency 'mongoid', '~> 9.0'
+  spec.add_dependency 'nokolexbor', '~> 0.8.0'
   spec.add_development_dependency 'rake'
   spec.add_development_dependency 'rspec'
   spec.add_development_dependency 'rubocop'
