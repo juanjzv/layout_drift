@@ -36,15 +36,20 @@ module LayoutDrift
 
   # Compares a baseline page with a new page for one selector set.
   class Detector
-    def initialize(selector_set)
+    def initialize(selector_set, parser: :nokolexbor)
+      Parsers.fetch(parser)
       @selector_set = selector_set
+      @parser = parser
     end
 
     def compare(baseline_html, new_html)
-      baseline = Nokolexbor::HTML(baseline_html)
-      current = Nokolexbor::HTML(new_html)
+      baseline = Parsers.document(baseline_html, @parser)
+      current = Parsers.document(new_html, @parser)
       results = @selector_set.selectors.map { |selector| evaluate(selector, baseline, current) }
-      Report.new(results, Signature.diff(Signature.compute(baseline_html), Signature.compute(new_html)))
+      Report.new(results, Signature.diff(
+                            Signature.compute(baseline_html, parser: @parser),
+                            Signature.compute(new_html, parser: @parser)
+                          ))
     end
 
     def evaluate(selector, baseline, current)
@@ -85,6 +90,7 @@ module LayoutDrift
       reject_string_xpath(query)
       result = document.xpath(query)
       return result if result.is_a?(Nokolexbor::NodeSet)
+      return result if defined?(Nokogiri::XML::NodeSet) && result.is_a?(Nokogiri::XML::NodeSet)
 
       raise Error, 'xpath must return nodes'
     end

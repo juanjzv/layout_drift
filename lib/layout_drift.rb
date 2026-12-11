@@ -3,6 +3,7 @@
 require 'mongoid'
 require 'nokolexbor'
 require_relative 'layout_drift/version'
+require_relative 'layout_drift/parsers'
 require_relative 'layout_drift/selector'
 require_relative 'layout_drift/selector_set'
 require_relative 'layout_drift/signature'

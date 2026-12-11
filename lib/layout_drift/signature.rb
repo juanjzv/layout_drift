@@ -5,11 +5,11 @@ module LayoutDrift
   module Signature
     module_function
 
-    def compute(html)
+    def compute(html, parser: :nokolexbor)
       tags = {}
       ids = []
       depth = 0
-      each_element(Nokolexbor::HTML(html), 0) do |element, level|
+      each_element(Parsers.document(html, parser), 0) do |element, level|
         tags[element.name] = tags.fetch(element.name, 0) + 1
         id = element['id']
         ids << id unless id.nil? || id.empty?
