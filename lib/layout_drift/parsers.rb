@@ -1,29 +1,17 @@
 # frozen_string_literal: true
 
+require 'nokogiri'
+
 module LayoutDrift
   # Parses an HTML string with `:nokolexbor` or `:nokogiri`.
   # @api private
   module Parsers
-    # Parse callables keyed by parser name.
+    # Parser names accepted by {document}.
     # @api private
-    # @return [Hash{Symbol => Proc}]
-    CALLS = {
-      nokolexbor: ->(html) { Nokolexbor::HTML(html) },
-      nokogiri: ->(html) { parse_nokogiri(html) }
-    }.freeze
+    # @return [Array<Symbol>]
+    NAMES = %i[nokolexbor nokogiri].freeze
 
     module_function
-
-    # @param parser [Symbol]
-    # @return [Proc]
-    # @raise [LayoutDrift::Error] if `parser` is not a known name
-    # @api private
-    def fetch(parser)
-      call = CALLS[parser]
-      raise Error, "unknown parser #{parser.inspect}" unless call
-
-      call
-    end
 
     # @param html [String]
     # @param parser [Symbol] `:nokolexbor` or `:nokogiri`
@@ -31,13 +19,11 @@ module LayoutDrift
     # @raise [LayoutDrift::Error] if `parser` is not a known name
     # @api private
     def document(html, parser)
-      fetch(parser).call(html)
+      case parser
+      when :nokolexbor then Nokolexbor::HTML(html)
+      when :nokogiri then Nokogiri::HTML5(html)
+      else raise Error, "unknown parser #{parser.inspect}"
+      end
     end
-
-    def parse_nokogiri(html)
-      require 'nokogiri'
-      Nokogiri::HTML5(html)
-    end
-    private_class_method :parse_nokogiri
   end
 end

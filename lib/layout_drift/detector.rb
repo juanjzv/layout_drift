@@ -66,7 +66,8 @@ module LayoutDrift
     # @param parser [Symbol] `:nokolexbor` (default) or `:nokogiri`
     # @raise [LayoutDrift::Error] if `parser` is not a known name
     def initialize(selector_set, parser: :nokolexbor)
-      Parsers.fetch(parser)
+      raise Error, "unknown parser #{parser.inspect}" unless Parsers::NAMES.include?(parser)
+
       @selector_set = selector_set
       @parser = parser
     end
@@ -125,7 +126,7 @@ module LayoutDrift
       reject_string_xpath(query)
       result = document.xpath(query)
       return result if result.is_a?(Nokolexbor::NodeSet)
-      return result if defined?(Nokogiri::XML::NodeSet) && result.is_a?(Nokogiri::XML::NodeSet)
+      return result if result.is_a?(Nokogiri::XML::NodeSet)
 
       raise Error, 'xpath must return nodes'
     end
