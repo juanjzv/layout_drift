@@ -133,8 +133,8 @@ RSpec.describe LayoutDrift::Collector::Run, :mongo do
     down_page('down', 'down.test')
     add_page('fine', 'fine.test')
 
-    stored = LayoutDrift::Snapshot.where(page: 'fine').exists?
-    result = collect_output.then { |status, lines| [status, lines.last, stored] }
+    status, lines = collect_output
+    result = [status, lines.last, LayoutDrift::Snapshot.where(page: 'fine').exists?]
 
     expect(result).to eq([1, 'stored 1, skipped 0, failed 1', true])
   end
@@ -155,7 +155,7 @@ RSpec.describe LayoutDrift::Collector::Run, :mongo do
   it 'fails a page whose XPath returns a string instead of crashing' do
     add_page('aaa_string', 'str.test', kind: 'xpath', query: 'string(//h1)')
     add_page('bbb_good', 'good.test')
-    collect
+    collect_output
 
     expect(collect_output).to eq([1, ['aaa_string: failed (LayoutDrift::Error: xpath must return nodes: string(//h1))',
                                       'bbb_good: stored (baseline)', 'stored 1, skipped 0, failed 1']])
