@@ -11,6 +11,14 @@ module LayoutDrift
       # is about a week of history and stays small enough for an Atlas M0 512 MB cluster.
       RETAIN = 30
 
+      # Fetches every page in a directory and stores a snapshot for each page
+      # that was fetched.
+      #
+      # @param pages_dir [String] directory of page YAML files
+      # @param sleeper [#call] called with the seconds to wait
+      # @param output [#puts] receives one line per page and a summary
+      # @param fetcher [Fetcher, nil] replaces the default fetcher
+      # @return [Integer] 0 when a page was stored, 1 when none was or MongoDB was unreachable
       def self.call(pages_dir, sleeper:, output: $stdout, fetcher: nil)
         new(pages_dir, sleeper:, output:, fetcher:).call
       rescue Mongo::Error
@@ -26,6 +34,7 @@ module LayoutDrift
         @counts = { stored: 0, skipped: 0, failed: 0 }
       end
 
+      # @return [Integer] 0 when a page was stored, otherwise 1
       def call
         @pages.each { |page| collect(page) }
         @output.puts("stored #{@counts[:stored]}, skipped #{@counts[:skipped]}, failed #{@counts[:failed]}")

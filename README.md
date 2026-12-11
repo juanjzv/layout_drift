@@ -86,7 +86,7 @@ A snapshot stores the raw HTML, the signature, the page name, and a verdict. The
 
 The fetcher reads `robots.txt` once per host and skips a path that file disallows. Its user agent is `layout_drift-collector/<version> (+https://github.com/juanjzv/layout_drift)`. It waits at least 3 seconds between requests to one host, or that host's Crawl-delay when the delay is longer. It retries HTTP 429 and 5xx up to 3 times. A numeric Retry-After sets that wait, and the wait is never longer than 60 seconds.
 
-`.github/workflows/collect.yml` runs `layout_drift collect pages` every 6 hours when the repository secret `MONGODB_URI` is set.
+`.github/workflows/collect.yml` runs `layout_drift collect pages` every 6 hours. It reads the repository secret `MONGODB_URI`, and the run fails until that secret is set. A redirect is followed only to an https URL, and each redirect target is checked against its `robots.txt` first.
 
 ## Installation
 

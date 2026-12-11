@@ -75,6 +75,13 @@ RSpec.describe LayoutDrift::Collector::Robots do
     expect(paths.map { |path| allowed?(body, path) }).to eq([false, true])
   end
 
+  it 'keeps a group open across blank lines' do
+    body = "User-agent: *\n\nDisallow: /x\n\n\nDisallow: /y\n"
+    paths = ['/x', '/y', '/z']
+
+    expect(paths.map { |path| allowed?(body, path) }).to eq([false, false, true])
+  end
+
   it 'strips comments without treating them as blank lines' do
     body = "User-agent: *\n# note\nDisallow: /secret # tail\n"
     paths = ['/secret', '/other']

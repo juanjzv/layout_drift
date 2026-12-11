@@ -13,8 +13,11 @@ module LayoutDrift
   # @example Check two saved pages
   #   LayoutDrift::CLI.run(%w[check baseline.html new.html selectors.yml])
   class CLI
+    # Usage line for `check`.
     CHECK_USAGE = 'usage: layout_drift check BASELINE_FILE NEW_FILE SELECTORS_FILE'
+    # Usage line for `collect`.
     COLLECT_USAGE = 'usage: layout_drift collect PAGES_DIR'
+    # Message for a missing `MONGODB_URI` or one with no database name.
     URI_MESSAGE = 'MONGODB_URI is missing or has no database name'
 
     # @param argv [Array<String>] command name and arguments

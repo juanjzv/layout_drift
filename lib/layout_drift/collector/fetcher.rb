@@ -32,7 +32,7 @@ module LayoutDrift
         return stop(mode, 'too many redirects') if left.zero?
 
         nxt = join_uri(uri, location)
-        return stop(mode, "HTTP #{code}") unless nxt.is_a?(URI::HTTP)
+        return stop(mode, "HTTP #{code}") unless nxt.is_a?(URI::HTTPS)
 
         visit(nxt, mode, left - 1)
       end
@@ -113,21 +113,44 @@ module LayoutDrift
     class Fetcher
       include FetchFlow
 
+      # The result of one fetch.
+      #
+      # `kind` is `:html`, `:skipped` or `:failed`. `html` is set for `:html`
+      # and `reason` for the other two.
+      #
+      # @!attribute kind
+      #   @return [Symbol]
+      # @!attribute html
+      #   @return [String, nil]
+      # @!attribute reason
+      #   @return [String, nil]
       Outcome = Struct.new(:kind, :html, :reason, keyword_init: true)
+      # User agent sent with every request.
       USER_AGENT = "layout_drift-collector/#{LayoutDrift::VERSION} (+https://github.com/juanjzv/layout_drift)".freeze
+      # Largest response body in bytes. A larger body fails the fetch.
       BODY_CAP = 5 * 1024 * 1024
+      # Seconds to wait when opening a connection.
       OPEN_TIMEOUT = 10
+      # Seconds to wait for each read.
       READ_TIMEOUT = 20
+      # Fewest seconds between two requests to one host.
       MIN_GAP = 3
+      # Longest single wait in seconds, even when Retry-After asks for more.
       MAX_SLEEP = 60
+      # Requests made for one URL when the server answers 429 or 5xx.
       ATTEMPTS = 4
+      # Seconds to wait before each retry when Retry-After is absent.
       BACKOFF = [5, 15, 45].freeze
+      # Status codes treated as redirects.
       REDIRECT = [301, 302, 303, 307, 308].freeze
+      # Errors treated as a network failure.
       NETWORK = [
         Timeout::Error, SocketError, SystemCallError, IOError, EOFError,
         Net::ProtocolError, OpenSSL::SSL::SSLError, Zlib::Error
       ].freeze
 
+      # @param sleeper [#call] called with the seconds to wait
+      # @param clock [#call] returns a monotonic time in seconds
       def initialize(
         sleeper: ->(seconds) { sleep(seconds) },
         clock: -> { Process.clock_gettime(Process::CLOCK_MONOTONIC) }
@@ -139,6 +162,11 @@ module LayoutDrift
         @last = {}
       end
 
+      # Fetches a page after checking its robots.txt. A redirect is followed
+      # only to an https URL, up to 3 times, and each target is checked again.
+      #
+      # @param url [String]
+      # @return [Outcome]
       def fetch(url)
         visit(URI(url), :page, 3)
       rescue *NETWORK, URI::InvalidURIError
@@ -212,12 +240,23 @@ module LayoutDrift
     module Http
       module_function
 
+      # Requests one URL once.
+      #
+      # @param uri [URI::HTTPS]
+      # @param agent [String] the User-Agent header
+      # @return [Array] status code, body or `:too_large`, Location,
+      #   Content-Type and Retry-After
       def get(uri, agent)
         connection = Net::HTTP.new(uri.host, uri.port)
         configure(connection, uri)
         connection.start { read_response(connection, uri, agent) }
       end
 
+      # Sets TLS, timeouts and no automatic retry on a connection.
+      #
+      # @param connection [Net::HTTP]
+      # @param uri [URI::HTTPS]
+      # @return [void]
       def configure(connection, uri)
         connection.use_ssl = uri.scheme == 'https'
         connection.open_timeout = Fetcher::OPEN_TIMEOUT
@@ -225,12 +264,20 @@ module LayoutDrift
         connection.max_retries = 0
       end
 
+      # Sends the request and reads the first response.
+      #
+      # @param connection [Net::HTTP]
+      # @param uri [URI::HTTPS]
+      # @param agent [String]
+      # @return [Array] see {get}
       def read_response(connection, uri, agent)
         request = Net::HTTP::Get.new(uri)
         request['User-Agent'] = agent
         connection.request(request) { |response| return response_parts(response) }
       end
 
+      # @param response [Net::HTTPResponse]
+      # @return [Array] see {get}
       def response_parts(response)
         [
           response.code.to_i, body_of(response), response['location'],
@@ -238,6 +285,8 @@ module LayoutDrift
         ]
       end
 
+      # @param response [Net::HTTPResponse]
+      # @return [String, Symbol] the body, or `:too_large`
       def body_of(response)
         length = response['content-length']
         return :too_large if length && length.to_i > Fetcher::BODY_CAP
@@ -245,6 +294,10 @@ module LayoutDrift
         read_chunks(response)
       end
 
+      # Reads the body in chunks and stops once it passes the cap.
+      #
+      # @param response [Net::HTTPResponse]
+      # @return [String, Symbol] the body, or `:too_large`
       def read_chunks(response)
         size = 0
         chunks = []

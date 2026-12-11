@@ -132,6 +132,14 @@ RSpec.describe LayoutDrift::Collector::Fetcher do
     expect(observed).to eq([:skipped, 'robots.txt', 0, 1])
   end
 
+  it 'does not follow a redirect to plain http' do
+    state = prepare('a.test')
+    stub_redirect('https://a.test/start', 'http://b.test/land')
+    outcome = build_fetcher(state).fetch('https://a.test/start')
+
+    expect([outcome.kind, outcome.reason]).to eq([:failed, 'HTTP 302'])
+  end
+
   it 'follows an allowed redirect and returns the final HTML' do
     outcome = redirect_to('b.test', '/land')
 

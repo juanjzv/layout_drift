@@ -5,13 +5,21 @@ module LayoutDrift
   module Collector
     # Allow and disallow rules read from a robots.txt body.
     class Robots
+      # Reads the group for `token`, or the `*` group when there is none.
+      # A blank line does not end a group.
+      #
+      # @param body [String] robots.txt text
+      # @param token [String] the user agent name to match
+      # @return [Robots]
       def self.parse(body, token: 'layout_drift-collector')
         chosen = choose(group_records(body), token)
         new(chosen.flat_map { |group| group[:rules] }, crawl_delay_for(chosen))
       end
 
+      # @return [Robots] rules that allow every path
       def self.allow_all = new([], 0.0)
 
+      # @return [Robots] rules that disallow every path
       def self.disallow_all = new([{ allow: false, pattern: '*' }], 0.0)
 
       def initialize(rules, crawl_delay)
@@ -47,17 +55,10 @@ module LayoutDrift
       end
 
       def self.consume_line(groups, current, raw)
-        return close_group(groups, current) if raw.strip.empty?
-
         line = strip_comment(raw).strip
         return current if line.empty?
 
         take_directive(groups, current, line)
-      end
-
-      def self.close_group(groups, current)
-        groups << current if group_started?(current)
-        blank_group
       end
 
       def self.take_directive(groups, current, line)
@@ -119,7 +120,7 @@ module LayoutDrift
       private :glob_to_regex
 
       private_class_method :choose, :crawl_delay_for, :group_records, :consume_line,
-                           :close_group, :take_directive, :add_agent, :store_directive,
+                           :take_directive, :add_agent, :store_directive,
                            :store_delay, :split_directive, :strip_comment, :blank_group,
                            :group_started?, :rules_started?, :agent_match?
     end

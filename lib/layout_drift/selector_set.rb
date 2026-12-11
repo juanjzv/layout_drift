@@ -16,10 +16,16 @@ module LayoutDrift
 
     embeds_many :selectors, class_name: 'LayoutDrift::Selector'
 
+    # @param path [String] YAML file with `name` and `selectors`
+    # @return [SelectorSet]
+    # @raise [LayoutDrift::Error] when the file is not a valid selector set
     def self.from_file(path)
       from_hash(YAML.safe_load_file(path))
     end
 
+    # @param data [Hash] parsed YAML with `name` and `selectors`
+    # @return [SelectorSet]
+    # @raise [LayoutDrift::Error] when the data is not a valid selector set
     def self.from_hash(data)
       raise Error, 'selectors file must be a mapping' unless data.is_a?(Hash)
 
