@@ -11,6 +11,7 @@ require_relative 'layout_drift/snapshot'
 require_relative 'layout_drift/detector'
 require_relative 'layout_drift/plain_text'
 require_relative 'layout_drift/collector/robots'
+require_relative 'layout_drift/collector/fetcher'
 require_relative 'layout_drift/cli'
 
 # Detects when a page's layout changes and which CSS or XPath selectors broke.
