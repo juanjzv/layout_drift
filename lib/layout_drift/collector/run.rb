@@ -18,7 +18,8 @@ module LayoutDrift
       # @param sleeper [#call] called with the seconds to wait
       # @param output [#puts] receives one line per page and a summary
       # @param fetcher [Fetcher, nil] replaces the default fetcher
-      # @return [Integer] 0 when a page was stored, 1 when none was or MongoDB was unreachable
+      # @return [Integer] 0 when a page was stored and none failed, 1 when a page
+      #   failed, none was stored, or MongoDB was unreachable. Skipped pages do not fail the run.
       def self.call(pages_dir, sleeper:, output: $stdout, fetcher: nil)
         new(pages_dir, sleeper:, output:, fetcher:).call
       rescue Mongo::Error
@@ -34,22 +35,41 @@ module LayoutDrift
         @counts = { stored: 0, skipped: 0, failed: 0 }
       end
 
-      # @return [Integer] 0 when a page was stored, otherwise 1
+      # @return [Integer] 0 when a page was stored and none failed, otherwise 1
       def call
         @pages.each { |page| collect(page) }
         @output.puts("stored #{@counts[:stored]}, skipped #{@counts[:skipped]}, failed #{@counts[:failed]}")
-        @counts[:stored].positive? ? 0 : 1
+        @counts[:stored].positive? && @counts[:failed].zero? ? 0 : 1
       end
 
       private
 
+      # Errors that fail one page and leave the rest of the run alone. Mongo::Error
+      # is not listed: a database failure ends the run.
+      def page_errors
+        [
+          Error, Nokolexbor::XPath::SyntaxError, Nokolexbor::Lexbor::UnexpectedDataError,
+          Nokogiri::XML::XPath::SyntaxError, Nokogiri::SyntaxError
+        ]
+      end
+
       def collect(page)
+        store_or_record(page)
+      rescue *page_errors => e
+        record(page, :failed, "#{e.class}: #{e.message.to_s.lines.first.to_s.strip}")
+      end
+
+      def store_or_record(page)
         outcome = @fetcher.fetch(page.url)
         return store(page, outcome.html) if outcome.kind == :html
 
         bucket = outcome.kind == :skipped ? :skipped : :failed
+        record(page, bucket, outcome.reason)
+      end
+
+      def record(page, bucket, reason)
         @counts[bucket] += 1
-        @output.puts("#{page.name}: #{bucket} (#{outcome.reason})")
+        @output.puts("#{page.name}: #{bucket} (#{reason})")
       end
 
       def store(page, html)

@@ -81,4 +81,83 @@ RSpec.describe LayoutDrift::Collector::Run, :mongo do
 
     expect(keys).to include('url' => 1, 'captured_at' => -1)
   end
+
+  def write_named(name, host, kind, query)
+    File.write(File.join(dir, "#{name}.yml"), <<~YAML)
+      name: #{name}
+      url: https://#{host}/page
+      selectors:
+        target:
+          #{kind}: #{query.inspect}
+    YAML
+  end
+
+  def stub_named(host, body)
+    stub_request(:get, "https://#{host}/robots.txt").to_return(status: 404)
+    stub_request(:get, "https://#{host}/page").to_return(
+      status: 200, body: body, headers: { 'Content-Type' => 'text/html' }
+    )
+  end
+
+  def collect_output
+    out = StringIO.new
+    [described_class.call(dir, sleeper: ->(_) {}, output: out), out.string.lines.map(&:strip)]
+  end
+
+  def block_page(name, host)
+    write_named(name, host, 'css', 'h1')
+    stub_request(:get, "https://#{host}/robots.txt").to_return(status: 200, body: "User-agent: *\nDisallow: /\n")
+  end
+
+  def down_page(name, host)
+    write_named(name, host, 'css', 'h1')
+    stub_request(:get, "https://#{host}/robots.txt").to_return(status: 404)
+    stub_request(:get, "https://#{host}/page").to_return(status: 404)
+  end
+
+  def add_page(name, host, kind: 'css', query: 'h1', body: '<html><h1>ok</h1></html>')
+    write_named(name, host, kind, query)
+    stub_named(host, body)
+  end
+
+  it 'returns 0 when a page is skipped by robots.txt and another is stored' do
+    block_page('blocked', 'blocked.test')
+    add_page('fine', 'fine.test')
+
+    expect(collect_output).to eq(
+      [0, ['blocked: skipped (robots.txt)', 'fine: stored (baseline)', 'stored 1, skipped 1, failed 0']]
+    )
+  end
+
+  it 'returns 1 when a page fails and another is stored' do
+    down_page('down', 'down.test')
+    add_page('fine', 'fine.test')
+
+    stored = LayoutDrift::Snapshot.where(page: 'fine').exists?
+    result = collect_output.then { |status, lines| [status, lines.last, stored] }
+
+    expect(result).to eq([1, 'stored 1, skipped 0, failed 1', true])
+  end
+
+  def counts_by_page
+    %w[aaa_bad bbb_good].map { |name| LayoutDrift::Snapshot.where(page: name).count }
+  end
+
+  it 'fails only the page with a malformed XPath and stores the pages after it' do
+    add_page('aaa_bad', 'bad.test', kind: 'xpath', query: '//h2[', body: '<html><h2>a</h2></html>')
+    add_page('bbb_good', 'good.test')
+    collect
+    status, lines = collect_output
+
+    expect([status, lines.first.split.first(2), counts_by_page]).to eq([1, ['aaa_bad:', 'failed'], [1, 2]])
+  end
+
+  it 'fails a page whose XPath returns a string instead of crashing' do
+    add_page('aaa_string', 'str.test', kind: 'xpath', query: 'string(//h1)')
+    add_page('bbb_good', 'good.test')
+    collect
+
+    expect(collect_output).to eq([1, ['aaa_string: failed (LayoutDrift::Error: xpath must return nodes: string(//h1))',
+                                      'bbb_good: stored (baseline)', 'stored 1, skipped 0, failed 1']])
+  end
 end
