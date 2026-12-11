@@ -2,6 +2,20 @@
 
 module LayoutDrift
   # One captured page and the signature computed from its HTML.
+  #
+  # The signature uses the default parser, `:nokolexbor`.
+  #
+  # @example Capture a page
+  #   LayoutDrift::Snapshot.capture(url: 'https://example.test/ruby', html: '<h1>Ruby</h1>')
+  #
+  # @!attribute url
+  #   @return [String]
+  # @!attribute captured_at
+  #   @return [Time]
+  # @!attribute html
+  #   @return [String]
+  # @!attribute signature
+  #   @return [Hash]
   class Snapshot
     include Mongoid::Document
 
@@ -10,6 +24,10 @@ module LayoutDrift
     field :html, type: String
     field :signature, type: Hash
 
+    # @param url [String]
+    # @param html [String]
+    # @param captured_at [Time]
+    # @return [LayoutDrift::Snapshot]
     def self.capture(url:, html:, captured_at: Time.now)
       new(url: url, html: html, captured_at: captured_at, signature: Signature.compute(html))
     end

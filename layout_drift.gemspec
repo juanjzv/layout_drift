@@ -19,9 +19,11 @@ Gem::Specification.new do |spec|
   spec.executables = ['layout_drift']
   spec.require_paths = ['lib']
   spec.add_dependency 'mongoid', '~> 9.0'
+  spec.add_dependency 'nokogiri', '~> 1.16'
   spec.add_dependency 'nokolexbor', '~> 0.8.0'
   spec.add_development_dependency 'rake'
   spec.add_development_dependency 'rspec'
   spec.add_development_dependency 'rubocop'
   spec.add_development_dependency 'rubocop-rspec'
+  spec.add_development_dependency 'yard', '~> 0.9'
 end

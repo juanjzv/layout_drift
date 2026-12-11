@@ -5,14 +5,30 @@ require 'yaml'
 RSpec.describe LayoutDrift::Detector do
   # The HTML strings in the status examples are synthetic. They are not fixtures.
 
-  def report_for(selectors, baseline, current)
+  def report_for(selectors, baseline, current, parser: :nokolexbor)
     set = LayoutDrift::SelectorSet.new(name: 'synthetic')
     selectors.each { |name, kind, query| set.selectors.build(name: name, kind: kind, query: query) }
-    described_class.new(set).compare(baseline, current)
+    described_class.new(set, parser: parser).compare(baseline, current)
   end
 
   def observed(report)
     [report.results.map(&:status), report.page_changed?, report.verdict]
+  end
+
+  it 'rejects an unknown parser name' do
+    set = LayoutDrift::SelectorSet.new(name: 'synthetic')
+
+    expect { described_class.new(set, parser: :libxml) }.to raise_error(
+      LayoutDrift::Error, 'unknown parser :libxml'
+    )
+  end
+
+  it 'compares with nokogiri when that parser is selected' do
+    report = report_for([%w[title css h1]], '<h1>Ruby</h1>', '<h1>Ruby language</h1>', parser: :nokogiri)
+    result = report.results.first
+    observed = [result.status, result.baseline_count, result.new_count, report.verdict]
+
+    expect(observed).to eq(['content_changed', 1, 1, 'layout unchanged, 1 selector broke'])
   end
 
   it 'marks a selector ok when the text differs only by whitespace' do

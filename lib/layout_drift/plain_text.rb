@@ -3,10 +3,13 @@
 module LayoutDrift
   # Plain-text form of a comparison report.
   module PlainText
+    # Maximum names printed under one diff heading.
     LIST_LIMIT = 8
 
     module_function
 
+    # @param report [LayoutDrift::Report]
+    # @return [String]
     def render(report)
       lines = [report.verdict, '']
       report.results.each { |result| lines << result_line(result) }

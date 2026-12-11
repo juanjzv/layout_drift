@@ -7,6 +7,12 @@ RSpec.describe LayoutDrift::Signature do
     described_class.compute(html)
   end
 
+  it 'rejects an unknown parser name' do
+    expect { described_class.compute('<p>a</p>', parser: :libxml) }.to raise_error(
+      LayoutDrift::Error, 'unknown parser :libxml'
+    )
+  end
+
   it 'counts tags, sorted ids, and the deepest element' do
     flat = signature_for('<p id="b">One</p>')
     nested = signature_for('<p id="b">One</p><div id="a"><span>Two</span></div>')

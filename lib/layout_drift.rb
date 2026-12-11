@@ -3,6 +3,7 @@
 require 'mongoid'
 require 'nokolexbor'
 require_relative 'layout_drift/version'
+require_relative 'layout_drift/parsers'
 require_relative 'layout_drift/selector'
 require_relative 'layout_drift/selector_set'
 require_relative 'layout_drift/signature'
@@ -11,6 +12,8 @@ require_relative 'layout_drift/detector'
 require_relative 'layout_drift/plain_text'
 require_relative 'layout_drift/cli'
 
+# Detects when a page's layout changes and which CSS or XPath selectors broke.
 module LayoutDrift
+  # A bad selector file, an unknown parser, or an XPath that does not return nodes.
   class Error < StandardError; end
 end

@@ -2,9 +2,18 @@
 
 module LayoutDrift
   # One CSS or XPath query stored on a selector set.
+  #
+  # @!attribute name
+  #   @return [String]
+  # @!attribute kind
+  #   @return [String] `css` or `xpath`
+  # @!attribute query
+  #   @return [String]
   class Selector
     include Mongoid::Document
 
+    # Allowed values for {#kind}.
+    # @return [Array<String>]
     KINDS = %w[css xpath].freeze
 
     field :name, type: String
