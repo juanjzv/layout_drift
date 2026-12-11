@@ -73,14 +73,30 @@ module LayoutDrift
     # //h2, predicates, attributes, unions, and following-sibling matched
     # Nokogiri's counts. string() aborts the process, so this method does
     # not retry a query with Nokogiri. count() and boolean() are rejected
-    # because a selector needs nodes.
+    # because a selector needs nodes. A string result aborts the process, so a
+    # top-level call to one of these functions is rejected before it runs.
+
+    STRING_FUNCTIONS = %w[
+      string concat substring substring-before substring-after normalize-space
+      translate name local-name namespace-uri
+    ].freeze
+
     def xpath_nodes(document, query)
+      reject_string_xpath(query)
       result = document.xpath(query)
       return result if result.is_a?(Nokolexbor::NodeSet)
 
       raise Error, 'xpath must return nodes'
     end
-    private :xpath_nodes
+
+    def reject_string_xpath(query)
+      expression = query.strip
+      expression = expression[1..-2].strip while expression.start_with?('(') && expression.end_with?(')')
+      return unless expression.match?(/\A(#{STRING_FUNCTIONS.join('|')})\s*\(/)
+
+      raise Error, "xpath must return nodes: #{query}"
+    end
+    private :xpath_nodes, :reject_string_xpath
 
     def texts(nodes)
       nodes.map { |node| node.text.to_s.gsub(/\s+/, ' ').strip }

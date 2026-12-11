@@ -18,16 +18,4 @@ The captures use `id_` URLs, so the HTML has no Wayback toolbar.
 
 ## How they were trimmed
 
-`script/trim_wikipedia_fixtures.rb` deletes whole nodes and copies every other byte unchanged. Both files use the same rules.
-
-- HTML comments.
-- `script`, `style`, and `link` elements.
-- `meta` elements whose start tag does not contain `charset`.
-- `#catlinks`.
-- `#p-lang`, `#p-lang-btn`, and `#right-navigation`.
-- Elements whose class tokens include `vector-page-toolbar` or `vector-user-links`.
-- Inside `.mw-parser-output`, every direct child after the lead except the first three `h2` elements. The lead is every direct child before the first `h2`, which keeps the infobox, the in-article table of contents, and the opening paragraphs.
-- Inside `table.infobox`, every `tr` after the first 12.
-- Nested `ul` and `ol` lists under `#toc` and `#vector-toc`. The table of contents and its top-level entries stay.
-
-The footer and the remaining navigation stay. No tag, attribute, or text inside a retained node was edited or added.
+Each file was trimmed by removing whole nodes from the capture: scripts, styles, links, comments, some meta tags, the category links, the language and user-menu blocks, most of the article body after the lead and the first three sections, infobox rows after the first 12, and nested lists in the table of contents. Both files follow the same rules. Nothing inside a node that stayed was edited or added.
