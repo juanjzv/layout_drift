@@ -1,0 +1,16 @@
+name: ruby wikipedia
+selectors:
+  title:
+    css: "#firstHeading"
+  toc:
+    css: "#toc"
+  infobox:
+    css: "table.infobox"
+  lead:
+    css: ".mw-parser-output > p"
+  section_headings:
+    css: "#mw-content-text h2"
+  section_headings_xpath:
+    xpath: "//div[contains(@class,'mw-parser-output')]/h2"
+  sidebar:
+    css: "#mw-panel"
