@@ -118,46 +118,62 @@ RSpec.describe LayoutDrift::Detector do
     expect([lex_img, noko_img, noko_rest]).to eq([{ 'from' => 4, 'to' => 8 }, { 'from' => 5, 'to' => 9 }, lex_rest])
   end
 
-  it 'matches a selector that is missing on the new page' do
+  def expect_parity(observed, expected)
+    expect(observed).to eq([expected, expected])
+  end
+
+  it 'reports a selector that is missing on the new page on both parsers' do
     observed = paired([%w[toc css #toc]], '<div id="toc">Contents</div>', '<div id="new">Contents</div>')
+    expected = [[['toc', 'missing', 1, 0]], { 'ids' => { 'added' => ['new'], 'removed' => ['toc'] } },
+                true, 'page changed, 1 selector broke']
 
-    expect(observed[1]).to eq(observed[0])
+    expect_parity(observed, expected)
   end
 
-  it 'matches a selector whose match count changed' do
+  it 'reports a selector whose match count changed on both parsers' do
     observed = paired([%w[sections xpath //h2]], '<h2>History</h2><h2>Syntax</h2>', '<h2>History</h2>')
+    expected = [[['sections', 'count_changed', 2, 1]],
+                { 'tags' => { 'changed' => { 'h2' => { 'from' => 2, 'to' => 1 } } } },
+                true, 'page changed, 1 selector broke']
 
-    expect(observed[1]).to eq(observed[0])
+    expect_parity(observed, expected)
   end
 
-  it 'matches a selector whose text changed' do
+  it 'reports a selector whose text changed on both parsers' do
     observed = paired([%w[title css h1]], '<h1 id="title">Ruby</h1>', '<h1 id="title">Ruby language</h1>')
+    expected = [[['title', 'content_changed', 1, 1]], {}, false, 'layout unchanged, 1 selector broke']
 
-    expect(observed[1]).to eq(observed[0])
+    expect_parity(observed, expected)
   end
 
-  it 'matches unclosed tags' do
+  it 'reports unclosed tags on both parsers' do
     observed = paired(*malformed.fetch(:unclosed))
+    expected = [[['box', 'content_changed', 1, 1]], { 'tags' => { 'added' => { 'span' => 1 } }, 'depth' => 1 },
+                true, 'page changed, 1 selector broke']
 
-    expect(observed[1]).to eq(observed[0])
+    expect_parity(observed, expected)
   end
 
-  it 'matches a stray end tag' do
+  it 'reports a stray end tag on both parsers' do
     observed = paired(*malformed.fetch(:stray_end))
+    expected = [[['box', 'content_changed', 1, 1]], { 'tags' => { 'added' => { 'p' => 1 } }, 'depth' => 1 },
+                true, 'page changed, 1 selector broke']
 
-    expect(observed[1]).to eq(observed[0])
+    expect_parity(observed, expected)
   end
 
-  it 'matches broken nesting' do
+  it 'reports broken nesting on both parsers' do
     observed = paired(*malformed.fetch(:nesting))
+    expected = [[['bold', 'content_changed', 1, 1]], {}, false, 'layout unchanged, 1 selector broke']
 
-    expect(observed[1]).to eq(observed[0])
+    expect_parity(observed, expected)
   end
 
-  it 'matches a broken attribute' do
+  it 'reports a broken attribute on both parsers' do
     observed = paired(*malformed.fetch(:bad_attribute))
+    expected = [[['box', 'content_changed', 1, 1]], {}, false, 'layout unchanged, 1 selector broke']
 
-    expect(observed[1]).to eq(observed[0])
+    expect_parity(observed, expected)
   end
 
   # Both backends insert head and tbody here. The nokogiri backend uses HTML5
