@@ -3,16 +3,27 @@
 require 'yaml'
 
 module LayoutDrift
-  # `layout_drift check BASELINE_FILE NEW_FILE SELECTORS_FILE`
+  # Runs `layout_drift check BASELINE_FILE NEW_FILE SELECTORS_FILE`.
+  #
+  # The `layout_drift` executable calls {.run} and exits with that status.
+  # Exit 0 when every selector is ok. Exit 1 when a selector broke.
+  # Exit 2 when the arguments or the files are wrong.
+  #
+  # @example Check two saved pages
+  #   LayoutDrift::CLI.run(%w[check baseline.html new.html selectors.yml])
   class CLI
+    # @param argv [Array<String>] command name and file paths
+    # @return [Integer] 0, 1, or 2
     def self.run(argv)
       new(argv).run
     end
 
+    # @param argv [Array<String>] command name and file paths
     def initialize(argv)
       @argv = argv
     end
 
+    # @return [Integer] 0, 1, or 2
     def run
       return usage unless check?
 

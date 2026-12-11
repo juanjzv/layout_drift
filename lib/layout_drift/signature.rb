@@ -5,6 +5,10 @@ module LayoutDrift
   module Signature
     module_function
 
+    # @param html [String]
+    # @param parser [Symbol] `:nokolexbor` (default) or `:nokogiri`
+    # @return [Hash] `"tags"`, `"ids"`, and `"depth"`
+    # @raise [LayoutDrift::Error] if `parser` is not a known name
     def compute(html, parser: :nokolexbor)
       tags = {}
       ids = []
@@ -18,6 +22,9 @@ module LayoutDrift
       { 'tags' => tags, 'ids' => ids.uniq.sort, 'depth' => depth }
     end
 
+    # @param old_signature [Hash]
+    # @param new_signature [Hash]
+    # @return [Hash] empty when the signatures match
     def diff(old_signature, new_signature)
       result = {}
       tags = tag_changes(old_signature.fetch('tags'), new_signature.fetch('tags'))

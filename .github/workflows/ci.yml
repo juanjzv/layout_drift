@@ -31,4 +31,5 @@ jobs:
           ruby-version: "3.4"
           bundler-cache: true
       - run: bundle exec rubocop
+      - run: set -o pipefail && bundle exec yard stats --list-undoc | tee /dev/stderr | grep -q "100.00% documented"
       - run: bundle exec rspec

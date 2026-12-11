@@ -1,6 +1,9 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
+# Exits with the status from LayoutDrift::CLI.run.
+# 0 when every selector is ok, 1 when a selector broke, 2 when the invocation is wrong.
+
 require 'layout_drift'
 
 exit LayoutDrift::CLI.run(ARGV)

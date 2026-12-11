@@ -2,6 +2,11 @@
 
 module LayoutDrift
   # Named selectors. An unsaved set needs no MongoDB client.
+  #
+  # @!attribute name
+  #   @return [String]
+  # @!attribute selectors
+  #   @return [Array<LayoutDrift::Selector>]
   class SelectorSet
     include Mongoid::Document
 
