@@ -1,0 +1,13 @@
+name: rubygems
+url: https://rubygems.org/
+selectors:
+  heading:
+    css: "h1"
+  search:
+    css: "#homepage_gem_query"
+  header_links:
+    css: "header a"
+  sections:
+    css: "h2"
+  footer:
+    css: "footer"

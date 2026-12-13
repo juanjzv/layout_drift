@@ -1,0 +1,13 @@
+name: github_trending
+url: https://github.com/trending
+selectors:
+  heading:
+    css: "h1"
+  repositories:
+    css: "article.Box-row h2 a"
+  descriptions:
+    css: "article.Box-row p"
+  stars:
+    css: "article.Box-row a[href$='/stargazers']"
+  languages:
+    css: "article.Box-row span[itemprop='programmingLanguage']"

@@ -1,0 +1,13 @@
+name: rubyonrails
+url: https://rubyonrails.org/
+selectors:
+  heading:
+    css: "h1"
+  sections:
+    css: "h2"
+  nav:
+    css: "nav a"
+  footer_links:
+    css: "footer a"
+  code_samples:
+    css: ".common-code"

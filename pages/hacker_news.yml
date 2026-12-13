@@ -1,0 +1,13 @@
+name: hacker_news
+url: https://news.ycombinator.com/
+selectors:
+  titles:
+    css: ".titleline > a"
+  stories:
+    css: "tr.athing"
+  scores:
+    css: ".score"
+  sites:
+    css: ".sitestr"
+  more:
+    css: "a.morelink"

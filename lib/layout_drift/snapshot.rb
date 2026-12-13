@@ -16,6 +16,12 @@ module LayoutDrift
   #   @return [String]
   # @!attribute signature
   #   @return [Hash]
+  # @!attribute page
+  #   @return [String, nil] the page name from `pages/`
+  # @!attribute selector_results
+  #   @return [Array<Hash>, nil] name, status, baseline_count and new_count for each selector
+  # @!attribute verdict
+  #   @return [String, nil] `baseline` for a first capture, otherwise the report verdict
   class Snapshot
     include Mongoid::Document
 
@@ -23,6 +29,11 @@ module LayoutDrift
     field :captured_at, type: Time
     field :html, type: String
     field :signature, type: Hash
+    field :page, type: String
+    field :selector_results, type: Array
+    field :verdict, type: String
+
+    index({ url: 1, captured_at: -1 })
 
     # @param url [String]
     # @param html [String]

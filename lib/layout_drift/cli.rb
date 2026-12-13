@@ -1,18 +1,26 @@
 # frozen_string_literal: true
 
-require 'yaml'
-
 module LayoutDrift
-  # Runs `layout_drift check BASELINE_FILE NEW_FILE SELECTORS_FILE`.
+  # Runs `layout_drift check BASELINE_FILE NEW_FILE SELECTORS_FILE` and
+  # `layout_drift collect PAGES_DIR`.
   #
   # The `layout_drift` executable calls {.run} and exits with that status.
-  # Exit 0 when every selector is ok. Exit 1 when a selector broke.
-  # Exit 2 when the arguments or the files are wrong.
+  # For `check`: exit 0 when every selector is ok, 1 when a selector broke.
+  # For `collect`: exit 0 when at least one page was stored and none failed,
+  # 1 when a page failed, none was stored, or MongoDB was unreachable. Exit 2 when the arguments, the files or
+  # `MONGODB_URI` are wrong.
   #
   # @example Check two saved pages
   #   LayoutDrift::CLI.run(%w[check baseline.html new.html selectors.yml])
   class CLI
-    # @param argv [Array<String>] command name and file paths
+    # Usage line for `check`.
+    CHECK_USAGE = 'usage: layout_drift check BASELINE_FILE NEW_FILE SELECTORS_FILE'
+    # Usage line for `collect`.
+    COLLECT_USAGE = 'usage: layout_drift collect PAGES_DIR'
+    # Message for a missing `MONGODB_URI` or one with no database name.
+    URI_MESSAGE = 'MONGODB_URI is missing or has no database name'
+
+    # @param argv [Array<String>] command name and arguments
     # @return [Integer] 0, 1, or 2
     def self.run(argv)
       new(argv).run
@@ -25,61 +33,72 @@ module LayoutDrift
 
     # @return [Integer] 0, 1, or 2
     def run
-      return usage unless check?
-
-      result = report
-      puts PlainText.render(result)
-      result.broken.empty? ? 0 : 1
+      dispatch
+    rescue Mongo::Error
+      warn 'MongoDB was unreachable'
+      1
     rescue SystemCallError, Psych::SyntaxError, Error,
            Nokolexbor::XPath::SyntaxError, Nokolexbor::Lexbor::UnexpectedDataError => e
       warn e.message.to_s.lines.first.to_s.strip
       2
     end
 
-    def check?
-      @argv.first == 'check' && @argv.length == 4
+    def dispatch
+      case @argv.first
+      when 'check' then run_check
+      when 'collect' then run_collect
+      else usage_both
+      end
     end
-    private :check?
+    private :dispatch
+
+    def run_check
+      return usage_line(CHECK_USAGE) unless @argv.length == 4
+
+      result = report
+      puts PlainText.render(result)
+      result.broken.empty? ? 0 : 1
+    end
+    private :run_check
+
+    def run_collect
+      return usage_line(COLLECT_USAGE) unless @argv.length == 2
+      return usage_line(URI_MESSAGE) unless database_configured?(ENV['MONGODB_URI'])
+
+      Mongoid.load_configuration(clients: { default: { uri: ENV.fetch('MONGODB_URI') } })
+      Collector::Run.call(@argv[1], sleeper: ->(seconds) { sleep(seconds) })
+    end
+    private :run_collect
 
     def report
       _command, baseline_path, new_path, selectors_path = @argv
       baseline = File.read(baseline_path)
       current = File.read(new_path)
-      Detector.new(load_set(selectors_path)).compare(baseline, current)
+      Detector.new(SelectorSet.from_file(selectors_path)).compare(baseline, current)
     end
     private :report
 
-    def usage
-      warn 'usage: layout_drift check BASELINE_FILE NEW_FILE SELECTORS_FILE'
+    def usage_both
+      warn "#{CHECK_USAGE}\n#{COLLECT_USAGE}"
       2
     end
-    private :usage
+    private :usage_both
 
-    def load_set(path)
-      data = YAML.safe_load_file(path)
-      raise Error, 'selectors file must be a mapping' unless data.is_a?(Hash)
-
-      set = SelectorSet.new(name: data.fetch('name'))
-      selectors = data.fetch('selectors')
-      raise Error, 'selectors must be a mapping' unless selectors.is_a?(Hash)
-
-      selectors.each { |name, spec| build_selector(set, name, spec) }
-      set
-    rescue KeyError
-      raise Error, 'selectors file needs name and selectors'
+    def usage_line(text)
+      warn text
+      2
     end
-    private :load_set
+    private :usage_line
 
-    def build_selector(set, name, spec)
-      raise Error, "selector #{name} must be a mapping" unless spec.is_a?(Hash)
-      raise Error, "selector #{name} needs one css or xpath query" unless spec.size == 1
+    def database_configured?(value)
+      scheme, rest = value.to_s.split('://', 2)
+      return false unless %w[mongodb mongodb+srv].include?(scheme)
+      return false if rest.nil? || rest.empty?
 
-      kind, query = spec.first
-      selector = set.selectors.build(name: name.to_s, kind: kind.to_s, query: query.to_s)
-      return if selector.valid?
-
-      raise Error, selector.errors.full_messages.join(', ')
+      path = rest.split('?', 2).first.to_s
+      slash = path.index('/')
+      slash && !path[(slash + 1)..].empty?
     end
-    private :build_selector
+    private :database_configured?
   end
 end

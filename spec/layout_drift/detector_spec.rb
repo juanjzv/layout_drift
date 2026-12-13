@@ -1,7 +1,5 @@
 # frozen_string_literal: true
 
-require 'yaml'
-
 RSpec.describe LayoutDrift::Detector do
   # The HTML strings in the status examples are synthetic. They are not fixtures.
 
@@ -75,15 +73,7 @@ RSpec.describe LayoutDrift::Detector do
     let(:fixture) { File.join(File.expand_path('../..', __dir__), 'spec/fixtures/ruby_wikipedia') }
 
     def wikipedia_set
-      raw = YAML.safe_load_file(File.join(fixture, 'selectors.yml'))
-      set = LayoutDrift::SelectorSet.new(name: raw.fetch('name'))
-      raw.fetch('selectors').each { |name, spec| add_selector(set, name, spec) }
-      set
-    end
-
-    def add_selector(set, name, spec)
-      kind, query = spec.first
-      set.selectors.build(name: name, kind: kind, query: query)
+      LayoutDrift::SelectorSet.from_file(File.join(fixture, 'selectors.yml'))
     end
 
     def wikipedia_report

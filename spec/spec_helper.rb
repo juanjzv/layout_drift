@@ -1,6 +1,9 @@
 # frozen_string_literal: true
 
 require 'layout_drift'
+require 'webmock/rspec'
+
+WebMock.disable_net_connect!
 
 mongodb_host = ENV.fetch('MONGODB_URL', 'localhost:27017')
 mongodb_host = 'localhost:27017' if mongodb_host.empty?
