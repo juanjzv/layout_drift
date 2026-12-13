@@ -56,6 +56,15 @@ RSpec.describe LayoutDrift::Collector::Run, :mongo do
     expect(baseline_row(found)).to eq([html, LayoutDrift::Signature.compute(html), 'ruby', 'baseline', nil])
   end
 
+  it 'stores a page whose response body is raw bytes with a curly quote' do
+    body = "<html><h1 id=\"t\">it\xE2\x80\x99s Ruby</h1></html>".b
+    prepare(body)
+    code = collect
+    found = LayoutDrift::Snapshot.find_by(url: url)
+
+    expect([code, found&.html, found&.verdict]).to eq([0, body.dup.force_encoding('UTF-8'), 'baseline'])
+  end
+
   it 'records a missing selector on the second run' do
     prepare(html)
     collect

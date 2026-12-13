@@ -307,7 +307,21 @@ module LayoutDrift
 
           chunks << chunk
         end
-        chunks.join
+        decode(chunks.join, response)
+      end
+
+      # Turns the raw response bytes into UTF-8 text. The charset comes from
+      # the Content-Type header, or UTF-8 when it is missing or unknown.
+      #
+      # @param body [String] the body as read, tagged ASCII-8BIT
+      # @param response [Net::HTTPResponse]
+      # @return [String] valid UTF-8 text
+      def decode(body, response)
+        charset = response.type_params['charset']
+        encoding = charset ? Encoding.find(charset) : Encoding::UTF_8
+        body.force_encoding(encoding).encode(Encoding::UTF_8, invalid: :replace, undef: :replace)
+      rescue ArgumentError
+        body.force_encoding(Encoding::UTF_8).scrub
       end
     end
   end
