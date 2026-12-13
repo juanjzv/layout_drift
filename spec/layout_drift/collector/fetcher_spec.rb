@@ -153,4 +153,31 @@ RSpec.describe LayoutDrift::Collector::Fetcher do
 
     expect([outcome.kind, outcome.reason, outcome.html]).to eq([:failed, 'body too large', nil])
   end
+
+  def fetch_body(body, content_type)
+    stub_request(:get, 'https://enc.test/robots.txt').to_return(status: 404)
+    stub_request(:get, 'https://enc.test/page').to_return(
+      status: 200, body: body, headers: { 'Content-Type' => content_type }
+    )
+    described_class.new(sleeper: ->(_) {}, clock: -> { 0.0 }).fetch('https://enc.test/page')
+  end
+
+  it 'returns UTF-8 HTML when the response body is raw bytes with curly quotes' do
+    outcome = fetch_body("<html><p>it\xE2\x80\x99s</p></html>".b, 'text/html; charset=utf-8')
+
+    expect([outcome.kind, outcome.html.encoding, outcome.html.valid_encoding?])
+      .to eq([:html, Encoding::UTF_8, true])
+  end
+
+  it 'transcodes a declared ISO-8859-1 body to UTF-8' do
+    outcome = fetch_body("<html><p>caf\xE9</p></html>".b, 'text/html; charset=ISO-8859-1')
+
+    expect(outcome.html).to eq('<html><p>café</p></html>')
+  end
+
+  it 'replaces invalid bytes when no charset is declared' do
+    outcome = fetch_body("<html><p>\xFF</p></html>".b, 'text/html')
+
+    expect(outcome.html).to eq("<html><p>\uFFFD</p></html>")
+  end
 end
