@@ -1,0 +1,177 @@
+{
+  "page": "github_trending",
+  "url": "https://github.com/trending",
+  "from": "20260901",
+  "to": "20261210",
+  "weeks": [
+    "2026-W36",
+    "2026-W37",
+    "2026-W38",
+    "2026-W39",
+    "2026-W40",
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "2026-W49",
+    "2026-W50"
+  ],
+  "gaps": [],
+  "captures_found": 15,
+  "captures": [
+    {
+      "url": "https://github.com/trending",
+      "timestamp": "20260901005639",
+      "wayback_url": "https://web.archive.org/web/20260901005639id_/https://github.com/trending",
+      "week": "2026-W36",
+      "status": 200,
+      "byte_size": 633374,
+      "sha256": "45b73479a0138cf26420cc6b6d662044ea569ab75fede5c83b3f14923a5a527b",
+      "excluded": null
+    },
+    {
+      "url": "https://github.com/trending",
+      "timestamp": "20260907000343",
+      "wayback_url": "https://web.archive.org/web/20260907000343id_/https://github.com/trending",
+      "week": "2026-W37",
+      "status": 200,
+      "byte_size": 658119,
+      "sha256": "e312b7fd825d7d2b290741fe32feba7a59e9b116e4d75f988b363c1eb97918b9",
+      "excluded": null
+    },
+    {
+      "url": "https://github.com/trending",
+      "timestamp": "20260914001816",
+      "wayback_url": "https://web.archive.org/web/20260914001816id_/https://github.com/trending",
+      "week": "2026-W38",
+      "status": 200,
+      "byte_size": 675278,
+      "sha256": "ef4fabf3637988281535c8fb0a44aca559a4c1a29876a28ba68c99a810913edd",
+      "excluded": null
+    },
+    {
+      "url": "https://github.com/trending",
+      "timestamp": "20260921020009",
+      "wayback_url": "https://web.archive.org/web/20260921020009id_/https://github.com/trending",
+      "week": "2026-W39",
+      "status": 200,
+      "byte_size": 598069,
+      "sha256": "0a3b15506f517d43086fe40ce1fc25173a146abc8e361b026548f4d78a448a09",
+      "excluded": null
+    },
+    {
+      "url": "https://github.com/trending",
+      "timestamp": "20260928014247",
+      "wayback_url": "https://web.archive.org/web/20260928014247id_/https://github.com/trending",
+      "week": "2026-W40",
+      "status": 200,
+      "byte_size": 559077,
+      "sha256": "7d8cde53b658671e85fbc0dc11a8f56d2f0da230b2a912aa45d6434624aef48b",
+      "excluded": null
+    },
+    {
+      "url": "https://github.com/trending",
+      "timestamp": "20261005005641",
+      "wayback_url": "https://web.archive.org/web/20261005005641id_/https://github.com/trending",
+      "week": "2026-W41",
+      "status": 200,
+      "byte_size": 644281,
+      "sha256": "c9fd30b3a6c095f625f795c671f2c8200b4bce97f796a2fa8e513bd2d02a8a8f",
+      "excluded": null
+    },
+    {
+      "url": "https://github.com/trending",
+      "timestamp": "20261012000138",
+      "wayback_url": "https://web.archive.org/web/20261012000138id_/https://github.com/trending",
+      "week": "2026-W42",
+      "status": 200,
+      "byte_size": 554159,
+      "sha256": "272892213587cf0bd7b6a4d850ec3cccf53b92c81a7f03ebcc3d4a2374bcc5d8",
+      "excluded": null
+    },
+    {
+      "url": "https://github.com/trending",
+      "timestamp": "20261019004441",
+      "wayback_url": "https://web.archive.org/web/20261019004441id_/https://github.com/trending",
+      "week": "2026-W43",
+      "status": 200,
+      "byte_size": 603176,
+      "sha256": "df073c8b4a5562b2e96428530e51e2b9617702b4f7c447f2dee7c2d425ad369b",
+      "excluded": null
+    },
+    {
+      "url": "https://github.com/trending",
+      "timestamp": "20261026032116",
+      "wayback_url": "https://web.archive.org/web/20261026032116id_/https://github.com/trending",
+      "week": "2026-W44",
+      "status": 200,
+      "byte_size": 582072,
+      "sha256": "4e620d2f6043b0537a4419a0786789e316e86c5437c596280b460114a76ca335",
+      "excluded": null
+    },
+    {
+      "url": "https://github.com/trending",
+      "timestamp": "20261102025523",
+      "wayback_url": "https://web.archive.org/web/20261102025523id_/https://github.com/trending",
+      "week": "2026-W45",
+      "status": 200,
+      "byte_size": 615746,
+      "sha256": "17cec8ff799dcfd95896b35ef2de1e7996315073908f45f02aeb6f1527417bed",
+      "excluded": null
+    },
+    {
+      "url": "https://github.com/trending",
+      "timestamp": "20261109000511",
+      "wayback_url": "https://web.archive.org/web/20261109000511id_/https://github.com/trending",
+      "week": "2026-W46",
+      "status": 200,
+      "byte_size": 517518,
+      "sha256": "fe85cedef733239cba80fd3c3ce52c199667ef88c96a985f5ff7a0f852d6dfb0",
+      "excluded": null
+    },
+    {
+      "url": "https://github.com/trending",
+      "timestamp": "20261116000900",
+      "wayback_url": "https://web.archive.org/web/20261116000900id_/https://github.com/trending",
+      "week": "2026-W47",
+      "status": 200,
+      "byte_size": 549846,
+      "sha256": "a024ba9cc27e046f9d388b6a3ea16c88ba8e38de68eea934fc1fd1929055e3e2",
+      "excluded": null
+    },
+    {
+      "url": "https://github.com/trending",
+      "timestamp": "20261123011944",
+      "wayback_url": "https://web.archive.org/web/20261123011944id_/https://github.com/trending",
+      "week": "2026-W48",
+      "status": 200,
+      "byte_size": 598744,
+      "sha256": "d5a1a6d22b58dc4c46eadd4ac92586f75fab26af57c3817724b30b39f99982f5",
+      "excluded": null
+    },
+    {
+      "url": "https://github.com/trending",
+      "timestamp": "20261130021418",
+      "wayback_url": "https://web.archive.org/web/20261130021418id_/https://github.com/trending",
+      "week": "2026-W49",
+      "status": 200,
+      "byte_size": 598756,
+      "sha256": "3e3ed8adce7d218c47257809e3bb80e03a61a161b443837f7d24eee408fc68c4",
+      "excluded": null
+    },
+    {
+      "url": "https://github.com/trending",
+      "timestamp": "20261207011645",
+      "wayback_url": "https://web.archive.org/web/20261207011645id_/https://github.com/trending",
+      "week": "2026-W50",
+      "status": 200,
+      "byte_size": 561130,
+      "sha256": "f4660121632210af787816e699e4f3a1981b047b90737ea63a3f21fae5a77b06",
+      "excluded": null
+    }
+  ]
+}

@@ -1,0 +1,557 @@
+{
+  "page": "data_gov",
+  "url": "https://data.gov/",
+  "weeks_in_window": 15,
+  "captures_found": 15,
+  "captures_fetched": 15,
+  "gaps": [],
+  "excluded": [],
+  "comparisons": [
+    {
+      "baseline_timestamp": "20260901011850",
+      "new_timestamp": "20260907014709",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "hero",
+          "status": "ok",
+          "baseline_count": 3,
+          "new_count": 3
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "banner",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "datasets_chart",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nhero                         ok               3 -> 3\nsearch                       ok               1 -> 1\nbanner                       ok               1 -> 1\nnav                          ok               5 -> 5\ndatasets_chart               ok               1 -> 1\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20260907014709",
+      "new_timestamp": "20260914014133",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "hero",
+          "status": "ok",
+          "baseline_count": 3,
+          "new_count": 3
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "banner",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "datasets_chart",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nhero                         ok               3 -> 3\nsearch                       ok               1 -> 1\nbanner                       ok               1 -> 1\nnav                          ok               5 -> 5\ndatasets_chart               ok               1 -> 1\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20260914014133",
+      "new_timestamp": "20260921011950",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "hero",
+          "status": "ok",
+          "baseline_count": 3,
+          "new_count": 3
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "banner",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "datasets_chart",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nhero                         ok               3 -> 3\nsearch                       ok               1 -> 1\nbanner                       ok               1 -> 1\nnav                          ok               5 -> 5\ndatasets_chart               ok               1 -> 1\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20260921011950",
+      "new_timestamp": "20260928051647",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "hero",
+          "status": "ok",
+          "baseline_count": 3,
+          "new_count": 3
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "banner",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "datasets_chart",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nhero                         ok               3 -> 3\nsearch                       ok               1 -> 1\nbanner                       ok               1 -> 1\nnav                          ok               5 -> 5\ndatasets_chart               ok               1 -> 1\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20260928051647",
+      "new_timestamp": "20261005114730",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "hero",
+          "status": "ok",
+          "baseline_count": 3,
+          "new_count": 3
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "banner",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "datasets_chart",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nhero                         ok               3 -> 3\nsearch                       ok               1 -> 1\nbanner                       ok               1 -> 1\nnav                          ok               5 -> 5\ndatasets_chart               ok               1 -> 1\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261005114730",
+      "new_timestamp": "20261012013957",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "hero",
+          "status": "ok",
+          "baseline_count": 3,
+          "new_count": 3
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "banner",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "datasets_chart",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nhero                         ok               3 -> 3\nsearch                       ok               1 -> 1\nbanner                       ok               1 -> 1\nnav                          ok               5 -> 5\ndatasets_chart               ok               1 -> 1\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261012013957",
+      "new_timestamp": "20261019013753",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "hero",
+          "status": "ok",
+          "baseline_count": 3,
+          "new_count": 3
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "banner",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "datasets_chart",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nhero                         ok               3 -> 3\nsearch                       ok               1 -> 1\nbanner                       ok               1 -> 1\nnav                          ok               5 -> 5\ndatasets_chart               ok               1 -> 1\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261019013753",
+      "new_timestamp": "20261026021812",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "hero",
+          "status": "ok",
+          "baseline_count": 3,
+          "new_count": 3
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "banner",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "datasets_chart",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nhero                         ok               3 -> 3\nsearch                       ok               1 -> 1\nbanner                       ok               1 -> 1\nnav                          ok               5 -> 5\ndatasets_chart               ok               1 -> 1\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261026021812",
+      "new_timestamp": "20261102000520",
+      "verdict": "page changed, selectors still match",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "hero",
+          "status": "ok",
+          "baseline_count": 3,
+          "new_count": 3
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "banner",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "datasets_chart",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, selectors still match\n\nhero                         ok               3 -> 3\nsearch                       ok               1 -> 1\nbanner                       ok               1 -> 1\nnav                          ok               5 -> 5\ndatasets_chart               ok               1 -> 1\n\nids added\n  aa\n  cLayer_1-2\n  dLayer_1-2\n  eLayer_1-2\n  fLayer_1-2\n  gLayer_1-2\nids removed\n  aaa\n  acLayer_1-2\n  adLayer_1-2\n  aeLayer_1-2\n  afLayer_1-2\n  agLayer_1-2"
+    },
+    {
+      "baseline_timestamp": "20261102000520",
+      "new_timestamp": "20261109223831",
+      "verdict": "page changed, selectors still match",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "hero",
+          "status": "ok",
+          "baseline_count": 3,
+          "new_count": 3
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "banner",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "datasets_chart",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, selectors still match\n\nhero                         ok               3 -> 3\nsearch                       ok               1 -> 1\nbanner                       ok               1 -> 1\nnav                          ok               5 -> 5\ndatasets_chart               ok               1 -> 1\n\nids added\n  aaa\n  acLayer_1-2\n  adLayer_1-2\n  aeLayer_1-2\n  afLayer_1-2\n  agLayer_1-2\nids removed\n  aa\n  cLayer_1-2\n  dLayer_1-2\n  eLayer_1-2\n  fLayer_1-2\n  gLayer_1-2"
+    },
+    {
+      "baseline_timestamp": "20261109223831",
+      "new_timestamp": "20261116033606",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "hero",
+          "status": "ok",
+          "baseline_count": 3,
+          "new_count": 3
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "banner",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "datasets_chart",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nhero                         ok               3 -> 3\nsearch                       ok               1 -> 1\nbanner                       ok               1 -> 1\nnav                          ok               5 -> 5\ndatasets_chart               ok               1 -> 1\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261116033606",
+      "new_timestamp": "20261123001107",
+      "verdict": "page changed, selectors still match",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "hero",
+          "status": "ok",
+          "baseline_count": 3,
+          "new_count": 3
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "banner",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "datasets_chart",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, selectors still match\n\nhero                         ok               3 -> 3\nsearch                       ok               1 -> 1\nbanner                       ok               1 -> 1\nnav                          ok               5 -> 5\ndatasets_chart               ok               1 -> 1\n\ntags changed\n  div 91 -> 90\n  p 9 -> 10\n  ul 6 -> 5"
+    },
+    {
+      "baseline_timestamp": "20261123001107",
+      "new_timestamp": "20261130050228",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "hero",
+          "status": "ok",
+          "baseline_count": 3,
+          "new_count": 3
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "banner",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "datasets_chart",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nhero                         ok               3 -> 3\nsearch                       ok               1 -> 1\nbanner                       ok               1 -> 1\nnav                          ok               5 -> 5\ndatasets_chart               ok               1 -> 1\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261130050228",
+      "new_timestamp": "20261207045236",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "hero",
+          "status": "ok",
+          "baseline_count": 3,
+          "new_count": 3
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "banner",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "datasets_chart",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nhero                         ok               3 -> 3\nsearch                       ok               1 -> 1\nbanner                       ok               1 -> 1\nnav                          ok               5 -> 5\ndatasets_chart               ok               1 -> 1\n\nstructure identical"
+    }
+  ]
+}

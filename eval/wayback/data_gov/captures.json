@@ -1,0 +1,177 @@
+{
+  "page": "data_gov",
+  "url": "https://data.gov/",
+  "from": "20260901",
+  "to": "20261210",
+  "weeks": [
+    "2026-W36",
+    "2026-W37",
+    "2026-W38",
+    "2026-W39",
+    "2026-W40",
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "2026-W49",
+    "2026-W50"
+  ],
+  "gaps": [],
+  "captures_found": 15,
+  "captures": [
+    {
+      "url": "https://data.gov/",
+      "timestamp": "20260901011850",
+      "wayback_url": "https://web.archive.org/web/20260901011850id_/https://data.gov/",
+      "week": "2026-W36",
+      "status": 200,
+      "byte_size": 121851,
+      "sha256": "2c247991a28e45a0f05244d6d9099536b17adc6f41fd0f67273a064ea7dff416",
+      "excluded": null
+    },
+    {
+      "url": "https://data.gov/",
+      "timestamp": "20260907014709",
+      "wayback_url": "https://web.archive.org/web/20260907014709id_/https://data.gov/",
+      "week": "2026-W37",
+      "status": 200,
+      "byte_size": 121849,
+      "sha256": "bc0d901197303e286d10047e00fe168406d391454f1d4c23d8fea943cf23b1a9",
+      "excluded": null
+    },
+    {
+      "url": "https://data.gov/",
+      "timestamp": "20260914014133",
+      "wayback_url": "https://web.archive.org/web/20260914014133id_/https://data.gov/",
+      "week": "2026-W38",
+      "status": 200,
+      "byte_size": 121851,
+      "sha256": "99b7adebae149b1fbd72c4f9a6ceadd851dab8164dd2a8e3f4e49d00e0d6581b",
+      "excluded": null
+    },
+    {
+      "url": "https://data.gov/",
+      "timestamp": "20260921011950",
+      "wayback_url": "https://web.archive.org/web/20260921011950id_/https://data.gov/",
+      "week": "2026-W39",
+      "status": 200,
+      "byte_size": 121850,
+      "sha256": "8df79f488b5a1500a066ed3dbf1e8a5de3ce75f0182ba7dc9ba947d22f7f7baf",
+      "excluded": null
+    },
+    {
+      "url": "https://data.gov/",
+      "timestamp": "20260928051647",
+      "wayback_url": "https://web.archive.org/web/20260928051647id_/https://data.gov/",
+      "week": "2026-W40",
+      "status": 200,
+      "byte_size": 121850,
+      "sha256": "81ec6960fceed17e193483bba0bce1114a6169bd5fd79a5e758eaf6c3034c553",
+      "excluded": null
+    },
+    {
+      "url": "https://data.gov/",
+      "timestamp": "20261005114730",
+      "wayback_url": "https://web.archive.org/web/20261005114730id_/https://data.gov/",
+      "week": "2026-W41",
+      "status": 200,
+      "byte_size": 121850,
+      "sha256": "e2f74cdf0109b5f0e531235a09b49c3dc8070e9c452b63e0d0109462e729444d",
+      "excluded": null
+    },
+    {
+      "url": "https://data.gov/",
+      "timestamp": "20261012013957",
+      "wayback_url": "https://web.archive.org/web/20261012013957id_/https://data.gov/",
+      "week": "2026-W42",
+      "status": 200,
+      "byte_size": 121847,
+      "sha256": "a2e10798b09944b1c37949d0a1bc8b01dcf6d070b080d67707f5e5b7a7ffb851",
+      "excluded": null
+    },
+    {
+      "url": "https://data.gov/",
+      "timestamp": "20261019013753",
+      "wayback_url": "https://web.archive.org/web/20261019013753id_/https://data.gov/",
+      "week": "2026-W43",
+      "status": 200,
+      "byte_size": 121850,
+      "sha256": "0fb7af5e022a705a4d2bd513d9439e2bd115836b1584f899244047c6d112347e",
+      "excluded": null
+    },
+    {
+      "url": "https://data.gov/",
+      "timestamp": "20261026021812",
+      "wayback_url": "https://web.archive.org/web/20261026021812id_/https://data.gov/",
+      "week": "2026-W44",
+      "status": 200,
+      "byte_size": 121847,
+      "sha256": "e4f074a3e448aa555f3546f6a5c9d8574cbf5b6d9add55c7c2a7615be3c12585",
+      "excluded": null
+    },
+    {
+      "url": "https://data.gov/",
+      "timestamp": "20261102000520",
+      "wayback_url": "https://web.archive.org/web/20261102000520id_/https://data.gov/",
+      "week": "2026-W45",
+      "status": 200,
+      "byte_size": 121815,
+      "sha256": "8f30450084741dcfff0076df498dfc1e55d59c80cc2efd15bc0da9f28d60a768",
+      "excluded": null
+    },
+    {
+      "url": "https://data.gov/",
+      "timestamp": "20261109223831",
+      "wayback_url": "https://web.archive.org/web/20261109223831id_/https://data.gov/",
+      "week": "2026-W46",
+      "status": 200,
+      "byte_size": 121849,
+      "sha256": "cc16c2eb7fe781f833dbc5728b252472d0242b9ca1629b5a44e40b51e2e8854e",
+      "excluded": null
+    },
+    {
+      "url": "https://data.gov/",
+      "timestamp": "20261116033606",
+      "wayback_url": "https://web.archive.org/web/20261116033606id_/https://data.gov/",
+      "week": "2026-W47",
+      "status": 200,
+      "byte_size": 121849,
+      "sha256": "592a26b989b0679501b9082474726cfeadc5326f263ba96aaae11022d65fe577",
+      "excluded": null
+    },
+    {
+      "url": "https://data.gov/",
+      "timestamp": "20261123001107",
+      "wayback_url": "https://web.archive.org/web/20261123001107id_/https://data.gov/",
+      "week": "2026-W48",
+      "status": 200,
+      "byte_size": 121380,
+      "sha256": "9b57e4463ddb72364fa88006e6e7a99767bc8803101c25a85ac3e87edc5e08f2",
+      "excluded": null
+    },
+    {
+      "url": "https://data.gov/",
+      "timestamp": "20261130050228",
+      "wayback_url": "https://web.archive.org/web/20261130050228id_/https://data.gov/",
+      "week": "2026-W49",
+      "status": 200,
+      "byte_size": 121377,
+      "sha256": "6b9ae58db390bca6611b80761de0b28e017defffaf08349df2ac22d968c26bd5",
+      "excluded": null
+    },
+    {
+      "url": "https://data.gov/",
+      "timestamp": "20261207045236",
+      "wayback_url": "https://web.archive.org/web/20261207045236id_/https://data.gov/",
+      "week": "2026-W50",
+      "status": 200,
+      "byte_size": 121377,
+      "sha256": "b94e23c5649475e535c9f276363d5b3f12b5f9924ab9df060827d7ba97627757",
+      "excluded": null
+    }
+  ]
+}

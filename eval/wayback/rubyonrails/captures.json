@@ -1,0 +1,177 @@
+{
+  "page": "rubyonrails",
+  "url": "https://rubyonrails.org/",
+  "from": "20260901",
+  "to": "20261210",
+  "weeks": [
+    "2026-W36",
+    "2026-W37",
+    "2026-W38",
+    "2026-W39",
+    "2026-W40",
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "2026-W49",
+    "2026-W50"
+  ],
+  "gaps": [],
+  "captures_found": 15,
+  "captures": [
+    {
+      "url": "https://rubyonrails.org/",
+      "timestamp": "20260905015657",
+      "wayback_url": "https://web.archive.org/web/20260905015657id_/https://rubyonrails.org/",
+      "week": "2026-W36",
+      "status": 200,
+      "byte_size": 25053,
+      "sha256": "000b983573904a00a3f577227d2ba3fb6d23a9bfed4ca26c2d0276663ac24181",
+      "excluded": null
+    },
+    {
+      "url": "https://rubyonrails.org/",
+      "timestamp": "20260908035916",
+      "wayback_url": "https://web.archive.org/web/20260908035916id_/https://rubyonrails.org/",
+      "week": "2026-W37",
+      "status": 200,
+      "byte_size": 25053,
+      "sha256": "000b983573904a00a3f577227d2ba3fb6d23a9bfed4ca26c2d0276663ac24181",
+      "excluded": null
+    },
+    {
+      "url": "https://rubyonrails.org/",
+      "timestamp": "20260914045156",
+      "wayback_url": "https://web.archive.org/web/20260914045156id_/https://rubyonrails.org/",
+      "week": "2026-W38",
+      "status": 200,
+      "byte_size": 25053,
+      "sha256": "000b983573904a00a3f577227d2ba3fb6d23a9bfed4ca26c2d0276663ac24181",
+      "excluded": null
+    },
+    {
+      "url": "https://rubyonrails.org/",
+      "timestamp": "20260921231926",
+      "wayback_url": "https://web.archive.org/web/20260921231926id_/https://rubyonrails.org/",
+      "week": "2026-W39",
+      "status": 200,
+      "byte_size": 25070,
+      "sha256": "019475dc4ee66222d8cb2d1c5e6bf60615f0be23504a70a139c1451a5dc98b20",
+      "excluded": null
+    },
+    {
+      "url": "https://rubyonrails.org/",
+      "timestamp": "20260929041146",
+      "wayback_url": "https://web.archive.org/web/20260929041146id_/https://rubyonrails.org/",
+      "week": "2026-W40",
+      "status": 200,
+      "byte_size": 25061,
+      "sha256": "e233953a58771f1cf862f2d0da045b9843848b374e6f7755bc9d967691ce5238",
+      "excluded": null
+    },
+    {
+      "url": "https://rubyonrails.org/",
+      "timestamp": "20261005133243",
+      "wayback_url": "https://web.archive.org/web/20261005133243id_/https://rubyonrails.org/",
+      "week": "2026-W41",
+      "status": 200,
+      "byte_size": 25064,
+      "sha256": "80d3ccdb2497d0df9397d9dc94e35ed432500be3ac13edc68caddb0bbd3b218a",
+      "excluded": null
+    },
+    {
+      "url": "https://rubyonrails.org/",
+      "timestamp": "20261013142150",
+      "wayback_url": "https://web.archive.org/web/20261013142150id_/https://rubyonrails.org/",
+      "week": "2026-W42",
+      "status": 200,
+      "byte_size": 25064,
+      "sha256": "80d3ccdb2497d0df9397d9dc94e35ed432500be3ac13edc68caddb0bbd3b218a",
+      "excluded": null
+    },
+    {
+      "url": "https://rubyonrails.org/",
+      "timestamp": "20261022041826",
+      "wayback_url": "https://web.archive.org/web/20261022041826id_/https://rubyonrails.org/",
+      "week": "2026-W43",
+      "status": 200,
+      "byte_size": 25064,
+      "sha256": "80d3ccdb2497d0df9397d9dc94e35ed432500be3ac13edc68caddb0bbd3b218a",
+      "excluded": null
+    },
+    {
+      "url": "https://rubyonrails.org/",
+      "timestamp": "20261027020253",
+      "wayback_url": "https://web.archive.org/web/20261027020253id_/https://rubyonrails.org/",
+      "week": "2026-W44",
+      "status": 200,
+      "byte_size": 25064,
+      "sha256": "80d3ccdb2497d0df9397d9dc94e35ed432500be3ac13edc68caddb0bbd3b218a",
+      "excluded": null
+    },
+    {
+      "url": "https://rubyonrails.org/",
+      "timestamp": "20261102033559",
+      "wayback_url": "https://web.archive.org/web/20261102033559id_/https://rubyonrails.org/",
+      "week": "2026-W45",
+      "status": 200,
+      "byte_size": 25064,
+      "sha256": "80d3ccdb2497d0df9397d9dc94e35ed432500be3ac13edc68caddb0bbd3b218a",
+      "excluded": null
+    },
+    {
+      "url": "https://rubyonrails.org/",
+      "timestamp": "20261109021032",
+      "wayback_url": "https://web.archive.org/web/20261109021032id_/https://rubyonrails.org/",
+      "week": "2026-W46",
+      "status": 200,
+      "byte_size": 25071,
+      "sha256": "f9e55a5248a1706b181c92a3cb8eb7054703b9158a0fff188c3187946c94cdb8",
+      "excluded": null
+    },
+    {
+      "url": "https://rubyonrails.org/",
+      "timestamp": "20261116120058",
+      "wayback_url": "https://web.archive.org/web/20261116120058id_/https://rubyonrails.org/",
+      "week": "2026-W47",
+      "status": 200,
+      "byte_size": 25131,
+      "sha256": "10330a7a2f8dd075a48ea55923e1327772d2b508f0c412856f818c9ab2a90bce",
+      "excluded": null
+    },
+    {
+      "url": "https://rubyonrails.org/",
+      "timestamp": "20261123021400",
+      "wayback_url": "https://web.archive.org/web/20261123021400id_/https://rubyonrails.org/",
+      "week": "2026-W48",
+      "status": 200,
+      "byte_size": 25131,
+      "sha256": "10330a7a2f8dd075a48ea55923e1327772d2b508f0c412856f818c9ab2a90bce",
+      "excluded": null
+    },
+    {
+      "url": "https://rubyonrails.org/",
+      "timestamp": "20261130234657",
+      "wayback_url": "https://web.archive.org/web/20261130234657id_/https://rubyonrails.org/",
+      "week": "2026-W49",
+      "status": 200,
+      "byte_size": 25131,
+      "sha256": "10330a7a2f8dd075a48ea55923e1327772d2b508f0c412856f818c9ab2a90bce",
+      "excluded": null
+    },
+    {
+      "url": "https://rubyonrails.org/",
+      "timestamp": "20261207054441",
+      "wayback_url": "https://web.archive.org/web/20261207054441id_/https://rubyonrails.org/",
+      "week": "2026-W50",
+      "status": 200,
+      "byte_size": 25131,
+      "sha256": "10330a7a2f8dd075a48ea55923e1327772d2b508f0c412856f818c9ab2a90bce",
+      "excluded": null
+    }
+  ]
+}

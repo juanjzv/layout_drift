@@ -1,0 +1,177 @@
+{
+  "page": "wikipedia_main_page",
+  "url": "https://en.wikipedia.org/wiki/Main_Page",
+  "from": "20260901",
+  "to": "20261210",
+  "weeks": [
+    "2026-W36",
+    "2026-W37",
+    "2026-W38",
+    "2026-W39",
+    "2026-W40",
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "2026-W49",
+    "2026-W50"
+  ],
+  "gaps": [],
+  "captures_found": 15,
+  "captures": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Main_Page",
+      "timestamp": "20260901015340",
+      "wayback_url": "https://web.archive.org/web/20260901015340id_/https://en.wikipedia.org/wiki/Main_Page",
+      "week": "2026-W36",
+      "status": 200,
+      "byte_size": 253361,
+      "sha256": "c00bdc101712befc93ec688942ef4f5be90619a255ca353fdb782833ff07ca72",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Main_Page",
+      "timestamp": "20260907000018",
+      "wayback_url": "https://web.archive.org/web/20260907000018id_/https://en.wikipedia.org/wiki/Main_Page",
+      "week": "2026-W37",
+      "status": 200,
+      "byte_size": 258091,
+      "sha256": "418cac639c7712ad0b1a8875f573dc8951fcca58b1f12e6a1fbf1bdab746fca7",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Main_Page",
+      "timestamp": "20260914020341",
+      "wayback_url": "https://web.archive.org/web/20260914020341id_/https://en.wikipedia.org/wiki/Main_Page",
+      "week": "2026-W38",
+      "status": 200,
+      "byte_size": 257711,
+      "sha256": "105ad9b600a40eb6cd1ffa0b511d52e5376ec31bc2a5cc367ee9d526ad1128b2",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Main_Page",
+      "timestamp": "20260921013114",
+      "wayback_url": "https://web.archive.org/web/20260921013114id_/https://en.wikipedia.org/wiki/Main_Page",
+      "week": "2026-W39",
+      "status": 200,
+      "byte_size": 260428,
+      "sha256": "209ab54346e82acdb3864a6e55926252eb882e07fa9355b194f2e312bc3d727d",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Main_Page",
+      "timestamp": "20260928003806",
+      "wayback_url": "https://web.archive.org/web/20260928003806id_/https://en.wikipedia.org/wiki/Main_Page",
+      "week": "2026-W40",
+      "status": 200,
+      "byte_size": 258025,
+      "sha256": "96f5acffb1301c1ac8898c59100f956faddd248d996173618b5e08eb2e000156",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Main_Page",
+      "timestamp": "20261005000521",
+      "wayback_url": "https://web.archive.org/web/20261005000521id_/https://en.wikipedia.org/wiki/Main_Page",
+      "week": "2026-W41",
+      "status": 200,
+      "byte_size": 260400,
+      "sha256": "ee0dc7541d719c60326a965810a45b9b2b3f234e14158a4de80df0ed7065052c",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Main_Page",
+      "timestamp": "20261012000106",
+      "wayback_url": "https://web.archive.org/web/20261012000106id_/https://en.wikipedia.org/wiki/Main_Page",
+      "week": "2026-W42",
+      "status": 200,
+      "byte_size": 259295,
+      "sha256": "9a97c5ed74a19ab1d8bf7f3b57a9cd31d4627c0915e37e74aed93fa8dd9973cf",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Main_Page",
+      "timestamp": "20261019003513",
+      "wayback_url": "https://web.archive.org/web/20261019003513id_/https://en.wikipedia.org/wiki/Main_Page",
+      "week": "2026-W43",
+      "status": 200,
+      "byte_size": 264524,
+      "sha256": "7948de20cfaa39bacee85a0ffb131f9e7c6c152c7ba3b7b08dd1b293cb1caf2f",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Main_Page",
+      "timestamp": "20261026012645",
+      "wayback_url": "https://web.archive.org/web/20261026012645id_/https://en.wikipedia.org/wiki/Main_Page",
+      "week": "2026-W44",
+      "status": 200,
+      "byte_size": 263188,
+      "sha256": "e2424e298a4a2198defe4a8ac67e2512ac0a5a4f3b44ba2e795bc3ae369b67be",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Main_Page",
+      "timestamp": "20261102003021",
+      "wayback_url": "https://web.archive.org/web/20261102003021id_/https://en.wikipedia.org/wiki/Main_Page",
+      "week": "2026-W45",
+      "status": 200,
+      "byte_size": 260308,
+      "sha256": "380a4a341518934d841bede0e60869fa41971e44a28e2e40e84b6e0d57c35d8b",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Main_Page",
+      "timestamp": "20261109001242",
+      "wayback_url": "https://web.archive.org/web/20261109001242id_/https://en.wikipedia.org/wiki/Main_Page",
+      "week": "2026-W46",
+      "status": 200,
+      "byte_size": 264452,
+      "sha256": "88c18b0dea839f6e45dbef646a803a475cea86c82bb87d2a5537502e1c335d18",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Main_Page",
+      "timestamp": "20261116001426",
+      "wayback_url": "https://web.archive.org/web/20261116001426id_/https://en.wikipedia.org/wiki/Main_Page",
+      "week": "2026-W47",
+      "status": 200,
+      "byte_size": 269676,
+      "sha256": "28073e29235422959c23321c587b1ab732c01fb3ed9f8b1a2d210fa5b1dda71e",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Main_Page",
+      "timestamp": "20261123005040",
+      "wayback_url": "https://web.archive.org/web/20261123005040id_/https://en.wikipedia.org/wiki/Main_Page",
+      "week": "2026-W48",
+      "status": 200,
+      "byte_size": 264805,
+      "sha256": "ae6d20208d28823cd92a67b6bcaeac0a2ed89762fa76809d831fc185a039395d",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Main_Page",
+      "timestamp": "20261130001034",
+      "wayback_url": "https://web.archive.org/web/20261130001034id_/https://en.wikipedia.org/wiki/Main_Page",
+      "week": "2026-W49",
+      "status": 200,
+      "byte_size": 266606,
+      "sha256": "b6c536825d4e1c38d9242cc67d1814873da7824a5fb172b2bd0c0abc91c68080",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Main_Page",
+      "timestamp": "20261207011909",
+      "wayback_url": "https://web.archive.org/web/20261207011909id_/https://en.wikipedia.org/wiki/Main_Page",
+      "week": "2026-W50",
+      "status": 200,
+      "byte_size": 264569,
+      "sha256": "2eff62436c4539980192028c03b2ee711fc96455fc936166dec50298137c55a7",
+      "excluded": null
+    }
+  ]
+}
