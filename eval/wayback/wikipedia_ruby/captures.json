@@ -1,0 +1,177 @@
+{
+  "page": "wikipedia_ruby",
+  "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+  "from": "20260901",
+  "to": "20261210",
+  "weeks": [
+    "2026-W36",
+    "2026-W37",
+    "2026-W38",
+    "2026-W39",
+    "2026-W40",
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "2026-W49",
+    "2026-W50"
+  ],
+  "gaps": [],
+  "captures_found": 15,
+  "captures": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "timestamp": "20260901090603",
+      "wayback_url": "https://web.archive.org/web/20260901090603id_/https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "week": "2026-W36",
+      "status": 200,
+      "byte_size": 583935,
+      "sha256": "68e3bdfde9b3e227c68ccb0df40726507f2505df1029eba3b3c2d20e0a984c81",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "timestamp": "20260908090342",
+      "wayback_url": "https://web.archive.org/web/20260908090342id_/https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "week": "2026-W37",
+      "status": 200,
+      "byte_size": 584068,
+      "sha256": "ac7c7661c2e5c7f655c92031c08a405bf7059b49ed0804d5265e3b3568926d4d",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "timestamp": "20260914063239",
+      "wayback_url": "https://web.archive.org/web/20260914063239id_/https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "week": "2026-W38",
+      "status": 200,
+      "byte_size": 587825,
+      "sha256": "bcb2813c23d9916e95f2f00eac464302b2c8e3bca5ea14bd0c723fb04437267f",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "timestamp": "20260921040705",
+      "wayback_url": "https://web.archive.org/web/20260921040705id_/https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "week": "2026-W39",
+      "status": 200,
+      "byte_size": 587723,
+      "sha256": "58bf83173721b07e3b7da9ded3f395c0ad2f3950aba28932aa235b0d3f97fe81",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "timestamp": "20260928003214",
+      "wayback_url": "https://web.archive.org/web/20260928003214id_/https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "week": "2026-W40",
+      "status": 200,
+      "byte_size": 587744,
+      "sha256": "aaef582bd33c5d8870efce8501cc942e4cc655ceec84edd04f53ccf533972d9d",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "timestamp": "20261005053008",
+      "wayback_url": "https://web.archive.org/web/20261005053008id_/https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "week": "2026-W41",
+      "status": 200,
+      "byte_size": 587848,
+      "sha256": "5877bec072ff8074acffe8f6ec67471ee918152acd288a5c0185a6dc1813f0e5",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "timestamp": "20261012001418",
+      "wayback_url": "https://web.archive.org/web/20261012001418id_/https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "week": "2026-W42",
+      "status": 200,
+      "byte_size": 588136,
+      "sha256": "f781ee39ad535dd7c4e1090ca5a63270398f193705aa644fdc8bf7aeb2c91d94",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "timestamp": "20261019010202",
+      "wayback_url": "https://web.archive.org/web/20261019010202id_/https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "week": "2026-W43",
+      "status": 200,
+      "byte_size": 588070,
+      "sha256": "bef4f7d32a983ef9b985b2ab159e8cb1b904b1da843d40d9d5972ab835b1dfd5",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "timestamp": "20261027102711",
+      "wayback_url": "https://web.archive.org/web/20261027102711id_/https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "week": "2026-W44",
+      "status": 200,
+      "byte_size": 561556,
+      "sha256": "033a5d2f88bdc4571fd7e22f9108df12e9825a1e4914dbfc12eb2da63c284250",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "timestamp": "20261102093746",
+      "wayback_url": "https://web.archive.org/web/20261102093746id_/https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "week": "2026-W45",
+      "status": 200,
+      "byte_size": 561508,
+      "sha256": "75df93d3aa7083e08839142b5cfc80184786fb1060e41f58cef826c1c7b1b865",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "timestamp": "20261109110745",
+      "wayback_url": "https://web.archive.org/web/20261109110745id_/https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "week": "2026-W46",
+      "status": 200,
+      "byte_size": 561356,
+      "sha256": "5e5fada2d7d4767d882941944c95ff6a401e1c565612cd8d04d5ac953136b43e",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "timestamp": "20261116011628",
+      "wayback_url": "https://web.archive.org/web/20261116011628id_/https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "week": "2026-W47",
+      "status": 200,
+      "byte_size": 562519,
+      "sha256": "c3e7a310699f3023393214c4334def84d26e5f9cd8adf0954636d6567f720fdd",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "timestamp": "20261123082124",
+      "wayback_url": "https://web.archive.org/web/20261123082124id_/https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "week": "2026-W48",
+      "status": 200,
+      "byte_size": 562648,
+      "sha256": "09246a8afaf1be263d709f070abc592b7cfde46819aa75a0e4dd5e01579df045",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "timestamp": "20261130052200",
+      "wayback_url": "https://web.archive.org/web/20261130052200id_/https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "week": "2026-W49",
+      "status": 200,
+      "byte_size": 594190,
+      "sha256": "250b50bc78aed8007a9ca5bf51ac8fc0a107ad44bfba169ca636593137851114",
+      "excluded": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "timestamp": "20261207183556",
+      "wayback_url": "https://web.archive.org/web/20261207183556id_/https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "week": "2026-W50",
+      "status": 200,
+      "byte_size": 594202,
+      "sha256": "9b634c1cb001be81a3235d14b8ef92e53e68eed8f42b0f94834a51561beb0667",
+      "excluded": null
+    }
+  ]
+}

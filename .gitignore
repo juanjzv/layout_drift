@@ -5,3 +5,11 @@ coverage
 .yardoc
 /grok-*
 /grok.*
+eval/wayback/hacker_news/*.html
+eval/wayback/github_trending/*.html
+eval/wayback/data_gov/*.html
+eval/wayback/rubygems/*.html
+eval/wayback/rubyonrails/*.html
+eval/wayback/wikipedia_main_page/*.html
+eval/wayback/wikipedia_ruby/*.html
+eval/wayback/**/*.tmp

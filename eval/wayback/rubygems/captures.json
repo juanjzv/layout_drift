@@ -1,0 +1,169 @@
+{
+  "page": "rubygems",
+  "url": "https://rubygems.org/",
+  "from": "20260901",
+  "to": "20261210",
+  "weeks": [
+    "2026-W36",
+    "2026-W37",
+    "2026-W38",
+    "2026-W39",
+    "2026-W40",
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "2026-W49",
+    "2026-W50"
+  ],
+  "gaps": [
+    "2026-W38"
+  ],
+  "captures_found": 14,
+  "captures": [
+    {
+      "url": "https://rubygems.org/",
+      "timestamp": "20260901051416",
+      "wayback_url": "https://web.archive.org/web/20260901051416id_/https://rubygems.org/",
+      "week": "2026-W36",
+      "status": 200,
+      "byte_size": 38491,
+      "sha256": "fdbc68d47939f19835f522563fa3d8369de4deed318d6b6ed974ef131993ca8d",
+      "excluded": null
+    },
+    {
+      "url": "https://rubygems.org/",
+      "timestamp": "20260907233119",
+      "wayback_url": "https://web.archive.org/web/20260907233119id_/https://rubygems.org/",
+      "week": "2026-W37",
+      "status": 200,
+      "byte_size": 39076,
+      "sha256": "27da33c56b42cc08b89c71ba9ea449167cf1b6f50b2fce48664395f6be441bc7",
+      "excluded": null
+    },
+    {
+      "url": "https://rubygems.org/",
+      "timestamp": "20260921122915",
+      "wayback_url": "https://web.archive.org/web/20260921122915id_/https://rubygems.org/",
+      "week": "2026-W39",
+      "status": 200,
+      "byte_size": 38068,
+      "sha256": "d9c2e38114a1d33b7eb1490c490486adb879ca2be55ca3fbee49d810c0d0b724",
+      "excluded": null
+    },
+    {
+      "url": "https://rubygems.org/",
+      "timestamp": "20261001112033",
+      "wayback_url": "https://web.archive.org/web/20261001112033id_/https://rubygems.org/",
+      "week": "2026-W40",
+      "status": 200,
+      "byte_size": 35397,
+      "sha256": "3c23b2b19788f8958f8e394d7cdd3d0f8fe46195d92dfae912d08e484f270139",
+      "excluded": null
+    },
+    {
+      "url": "https://rubygems.org/",
+      "timestamp": "20261006074456",
+      "wayback_url": "https://web.archive.org/web/20261006074456id_/https://rubygems.org/",
+      "week": "2026-W41",
+      "status": 200,
+      "byte_size": 35397,
+      "sha256": "53e8a32e9645d239f6a7fbf249ae9bd15e69b5596ecfc5e44880b05b1c9a61c9",
+      "excluded": null
+    },
+    {
+      "url": "https://rubygems.org/",
+      "timestamp": "20261012231339",
+      "wayback_url": "https://web.archive.org/web/20261012231339id_/https://rubygems.org/",
+      "week": "2026-W42",
+      "status": 200,
+      "byte_size": 36405,
+      "sha256": "02781c65e49954973e47bc4506351811460f597944f0d30e66b840688dda0950",
+      "excluded": null
+    },
+    {
+      "url": "https://rubygems.org/",
+      "timestamp": "20261019134002",
+      "wayback_url": "https://web.archive.org/web/20261019134002id_/https://rubygems.org/",
+      "week": "2026-W43",
+      "status": 200,
+      "byte_size": 36275,
+      "sha256": "ef71c3aa3393602e473e4e82f61527a41b06222088dfa9a99b22dc113a4d3407",
+      "excluded": null
+    },
+    {
+      "url": "https://rubygems.org/",
+      "timestamp": "20261029075918",
+      "wayback_url": "https://web.archive.org/web/20261029075918id_/https://rubygems.org/",
+      "week": "2026-W44",
+      "status": 200,
+      "byte_size": 36689,
+      "sha256": "61070dd4055eab27588013d5351181ffc9f4536cc46aeb011ad512d38e9b1c44",
+      "excluded": null
+    },
+    {
+      "url": "https://rubygems.org/",
+      "timestamp": "20261104041710",
+      "wayback_url": "https://web.archive.org/web/20261104041710id_/https://rubygems.org/",
+      "week": "2026-W45",
+      "status": 200,
+      "byte_size": 36689,
+      "sha256": "a6840c9ef01bd63c5e965784478a3ada2e83445aae8a729f6b0f3f92518a51b5",
+      "excluded": null
+    },
+    {
+      "url": "https://rubygems.org/",
+      "timestamp": "20261109014230",
+      "wayback_url": "https://web.archive.org/web/20261109014230id_/https://rubygems.org/",
+      "week": "2026-W46",
+      "status": 200,
+      "byte_size": 36689,
+      "sha256": "d4720a9a2ba843aa4c0ae5b9324fba2d3073657ce1cfa7c4071efc5d897795b2",
+      "excluded": null
+    },
+    {
+      "url": "https://rubygems.org/",
+      "timestamp": "20261116155918",
+      "wayback_url": "https://web.archive.org/web/20261116155918id_/https://rubygems.org/",
+      "week": "2026-W47",
+      "status": 200,
+      "byte_size": 36689,
+      "sha256": "d4b1f3ab9ce7e3892c51fb58264e765256fedb48227a880ab73e3639af0fc021",
+      "excluded": null
+    },
+    {
+      "url": "https://rubygems.org/",
+      "timestamp": "20261123043116",
+      "wayback_url": "https://web.archive.org/web/20261123043116id_/https://rubygems.org/",
+      "week": "2026-W48",
+      "status": 200,
+      "byte_size": 36689,
+      "sha256": "6a7f6d8d3510c935090465ebd4239852261fa8e007d60c81c312b15fc80e0580",
+      "excluded": null
+    },
+    {
+      "url": "https://rubygems.org/",
+      "timestamp": "20261130112022",
+      "wayback_url": "https://web.archive.org/web/20261130112022id_/https://rubygems.org/",
+      "week": "2026-W49",
+      "status": 200,
+      "byte_size": 41443,
+      "sha256": "0f3f478f310bee0ca84d49bfa4716eea5669e4892475e0af3659be5d1fd3c9a6",
+      "excluded": null
+    },
+    {
+      "url": "https://rubygems.org/",
+      "timestamp": "20261208194404",
+      "wayback_url": "https://web.archive.org/web/20261208194404id_/https://rubygems.org/",
+      "week": "2026-W50",
+      "status": 200,
+      "byte_size": 41441,
+      "sha256": "e2b87ea9c0895f4292f0ab1d52585f7c4f4f29af6d720dfc3ea3907caa747fa8",
+      "excluded": null
+    }
+  ]
+}

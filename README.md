@@ -113,6 +113,12 @@ Specs tagged `mongo` need MongoDB. The others do not.
 
 	bundle exec rspec --tag ~mongo
 
+## Wayback evaluation
+
+`script/wayback_backfill` reads `pages/*.yml` and saves captures under `eval/wayback/`. `script/wayback_compare` writes `eval/results/`. See `docs/evaluation.md`.
+
+Raw HTML under `eval/wayback/` is gitignored. `script/wayback_backfill` fetches it again.
+
 ## License
 
 The license is MIT. See [LICENSE](LICENSE).

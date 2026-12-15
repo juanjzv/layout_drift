@@ -1,0 +1,177 @@
+{
+  "page": "hacker_news",
+  "url": "https://news.ycombinator.com/",
+  "from": "20260901",
+  "to": "20261210",
+  "weeks": [
+    "2026-W36",
+    "2026-W37",
+    "2026-W38",
+    "2026-W39",
+    "2026-W40",
+    "2026-W41",
+    "2026-W42",
+    "2026-W43",
+    "2026-W44",
+    "2026-W45",
+    "2026-W46",
+    "2026-W47",
+    "2026-W48",
+    "2026-W49",
+    "2026-W50"
+  ],
+  "gaps": [],
+  "captures_found": 15,
+  "captures": [
+    {
+      "url": "https://news.ycombinator.com/",
+      "timestamp": "20260901004718",
+      "wayback_url": "https://web.archive.org/web/20260901004718id_/https://news.ycombinator.com/",
+      "week": "2026-W36",
+      "status": 200,
+      "byte_size": 34542,
+      "sha256": "c2bb54e8933a2e85ce919b1fee5034d673010ab81fb1635f9a2918c15aadb37c",
+      "excluded": null
+    },
+    {
+      "url": "https://news.ycombinator.com/",
+      "timestamp": "20260907005928",
+      "wayback_url": "https://web.archive.org/web/20260907005928id_/https://news.ycombinator.com/",
+      "week": "2026-W37",
+      "status": 200,
+      "byte_size": 34378,
+      "sha256": "8804b53cf395a96050c79e86d476dad81a2a1da1c5738dbec5f6c7ff637819a9",
+      "excluded": null
+    },
+    {
+      "url": "https://news.ycombinator.com/",
+      "timestamp": "20260914002321",
+      "wayback_url": "https://web.archive.org/web/20260914002321id_/https://news.ycombinator.com/",
+      "week": "2026-W38",
+      "status": 200,
+      "byte_size": 34592,
+      "sha256": "02645ed60feb55c4c3ae0bf2de01b39c2b64fac32abcff995863461d3c5612cb",
+      "excluded": null
+    },
+    {
+      "url": "https://news.ycombinator.com/",
+      "timestamp": "20260921020722",
+      "wayback_url": "https://web.archive.org/web/20260921020722id_/https://news.ycombinator.com/",
+      "week": "2026-W39",
+      "status": 200,
+      "byte_size": 34319,
+      "sha256": "049f931101c4eeef6dc9f815891fd4b378428f2ef672d54db598fa9da25bdaaf",
+      "excluded": null
+    },
+    {
+      "url": "https://news.ycombinator.com/",
+      "timestamp": "20260928043023",
+      "wayback_url": "https://web.archive.org/web/20260928043023id_/https://news.ycombinator.com/",
+      "week": "2026-W40",
+      "status": 200,
+      "byte_size": 34786,
+      "sha256": "008e3e83785ee987a475d9819660894b107037a33970133f37c8866766115ae0",
+      "excluded": null
+    },
+    {
+      "url": "https://news.ycombinator.com/",
+      "timestamp": "20261005000602",
+      "wayback_url": "https://web.archive.org/web/20261005000602id_/https://news.ycombinator.com/",
+      "week": "2026-W41",
+      "status": 200,
+      "byte_size": 34504,
+      "sha256": "7ea9e60b76649424ddfbd251466ca3ec64938dc1c996aeefe4d3bd6c26d7d8e9",
+      "excluded": null
+    },
+    {
+      "url": "https://news.ycombinator.com/",
+      "timestamp": "20261012000630",
+      "wayback_url": "https://web.archive.org/web/20261012000630id_/https://news.ycombinator.com/",
+      "week": "2026-W42",
+      "status": 200,
+      "byte_size": 33890,
+      "sha256": "d0536ff8fe0b287ded1074efbe39ec67bd997b570a15eef1ba8e6bc00618e6df",
+      "excluded": null
+    },
+    {
+      "url": "https://news.ycombinator.com/",
+      "timestamp": "20261019003946",
+      "wayback_url": "https://web.archive.org/web/20261019003946id_/https://news.ycombinator.com/",
+      "week": "2026-W43",
+      "status": 200,
+      "byte_size": 34667,
+      "sha256": "8b9873ba1d20a5698333b23dad2e7b2b46f4cb17d09787333ded950e7757d350",
+      "excluded": null
+    },
+    {
+      "url": "https://news.ycombinator.com/",
+      "timestamp": "20261026000530",
+      "wayback_url": "https://web.archive.org/web/20261026000530id_/https://news.ycombinator.com/",
+      "week": "2026-W44",
+      "status": 200,
+      "byte_size": 34582,
+      "sha256": "ebcd74cbb5faebddb11a0194b476d80140ef32adfcdf0b751da2fba2c4d123c0",
+      "excluded": null
+    },
+    {
+      "url": "https://news.ycombinator.com/",
+      "timestamp": "20261102000030",
+      "wayback_url": "https://web.archive.org/web/20261102000030id_/https://news.ycombinator.com/",
+      "week": "2026-W45",
+      "status": 200,
+      "byte_size": 35032,
+      "sha256": "e524329243a6833a8aa120faf669565eb6c6395222e649d5c953a354a718c5b3",
+      "excluded": null
+    },
+    {
+      "url": "https://news.ycombinator.com/",
+      "timestamp": "20261109000029",
+      "wayback_url": "https://web.archive.org/web/20261109000029id_/https://news.ycombinator.com/",
+      "week": "2026-W46",
+      "status": 200,
+      "byte_size": 33683,
+      "sha256": "74fd8be4fd4eaea59c91b12c9fab4aeecd5bb7a9705f53bec5d027390b36f7f0",
+      "excluded": null
+    },
+    {
+      "url": "https://news.ycombinator.com/",
+      "timestamp": "20261116000157",
+      "wayback_url": "https://web.archive.org/web/20261116000157id_/https://news.ycombinator.com/",
+      "week": "2026-W47",
+      "status": 200,
+      "byte_size": 34119,
+      "sha256": "c1c8899af50f57de270bb59036bfe706bb0b3e9dde2b9f0765d66ef56fb4d12c",
+      "excluded": null
+    },
+    {
+      "url": "https://news.ycombinator.com/",
+      "timestamp": "20261123005602",
+      "wayback_url": "https://web.archive.org/web/20261123005602id_/https://news.ycombinator.com/",
+      "week": "2026-W48",
+      "status": 200,
+      "byte_size": 34128,
+      "sha256": "64a7fd791fe13e8989ddd9dab86919d2d66a7644906149daee862aabf3441766",
+      "excluded": null
+    },
+    {
+      "url": "https://news.ycombinator.com/",
+      "timestamp": "20261130001017",
+      "wayback_url": "https://web.archive.org/web/20261130001017id_/https://news.ycombinator.com/",
+      "week": "2026-W49",
+      "status": 200,
+      "byte_size": 32865,
+      "sha256": "586b19f866810e93edcaf72b72e482488178299ab5b6b357e7a2f66f68f4ab8e",
+      "excluded": null
+    },
+    {
+      "url": "https://news.ycombinator.com/",
+      "timestamp": "20261207005708",
+      "wayback_url": "https://web.archive.org/web/20261207005708id_/https://news.ycombinator.com/",
+      "week": "2026-W50",
+      "status": 200,
+      "byte_size": 32449,
+      "sha256": "5b996f7b6315fd0189a3733ca9a8f3fcc7ceef13bf571c5ee36c0a8f00f51bcb",
+      "excluded": null
+    }
+  ]
+}

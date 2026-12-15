@@ -1,0 +1,557 @@
+{
+  "page": "hacker_news",
+  "url": "https://news.ycombinator.com/",
+  "weeks_in_window": 15,
+  "captures_found": 15,
+  "captures_fetched": 15,
+  "gaps": [],
+  "excluded": [],
+  "comparisons": [
+    {
+      "baseline_timestamp": "20260901004718",
+      "new_timestamp": "20260907005928",
+      "verdict": "page changed, 4 selectors broke",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "titles",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "stories",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "scores",
+          "status": "content_changed",
+          "baseline_count": 29,
+          "new_count": 29
+        },
+        {
+          "name": "sites",
+          "status": "count_changed",
+          "baseline_count": 29,
+          "new_count": 30
+        },
+        {
+          "name": "more",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 4 selectors broke\n\ntitles                       content_changed  30 -> 30\nstories                      content_changed  30 -> 30\nscores                       content_changed  29 -> 29\nsites                        count_changed    29 -> 30\nmore                         ok               1 -> 1\n\ntags changed\n  a 225 -> 226\n  span 238 -> 240\nids added\n  49522092\n  49531619\n  49540090\n  49540637\n  49542123\n  49546198\n  49554622\n  49555114\n  (109 more)\nids removed\n  49424322\n  49446091\n  49455557\n  49467636\n  49467700\n  49476239\n  49489376\n  49494181\n  (109 more)"
+    },
+    {
+      "baseline_timestamp": "20260907005928",
+      "new_timestamp": "20260914002321",
+      "verdict": "page changed, 4 selectors broke",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "titles",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "stories",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "scores",
+          "status": "count_changed",
+          "baseline_count": 29,
+          "new_count": 30
+        },
+        {
+          "name": "sites",
+          "status": "count_changed",
+          "baseline_count": 30,
+          "new_count": 29
+        },
+        {
+          "name": "more",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 4 selectors broke\n\ntitles                       content_changed  30 -> 30\nstories                      content_changed  30 -> 30\nscores                       count_changed    29 -> 30\nsites                        count_changed    30 -> 29\nmore                         ok               1 -> 1\n\ntags changed\n  a 226 -> 228\n  center 31 -> 32\n  div 29 -> 30\n  img 3 -> 2\n  span 240 -> 241\nids added\n  49638071\n  49642645\n  49643059\n  49645547\n  49649164\n  49651567\n  49653311\n  49674050\n  (112 more)\nids removed\n  49522092\n  49531619\n  49540090\n  49540637\n  49542123\n  49546198\n  49554622\n  49555114\n  (109 more)"
+    },
+    {
+      "baseline_timestamp": "20260914002321",
+      "new_timestamp": "20260921020722",
+      "verdict": "page changed, 4 selectors broke",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "titles",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "stories",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "scores",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "sites",
+          "status": "count_changed",
+          "baseline_count": 29,
+          "new_count": 30
+        },
+        {
+          "name": "more",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 4 selectors broke\n\ntitles                       content_changed  30 -> 30\nstories                      content_changed  30 -> 30\nscores                       content_changed  30 -> 30\nsites                        count_changed    29 -> 30\nmore                         ok               1 -> 1\n\ntags changed\n  a 228 -> 229\n  span 241 -> 243\nids added\n  49768336\n  49768347\n  49771110\n  49771218\n  49772961\n  49774521\n  49775499\n  49776523\n  (112 more)\nids removed\n  49638071\n  49642645\n  49643059\n  49645547\n  49649164\n  49651567\n  49653311\n  49674050\n  (112 more)"
+    },
+    {
+      "baseline_timestamp": "20260921020722",
+      "new_timestamp": "20260928043023",
+      "verdict": "page changed, 4 selectors broke",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "titles",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "stories",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "scores",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "sites",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "more",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 4 selectors broke\n\ntitles                       content_changed  30 -> 30\nstories                      content_changed  30 -> 30\nscores                       content_changed  30 -> 30\nsites                        content_changed  30 -> 30\nmore                         ok               1 -> 1\n\nids added\n  49844266\n  49844629\n  49845284\n  49849409\n  49851795\n  49852600\n  49853476\n  49856885\n  (112 more)\nids removed\n  49768336\n  49768347\n  49771110\n  49771218\n  49772961\n  49774521\n  49775499\n  49776523\n  (112 more)"
+    },
+    {
+      "baseline_timestamp": "20260928043023",
+      "new_timestamp": "20261005000602",
+      "verdict": "page changed, 4 selectors broke",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "titles",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "stories",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "scores",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "sites",
+          "status": "count_changed",
+          "baseline_count": 30,
+          "new_count": 29
+        },
+        {
+          "name": "more",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 4 selectors broke\n\ntitles                       content_changed  30 -> 30\nstories                      content_changed  30 -> 30\nscores                       content_changed  30 -> 30\nsites                        count_changed    30 -> 29\nmore                         ok               1 -> 1\n\ntags added\n  u 1\ntags changed\n  br 3 -> 4\n  center 32 -> 33\n  span 243 -> 241\nids added\n  49910465\n  49916753\n  49917536\n  49930439\n  49933461\n  49934078\n  49939308\n  49943637\n  (112 more)\nids removed\n  49844266\n  49844629\n  49845284\n  49849409\n  49851795\n  49852600\n  49853476\n  49856885\n  (112 more)"
+    },
+    {
+      "baseline_timestamp": "20261005000602",
+      "new_timestamp": "20261012000630",
+      "verdict": "page changed, 4 selectors broke",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "titles",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "stories",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "scores",
+          "status": "count_changed",
+          "baseline_count": 30,
+          "new_count": 29
+        },
+        {
+          "name": "sites",
+          "status": "content_changed",
+          "baseline_count": 29,
+          "new_count": 29
+        },
+        {
+          "name": "more",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 4 selectors broke\n\ntitles                       content_changed  30 -> 30\nstories                      content_changed  30 -> 30\nscores                       count_changed    30 -> 29\nsites                        content_changed  29 -> 29\nmore                         ok               1 -> 1\n\ntags changed\n  a 229 -> 226\n  center 33 -> 32\n  div 30 -> 29\n  img 2 -> 3\n  span 241 -> 238\nids added\n  50021989\n  50033486\n  50033601\n  50036023\n  50039092\n  50039291\n  50041540\n  50042330\n  (109 more)\nids removed\n  49910465\n  49916753\n  49917536\n  49930439\n  49933461\n  49934078\n  49939308\n  49943637\n  (112 more)"
+    },
+    {
+      "baseline_timestamp": "20261012000630",
+      "new_timestamp": "20261019003946",
+      "verdict": "page changed, 4 selectors broke",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "titles",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "stories",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "scores",
+          "status": "count_changed",
+          "baseline_count": 29,
+          "new_count": 30
+        },
+        {
+          "name": "sites",
+          "status": "count_changed",
+          "baseline_count": 29,
+          "new_count": 30
+        },
+        {
+          "name": "more",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 4 selectors broke\n\ntitles                       content_changed  30 -> 30\nstories                      content_changed  30 -> 30\nscores                       count_changed    29 -> 30\nsites                        count_changed    29 -> 30\nmore                         ok               1 -> 1\n\ntags changed\n  a 226 -> 230\n  center 32 -> 33\n  div 29 -> 30\n  img 3 -> 2\n  span 238 -> 243\nids added\n  50090927\n  50093020\n  50096110\n  50098148\n  50111537\n  50118165\n  50122058\n  50123123\n  (112 more)\nids removed\n  50021989\n  50033486\n  50033601\n  50036023\n  50039092\n  50039291\n  50041540\n  50042330\n  (109 more)"
+    },
+    {
+      "baseline_timestamp": "20261019003946",
+      "new_timestamp": "20261026000530",
+      "verdict": "page changed, 4 selectors broke",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "titles",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "stories",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "scores",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "sites",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "more",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 4 selectors broke\n\ntitles                       content_changed  30 -> 30\nstories                      content_changed  30 -> 30\nscores                       content_changed  30 -> 30\nsites                        content_changed  30 -> 30\nmore                         ok               1 -> 1\n\nids added\n  50185534\n  50195769\n  50196623\n  50197108\n  50208628\n  50213610\n  50218633\n  50223435\n  (112 more)\nids removed\n  50090927\n  50093020\n  50096110\n  50098148\n  50111537\n  50118165\n  50122058\n  50123123\n  (112 more)"
+    },
+    {
+      "baseline_timestamp": "20261026000530",
+      "new_timestamp": "20261102000030",
+      "verdict": "page changed, 4 selectors broke",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "titles",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "stories",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "scores",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "sites",
+          "status": "count_changed",
+          "baseline_count": 30,
+          "new_count": 29
+        },
+        {
+          "name": "more",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 4 selectors broke\n\ntitles                       content_changed  30 -> 30\nstories                      content_changed  30 -> 30\nscores                       content_changed  30 -> 30\nsites                        count_changed    30 -> 29\nmore                         ok               1 -> 1\n\ntags changed\n  a 230 -> 229\n  span 243 -> 241\nids added\n  50271106\n  50280131\n  50290533\n  50299427\n  50299811\n  50303088\n  50308754\n  50313227\n  (112 more)\nids removed\n  50185534\n  50195769\n  50196623\n  50197108\n  50208628\n  50213610\n  50218633\n  50223435\n  (112 more)"
+    },
+    {
+      "baseline_timestamp": "20261102000030",
+      "new_timestamp": "20261109000029",
+      "verdict": "page changed, 4 selectors broke",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "titles",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "stories",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "scores",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "sites",
+          "status": "content_changed",
+          "baseline_count": 29,
+          "new_count": 29
+        },
+        {
+          "name": "more",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 4 selectors broke\n\ntitles                       content_changed  30 -> 30\nstories                      content_changed  30 -> 30\nscores                       content_changed  30 -> 30\nsites                        content_changed  29 -> 29\nmore                         ok               1 -> 1\n\ntags removed\n  u 1\ntags changed\n  a 229 -> 228\n  br 4 -> 3\n  center 33 -> 32\nids added\n  50353814\n  50362963\n  50366821\n  50368481\n  50372838\n  50384664\n  50389923\n  50407882\n  (112 more)\nids removed\n  50271106\n  50280131\n  50290533\n  50299427\n  50299811\n  50303088\n  50308754\n  50313227\n  (112 more)"
+    },
+    {
+      "baseline_timestamp": "20261109000029",
+      "new_timestamp": "20261116000157",
+      "verdict": "page changed, 4 selectors broke",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "titles",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "stories",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "scores",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "sites",
+          "status": "content_changed",
+          "baseline_count": 29,
+          "new_count": 29
+        },
+        {
+          "name": "more",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 4 selectors broke\n\ntitles                       content_changed  30 -> 30\nstories                      content_changed  30 -> 30\nscores                       content_changed  30 -> 30\nsites                        content_changed  29 -> 29\nmore                         ok               1 -> 1\n\nids added\n  50452621\n  50463399\n  50465522\n  50465676\n  50482702\n  50492012\n  50505271\n  50506376\n  (112 more)\nids removed\n  50353814\n  50362963\n  50366821\n  50368481\n  50372838\n  50384664\n  50389923\n  50407882\n  (112 more)"
+    },
+    {
+      "baseline_timestamp": "20261116000157",
+      "new_timestamp": "20261123005602",
+      "verdict": "page changed, 4 selectors broke",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "titles",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "stories",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "scores",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "sites",
+          "status": "content_changed",
+          "baseline_count": 29,
+          "new_count": 29
+        },
+        {
+          "name": "more",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 4 selectors broke\n\ntitles                       content_changed  30 -> 30\nstories                      content_changed  30 -> 30\nscores                       content_changed  30 -> 30\nsites                        content_changed  29 -> 29\nmore                         ok               1 -> 1\n\nids added\n  50546124\n  50547698\n  50555002\n  50556249\n  50562207\n  50594182\n  50596133\n  50599762\n  (112 more)\nids removed\n  50452621\n  50463399\n  50465522\n  50465676\n  50482702\n  50492012\n  50505271\n  50506376\n  (112 more)"
+    },
+    {
+      "baseline_timestamp": "20261123005602",
+      "new_timestamp": "20261130001017",
+      "verdict": "page changed, 4 selectors broke",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "titles",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "stories",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "scores",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "sites",
+          "status": "count_changed",
+          "baseline_count": 29,
+          "new_count": 30
+        },
+        {
+          "name": "more",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 4 selectors broke\n\ntitles                       content_changed  30 -> 30\nstories                      content_changed  30 -> 30\nscores                       content_changed  30 -> 30\nsites                        count_changed    29 -> 30\nmore                         ok               1 -> 1\n\ntags changed\n  a 228 -> 199\n  span 241 -> 243\nids added\n  50665337\n  50666051\n  50667361\n  50670180\n  50671342\n  50678242\n  50680841\n  50686688\n  (112 more)\nids removed\n  50546124\n  50547698\n  50555002\n  50556249\n  50562207\n  50594182\n  50596133\n  50599762\n  (112 more)"
+    },
+    {
+      "baseline_timestamp": "20261130001017",
+      "new_timestamp": "20261207005708",
+      "verdict": "page changed, 4 selectors broke",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "titles",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "stories",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "scores",
+          "status": "count_changed",
+          "baseline_count": 30,
+          "new_count": 29
+        },
+        {
+          "name": "sites",
+          "status": "content_changed",
+          "baseline_count": 30,
+          "new_count": 30
+        },
+        {
+          "name": "more",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 4 selectors broke\n\ntitles                       content_changed  30 -> 30\nstories                      content_changed  30 -> 30\nscores                       count_changed    30 -> 29\nsites                        content_changed  30 -> 30\nmore                         ok               1 -> 1\n\ntags changed\n  a 199 -> 196\n  center 32 -> 31\n  div 30 -> 29\n  img 2 -> 3\n  span 243 -> 240\nids added\n  50716565\n  50716851\n  50736518\n  50754507\n  50762109\n  50765469\n  50766658\n  50779419\n  (109 more)\nids removed\n  50665337\n  50666051\n  50667361\n  50670180\n  50671342\n  50678242\n  50680841\n  50686688\n  (112 more)"
+    }
+  ]
+}

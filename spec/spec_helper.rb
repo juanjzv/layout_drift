@@ -1,6 +1,9 @@
 # frozen_string_literal: true
 
+$LOAD_PATH.unshift(File.expand_path('../eval/lib', __dir__))
+
 require 'layout_drift'
+require 'layout_drift/wayback'
 require 'webmock/rspec'
 
 WebMock.disable_net_connect!
