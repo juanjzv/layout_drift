@@ -154,6 +154,21 @@ RSpec.describe LayoutDrift::CLI do
     expect(yaml_status(body)).to eq([2, "selector title min is not a whole number >= 0\n"])
   end
 
+  def slow_pattern_check
+    dir = Dir.mktmpdir
+    html = File.join(dir, 'slow.html')
+    selectors = File.join(dir, 'selectors.yml')
+    File.write(html, "<p>#{'a' * 50_000}x</p>")
+    File.write(selectors, "name: n\nselectors:\n  body:\n    css: p\n    pattern: '^a*b?a*()\\1$'\n")
+    run_cli('check', html, html, selectors)
+  end
+
+  it 'exits 2 when a pattern match times out' do
+    _stdout, stderr, status = slow_pattern_check
+
+    expect([status.exitstatus, stderr]).to eq([2, "selector body pattern timed out\n"])
+  end
+
   it 'exits 2 when a pattern is not a string' do
     body = "name: n\nselectors:\n  title:\n    css: h1\n    pattern: 1\n"
 

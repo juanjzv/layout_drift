@@ -175,6 +175,13 @@ RSpec.describe LayoutDrift::Detector do
     expect(buckets(report)).to eq(['unexpected', 0, 1, pattern_detail('Rub', 1, 1, 'Ruby')])
   end
 
+  it 'raises an error when a pattern match times out' do
+    rules = { 'body' => { 'css' => 'p', 'pattern' => '^a*b?a*()\\1$' } }
+    html = "<p>#{'a' * 50_000}x</p>"
+
+    expect { ruled_report(rules, html, html) }.to raise_error(LayoutDrift::Error, 'selector body pattern timed out')
+  end
+
   it 'requires the pattern to fit every match' do
     rules = { 'body' => { 'css' => 'p', 'pattern' => 'Ruby' } }
     report = ruled_report(rules, '<p>Ruby</p><p>Ruby</p>', '<p>Ruby</p><p>Python</p>')

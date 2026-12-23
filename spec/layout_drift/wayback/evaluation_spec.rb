@@ -150,7 +150,7 @@ RSpec.describe LayoutDrift::Wayback::Evaluation do
     expect(summary_counts(tree)).to eq([0, 0, 1])
   end
 
-  it 'appends the changed selector count to the csv row' do
+  it 'appends the changed selector count to the csv row as changed_selector_count' do
     tree = build_tree
     run_eval(tree)
     line = File.read(File.join(tree[:results], 'summary.csv')).lines.last.chomp
@@ -176,7 +176,7 @@ RSpec.describe LayoutDrift::Wayback::Evaluation do
   def expected_endpoints
     [
       [%w[20260902000000 20260920000000]],
-      'page,baseline_timestamp,new_timestamp,verdict,page_changed,broken_count,changed_count',
+      'page,baseline_timestamp,new_timestamp,verdict,page_changed,broken_count,changed_selector_count',
       %w[sample 20260902000000 20260920000000]
     ]
   end

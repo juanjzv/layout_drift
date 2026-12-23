@@ -4,10 +4,10 @@ module LayoutDrift
   module Wayback
     # Comparison rows for one evaluation run.
     class SummaryCsv
-      # `changed_count` is the number of changed selectors.
+      # `changed_selector_count` is the number of changed selectors.
       # @return [Array<String>]
       HEADER = %w[
-        page baseline_timestamp new_timestamp verdict page_changed broken_count changed_count
+        page baseline_timestamp new_timestamp verdict page_changed broken_count changed_selector_count
       ].freeze
 
       # @param path [String]
