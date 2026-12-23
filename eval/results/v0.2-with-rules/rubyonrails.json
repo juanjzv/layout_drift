@@ -1,0 +1,557 @@
+{
+  "page": "rubyonrails",
+  "url": "https://rubyonrails.org/",
+  "weeks_in_window": 15,
+  "captures_found": 15,
+  "captures_fetched": 15,
+  "gaps": [],
+  "excluded": [],
+  "comparisons": [
+    {
+      "baseline_timestamp": "20260905015657",
+      "new_timestamp": "20260908035916",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 9,
+          "new_count": 9
+        },
+        {
+          "name": "footer_links",
+          "status": "ok",
+          "baseline_count": 7,
+          "new_count": 7
+        },
+        {
+          "name": "code_samples",
+          "status": "ok",
+          "baseline_count": 4,
+          "new_count": 4
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nheading                      ok               1 -> 1\nsections                     ok               5 -> 5\nnav                          ok               9 -> 9\nfooter_links                 ok               7 -> 7\ncode_samples                 ok               4 -> 4\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20260908035916",
+      "new_timestamp": "20260914045156",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 9,
+          "new_count": 9
+        },
+        {
+          "name": "footer_links",
+          "status": "ok",
+          "baseline_count": 7,
+          "new_count": 7
+        },
+        {
+          "name": "code_samples",
+          "status": "ok",
+          "baseline_count": 4,
+          "new_count": 4
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nheading                      ok               1 -> 1\nsections                     ok               5 -> 5\nnav                          ok               9 -> 9\nfooter_links                 ok               7 -> 7\ncode_samples                 ok               4 -> 4\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20260914045156",
+      "new_timestamp": "20260921231926",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 9,
+          "new_count": 9
+        },
+        {
+          "name": "footer_links",
+          "status": "ok",
+          "baseline_count": 7,
+          "new_count": 7
+        },
+        {
+          "name": "code_samples",
+          "status": "ok",
+          "baseline_count": 4,
+          "new_count": 4
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nheading                      ok               1 -> 1\nsections                     ok               5 -> 5\nnav                          ok               9 -> 9\nfooter_links                 ok               7 -> 7\ncode_samples                 ok               4 -> 4\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20260921231926",
+      "new_timestamp": "20260929041146",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 9,
+          "new_count": 9
+        },
+        {
+          "name": "footer_links",
+          "status": "ok",
+          "baseline_count": 7,
+          "new_count": 7
+        },
+        {
+          "name": "code_samples",
+          "status": "ok",
+          "baseline_count": 4,
+          "new_count": 4
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nheading                      ok               1 -> 1\nsections                     ok               5 -> 5\nnav                          ok               9 -> 9\nfooter_links                 ok               7 -> 7\ncode_samples                 ok               4 -> 4\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20260929041146",
+      "new_timestamp": "20261005133243",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 9,
+          "new_count": 9
+        },
+        {
+          "name": "footer_links",
+          "status": "ok",
+          "baseline_count": 7,
+          "new_count": 7
+        },
+        {
+          "name": "code_samples",
+          "status": "ok",
+          "baseline_count": 4,
+          "new_count": 4
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nheading                      ok               1 -> 1\nsections                     ok               5 -> 5\nnav                          ok               9 -> 9\nfooter_links                 ok               7 -> 7\ncode_samples                 ok               4 -> 4\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261005133243",
+      "new_timestamp": "20261013142150",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 9,
+          "new_count": 9
+        },
+        {
+          "name": "footer_links",
+          "status": "ok",
+          "baseline_count": 7,
+          "new_count": 7
+        },
+        {
+          "name": "code_samples",
+          "status": "ok",
+          "baseline_count": 4,
+          "new_count": 4
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nheading                      ok               1 -> 1\nsections                     ok               5 -> 5\nnav                          ok               9 -> 9\nfooter_links                 ok               7 -> 7\ncode_samples                 ok               4 -> 4\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261013142150",
+      "new_timestamp": "20261022041826",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 9,
+          "new_count": 9
+        },
+        {
+          "name": "footer_links",
+          "status": "ok",
+          "baseline_count": 7,
+          "new_count": 7
+        },
+        {
+          "name": "code_samples",
+          "status": "ok",
+          "baseline_count": 4,
+          "new_count": 4
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nheading                      ok               1 -> 1\nsections                     ok               5 -> 5\nnav                          ok               9 -> 9\nfooter_links                 ok               7 -> 7\ncode_samples                 ok               4 -> 4\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261022041826",
+      "new_timestamp": "20261027020253",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 9,
+          "new_count": 9
+        },
+        {
+          "name": "footer_links",
+          "status": "ok",
+          "baseline_count": 7,
+          "new_count": 7
+        },
+        {
+          "name": "code_samples",
+          "status": "ok",
+          "baseline_count": 4,
+          "new_count": 4
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nheading                      ok               1 -> 1\nsections                     ok               5 -> 5\nnav                          ok               9 -> 9\nfooter_links                 ok               7 -> 7\ncode_samples                 ok               4 -> 4\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261027020253",
+      "new_timestamp": "20261102033559",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 9,
+          "new_count": 9
+        },
+        {
+          "name": "footer_links",
+          "status": "ok",
+          "baseline_count": 7,
+          "new_count": 7
+        },
+        {
+          "name": "code_samples",
+          "status": "ok",
+          "baseline_count": 4,
+          "new_count": 4
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nheading                      ok               1 -> 1\nsections                     ok               5 -> 5\nnav                          ok               9 -> 9\nfooter_links                 ok               7 -> 7\ncode_samples                 ok               4 -> 4\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261102033559",
+      "new_timestamp": "20261109021032",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 9,
+          "new_count": 9
+        },
+        {
+          "name": "footer_links",
+          "status": "ok",
+          "baseline_count": 7,
+          "new_count": 7
+        },
+        {
+          "name": "code_samples",
+          "status": "ok",
+          "baseline_count": 4,
+          "new_count": 4
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nheading                      ok               1 -> 1\nsections                     ok               5 -> 5\nnav                          ok               9 -> 9\nfooter_links                 ok               7 -> 7\ncode_samples                 ok               4 -> 4\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261109021032",
+      "new_timestamp": "20261116120058",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 9,
+          "new_count": 9
+        },
+        {
+          "name": "footer_links",
+          "status": "ok",
+          "baseline_count": 7,
+          "new_count": 7
+        },
+        {
+          "name": "code_samples",
+          "status": "ok",
+          "baseline_count": 4,
+          "new_count": 4
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nheading                      ok               1 -> 1\nsections                     ok               5 -> 5\nnav                          ok               9 -> 9\nfooter_links                 ok               7 -> 7\ncode_samples                 ok               4 -> 4\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261116120058",
+      "new_timestamp": "20261123021400",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 9,
+          "new_count": 9
+        },
+        {
+          "name": "footer_links",
+          "status": "ok",
+          "baseline_count": 7,
+          "new_count": 7
+        },
+        {
+          "name": "code_samples",
+          "status": "ok",
+          "baseline_count": 4,
+          "new_count": 4
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nheading                      ok               1 -> 1\nsections                     ok               5 -> 5\nnav                          ok               9 -> 9\nfooter_links                 ok               7 -> 7\ncode_samples                 ok               4 -> 4\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261123021400",
+      "new_timestamp": "20261130234657",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 9,
+          "new_count": 9
+        },
+        {
+          "name": "footer_links",
+          "status": "ok",
+          "baseline_count": 7,
+          "new_count": 7
+        },
+        {
+          "name": "code_samples",
+          "status": "ok",
+          "baseline_count": 4,
+          "new_count": 4
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nheading                      ok               1 -> 1\nsections                     ok               5 -> 5\nnav                          ok               9 -> 9\nfooter_links                 ok               7 -> 7\ncode_samples                 ok               4 -> 4\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261130234657",
+      "new_timestamp": "20261207054441",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "nav",
+          "status": "ok",
+          "baseline_count": 9,
+          "new_count": 9
+        },
+        {
+          "name": "footer_links",
+          "status": "ok",
+          "baseline_count": 7,
+          "new_count": 7
+        },
+        {
+          "name": "code_samples",
+          "status": "ok",
+          "baseline_count": 4,
+          "new_count": 4
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nheading                      ok               1 -> 1\nsections                     ok               5 -> 5\nnav                          ok               9 -> 9\nfooter_links                 ok               7 -> 7\ncode_samples                 ok               4 -> 4\n\nstructure identical"
+    }
+  ]
+}

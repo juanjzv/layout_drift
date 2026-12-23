@@ -1,0 +1,98 @@
+page,baseline_timestamp,new_timestamp,verdict,page_changed,broken_count,changed_selector_count
+data_gov,20260901011850,20260907014709,layout unchanged,false,0,0
+data_gov,20260907014709,20260914014133,layout unchanged,false,0,0
+data_gov,20260914014133,20260921011950,layout unchanged,false,0,0
+data_gov,20260921011950,20260928051647,layout unchanged,false,0,0
+data_gov,20260928051647,20261005114730,layout unchanged,false,0,0
+data_gov,20261005114730,20261012013957,layout unchanged,false,0,0
+data_gov,20261012013957,20261019013753,layout unchanged,false,0,0
+data_gov,20261019013753,20261026021812,layout unchanged,false,0,0
+data_gov,20261026021812,20261102000520,"page changed, selectors still match",true,0,0
+data_gov,20261102000520,20261109223831,"page changed, selectors still match",true,0,0
+data_gov,20261109223831,20261116033606,layout unchanged,false,0,0
+data_gov,20261116033606,20261123001107,"page changed, selectors still match",true,0,0
+data_gov,20261123001107,20261130050228,layout unchanged,false,0,0
+data_gov,20261130050228,20261207045236,layout unchanged,false,0,0
+github_trending,20260901005639,20260907000343,"page changed, 4 selectors changed",true,0,4
+github_trending,20260907000343,20260914001816,"page changed, 4 selectors changed",true,0,4
+github_trending,20260914001816,20260921020009,"page changed, 4 selectors changed",true,0,4
+github_trending,20260921020009,20260928014247,"page changed, 4 selectors changed",true,0,4
+github_trending,20260928014247,20261005005641,"page changed, 4 selectors changed",true,0,4
+github_trending,20261005005641,20261012000138,"page changed, 4 selectors changed",true,0,4
+github_trending,20261012000138,20261019004441,"page changed, 4 selectors changed",true,0,4
+github_trending,20261019004441,20261026032116,"page changed, 4 selectors changed",true,0,4
+github_trending,20261026032116,20261102025523,"page changed, 4 selectors changed",true,0,4
+github_trending,20261102025523,20261109000511,"page changed, 4 selectors changed",true,0,4
+github_trending,20261109000511,20261116000900,"page changed, 4 selectors changed",true,0,4
+github_trending,20261116000900,20261123011944,"page changed, 4 selectors changed",true,0,4
+github_trending,20261123011944,20261130021418,"page changed, 2 selectors changed",true,0,2
+github_trending,20261130021418,20261207011645,"page changed, 4 selectors changed",true,0,4
+hacker_news,20260901004718,20260907005928,"page changed, 4 selectors changed",true,0,4
+hacker_news,20260907005928,20260914002321,"page changed, 4 selectors changed",true,0,4
+hacker_news,20260914002321,20260921020722,"page changed, 4 selectors changed",true,0,4
+hacker_news,20260921020722,20260928043023,"page changed, 4 selectors changed",true,0,4
+hacker_news,20260928043023,20261005000602,"page changed, 4 selectors changed",true,0,4
+hacker_news,20261005000602,20261012000630,"page changed, 4 selectors changed",true,0,4
+hacker_news,20261012000630,20261019003946,"page changed, 4 selectors changed",true,0,4
+hacker_news,20261019003946,20261026000530,"page changed, 4 selectors changed",true,0,4
+hacker_news,20261026000530,20261102000030,"page changed, 4 selectors changed",true,0,4
+hacker_news,20261102000030,20261109000029,"page changed, 4 selectors changed",true,0,4
+hacker_news,20261109000029,20261116000157,"page changed, 4 selectors changed",true,0,4
+hacker_news,20261116000157,20261123005602,"page changed, 4 selectors changed",true,0,4
+hacker_news,20261123005602,20261130001017,"page changed, 4 selectors changed",true,0,4
+hacker_news,20261130001017,20261207005708,"page changed, 4 selectors changed",true,0,4
+rubygems,20260901051416,20260907233119,"page changed, selectors still match",true,0,0
+rubygems,20260907233119,20260921122915,"page changed, selectors still match",true,0,0
+rubygems,20260921122915,20261001112033,"page changed, 2 selectors changed",true,0,2
+rubygems,20261001112033,20261006074456,layout unchanged,false,0,0
+rubygems,20261006074456,20261012231339,"page changed, selectors still match",true,0,0
+rubygems,20261012231339,20261019134002,"page changed, 1 selector changed",true,0,1
+rubygems,20261019134002,20261029075918,"page changed, 2 selectors changed",true,0,2
+rubygems,20261029075918,20261104041710,layout unchanged,false,0,0
+rubygems,20261104041710,20261109014230,layout unchanged,false,0,0
+rubygems,20261109014230,20261116155918,layout unchanged,false,0,0
+rubygems,20261116155918,20261123043116,layout unchanged,false,0,0
+rubygems,20261123043116,20261130112022,"page changed, 2 selectors changed",true,0,2
+rubygems,20261130112022,20261208194404,layout unchanged,false,0,0
+rubyonrails,20260905015657,20260908035916,layout unchanged,false,0,0
+rubyonrails,20260908035916,20260914045156,layout unchanged,false,0,0
+rubyonrails,20260914045156,20260921231926,layout unchanged,false,0,0
+rubyonrails,20260921231926,20260929041146,layout unchanged,false,0,0
+rubyonrails,20260929041146,20261005133243,layout unchanged,false,0,0
+rubyonrails,20261005133243,20261013142150,layout unchanged,false,0,0
+rubyonrails,20261013142150,20261022041826,layout unchanged,false,0,0
+rubyonrails,20261022041826,20261027020253,layout unchanged,false,0,0
+rubyonrails,20261027020253,20261102033559,layout unchanged,false,0,0
+rubyonrails,20261102033559,20261109021032,layout unchanged,false,0,0
+rubyonrails,20261109021032,20261116120058,layout unchanged,false,0,0
+rubyonrails,20261116120058,20261123021400,layout unchanged,false,0,0
+rubyonrails,20261123021400,20261130234657,layout unchanged,false,0,0
+rubyonrails,20261130234657,20261207054441,layout unchanged,false,0,0
+wikipedia_main_page,20260901015340,20260907000018,"page changed, 5 selectors changed",true,0,5
+wikipedia_main_page,20260907000018,20260914020341,"page changed, 5 selectors changed",true,0,5
+wikipedia_main_page,20260914020341,20260921013114,"page changed, 5 selectors changed",true,0,5
+wikipedia_main_page,20260921013114,20260928003806,"page changed, 4 selectors changed",true,0,4
+wikipedia_main_page,20260928003806,20261005000521,"page changed, 4 selectors changed",true,0,4
+wikipedia_main_page,20261005000521,20261012000106,"page changed, 4 selectors changed",true,0,4
+wikipedia_main_page,20261012000106,20261019003513,"page changed, 5 selectors changed",true,0,5
+wikipedia_main_page,20261019003513,20261026012645,"page changed, 4 selectors changed",true,0,4
+wikipedia_main_page,20261026012645,20261102003021,"page changed, 4 selectors changed",true,0,4
+wikipedia_main_page,20261102003021,20261109001242,"page changed, 4 selectors changed",true,0,4
+wikipedia_main_page,20261109001242,20261116001426,"page changed, 4 selectors changed",true,0,4
+wikipedia_main_page,20261116001426,20261123005040,"page changed, 4 selectors changed",true,0,4
+wikipedia_main_page,20261123005040,20261130001034,"page changed, 4 selectors changed",true,0,4
+wikipedia_main_page,20261130001034,20261207011909,"page changed, 4 selectors changed",true,0,4
+wikipedia_ruby,20260901090603,20260908090342,"page changed, 2 selectors changed",true,0,2
+wikipedia_ruby,20260908090342,20260914063239,"page changed, 1 selector changed",true,0,1
+wikipedia_ruby,20260914063239,20260921040705,"page changed, 1 selector changed",true,0,1
+wikipedia_ruby,20260921040705,20260928003214,"page changed, 1 selector changed",true,0,1
+wikipedia_ruby,20260928003214,20261005053008,"layout unchanged, 1 selector changed",false,0,1
+wikipedia_ruby,20261005053008,20261012001418,"page changed, 1 selector changed",true,0,1
+wikipedia_ruby,20261012001418,20261019010202,"page changed, 1 selector changed",true,0,1
+wikipedia_ruby,20261019010202,20261027102711,"page changed, 4 selectors changed",true,0,4
+wikipedia_ruby,20261027102711,20261102093746,"layout unchanged, 1 selector changed",false,0,1
+wikipedia_ruby,20261102093746,20261109110745,"page changed, 1 selector changed",true,0,1
+wikipedia_ruby,20261109110745,20261116011628,"layout unchanged, 1 selector changed",false,0,1
+wikipedia_ruby,20261116011628,20261123082124,"layout unchanged, 1 selector changed",false,0,1
+wikipedia_ruby,20261123082124,20261130052200,"page changed, 2 selectors changed",true,0,2
+wikipedia_ruby,20261130052200,20261207183556,"layout unchanged, 1 selector changed",false,0,1

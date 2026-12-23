@@ -1,0 +1,91 @@
+{
+  "from": "20260901",
+  "to": "20261210",
+  "weeks_in_window": 15,
+  "pages": [
+    {
+      "page": "data_gov",
+      "url": "https://data.gov/",
+      "weeks_in_window": 15,
+      "captures_found": 15,
+      "captures_fetched": 15,
+      "gaps": 0,
+      "comparison_count": 14,
+      "changed_count": 3,
+      "broken_comparison_count": 0,
+      "changed_comparison_count": 0
+    },
+    {
+      "page": "github_trending",
+      "url": "https://github.com/trending",
+      "weeks_in_window": 15,
+      "captures_found": 15,
+      "captures_fetched": 15,
+      "gaps": 0,
+      "comparison_count": 14,
+      "changed_count": 14,
+      "broken_comparison_count": 0,
+      "changed_comparison_count": 14
+    },
+    {
+      "page": "hacker_news",
+      "url": "https://news.ycombinator.com/",
+      "weeks_in_window": 15,
+      "captures_found": 15,
+      "captures_fetched": 15,
+      "gaps": 0,
+      "comparison_count": 14,
+      "changed_count": 14,
+      "broken_comparison_count": 0,
+      "changed_comparison_count": 14
+    },
+    {
+      "page": "rubygems",
+      "url": "https://rubygems.org/",
+      "weeks_in_window": 15,
+      "captures_found": 14,
+      "captures_fetched": 14,
+      "gaps": 1,
+      "comparison_count": 13,
+      "changed_count": 7,
+      "broken_comparison_count": 0,
+      "changed_comparison_count": 4
+    },
+    {
+      "page": "rubyonrails",
+      "url": "https://rubyonrails.org/",
+      "weeks_in_window": 15,
+      "captures_found": 15,
+      "captures_fetched": 15,
+      "gaps": 0,
+      "comparison_count": 14,
+      "changed_count": 0,
+      "broken_comparison_count": 0,
+      "changed_comparison_count": 0
+    },
+    {
+      "page": "wikipedia_main_page",
+      "url": "https://en.wikipedia.org/wiki/Main_Page",
+      "weeks_in_window": 15,
+      "captures_found": 15,
+      "captures_fetched": 15,
+      "gaps": 0,
+      "comparison_count": 14,
+      "changed_count": 14,
+      "broken_comparison_count": 0,
+      "changed_comparison_count": 14
+    },
+    {
+      "page": "wikipedia_ruby",
+      "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+      "weeks_in_window": 15,
+      "captures_found": 15,
+      "captures_fetched": 15,
+      "gaps": 0,
+      "comparison_count": 14,
+      "changed_count": 9,
+      "broken_comparison_count": 0,
+      "changed_comparison_count": 14
+    }
+  ]
+}
