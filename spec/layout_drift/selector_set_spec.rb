@@ -145,6 +145,12 @@ RSpec.describe LayoutDrift::SelectorSet do
     expect(yaml_error(text)).to eq('selector title pattern is not a valid regex')
   end
 
+  it 'rejects a pattern with unbalanced parentheses that would escape the anchors' do
+    text = "name: n\nselectors:\n  title:\n    css: h1\n    pattern: 'a)|(?:b'\n"
+
+    expect(yaml_error(text)).to eq('selector title pattern is not a valid regex')
+  end
+
   def save_selector_set
     saved = described_class.create!(name: 'ruby wikipedia')
     saved.selectors.create!(name: 'title', kind: 'css', query: '#firstHeading')

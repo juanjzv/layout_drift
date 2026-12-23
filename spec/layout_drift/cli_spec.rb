@@ -136,6 +136,12 @@ RSpec.describe LayoutDrift::CLI do
     expect(yaml_status(body)).to eq([2, "selector title pattern is not a valid regex\n"])
   end
 
+  it 'exits 2 when a pattern has unbalanced parentheses' do
+    body = "name: n\nselectors:\n  title:\n    css: h1\n    pattern: 'a)|(?:b'\n"
+
+    expect(yaml_status(body)).to eq([2, "selector title pattern is not a valid regex\n"])
+  end
+
   it 'exits 2 when min is greater than max' do
     body = "name: n\nselectors:\n  title:\n    css: h1\n    min: 4\n    max: 1\n"
 

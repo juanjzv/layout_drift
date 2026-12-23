@@ -74,7 +74,6 @@ No capture was an archive error or an access wall. Every saved file contains a s
 
 One reader judged the flagged HTML. Excerpts from Wikipedia in this document and in `eval/results/` are by Wikipedia contributors and are available under the [CC BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/). The captures are re-fetched from the Internet Archive. They are not stored in this repo. The sample is these seven pages.
 
-
 ## v0.2 rerun
 
 v0.2 changes what counts as broken. A selector is broken only when the new page has no matches (`missing`), or when it fails a `min`, `max`, or `pattern` expectation (`unexpected`). Count and content changes are reported as changes. This section reruns the same comparisons under v0.2, without rules and with rules.
@@ -114,7 +113,7 @@ A comparison is "broken" when at least one selector is broken, "changed only" wh
 | wikipedia_ruby | 14 | 14 | 0 / 14 / 0 | 0 / 14 / 0 |
 | Total | 97 | 60 | 0 / 60 / 37 | 4 / 56 / 37 |
 
-No selector had 0 matches in any of these captures, on either side of a comparison. So v0.2 without rules flags 0 of 97 comparisons as broken. That shows fewer false alarms. It does not show that real breakage is caught, because these captures contain no selector that stopped matching.
+No selector had 0 matches in any of these captures, on either side of a comparison. So v0.2 without rules flags 0 of 97 comparisons as broken. That shows fewer false alarms. It does not show that real breakage is caught. No selector reached 0 matches in these captures, and only some of the comparisons were opened and checked by hand.
 
 ### Failed rules
 
@@ -162,5 +161,5 @@ In these 12 comparisons, no selector had stopped matching or started returning a
 
 - v0.1.0 flagged 60 of 97 comparisons. v0.2 without rules flags 0, and reports those 60 as changed only.
 - v0.2 with rules flags 4 of 97, and all 4 are false alarms from patterns that were too tight.
-- These captures contain no real breakage: no selector reached 0 matches. So this rerun cannot show whether the rules catch a selector that breaks.
+- No selector reached 0 matches, and no breakage was found in the comparisons that were opened: the 4 flagged with rules, the GitHub trending 16 to 8 pair, and the 12 sampled comparisons. So this rerun cannot show whether the rules catch a selector that breaks.
 - The GitHub trending 16 to 8 pair is only a change under the rules, because the lists only require `min: 1`.

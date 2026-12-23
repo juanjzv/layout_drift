@@ -106,7 +106,7 @@ ids removed
 depth +5
 ```
 
-The same pages with `spec/fixtures/ruby_wikipedia/selectors_with_rules.yml` are another real run. `title` matches `Ruby.*`. `toc` is `missing` because `min` is 1 and the node is gone. `sidebar` still matches, and its text is empty, so `.+` fails. The structural diff matches the report above.
+The same pages with `spec/fixtures/ruby_wikipedia/selectors_with_rules.yml` are another real run. `title` matches `Ruby.*`. `toc` is `missing` because the node is gone. `sidebar` still matches, and its text is empty, so `.+` fails. The block below leaves out the structural diff. That diff is the same as in the report above.
 
 ```
 page changed, 2 selectors broke, 4 selectors changed

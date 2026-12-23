@@ -41,7 +41,7 @@ module LayoutDrift
     # @return [Regexp]
     # @raise [RegexpError] when `source` is not a valid regexp
     def self.compile_pattern(source)
-      Regexp.new("\\A(?:#{source})\\z", timeout: 1.0)
+      Regexp.new("\\A#{Regexp.new(source)}\\z", timeout: 1.0)
     end
 
     # @return [Regexp, nil]
