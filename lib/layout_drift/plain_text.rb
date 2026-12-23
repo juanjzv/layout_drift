@@ -20,7 +20,8 @@ module LayoutDrift
 
     def result_line(result)
       counts = "#{result.baseline_count} -> #{result.new_count}"
-      "#{result.name.ljust(28)} #{result.status.ljust(16)} #{counts}"
+      line = "#{result.name.ljust(28)} #{result.status.ljust(16)} #{counts}"
+      result.detail.nil? ? line : "#{line}  #{result.detail}"
     end
 
     def structure_lines(diff)

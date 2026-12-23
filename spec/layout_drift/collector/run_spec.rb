@@ -65,6 +65,34 @@ RSpec.describe LayoutDrift::Collector::Run, :mongo do
     expect([code, found&.html, found&.verdict]).to eq([0, body.dup.force_encoding('UTF-8'), 'baseline'])
   end
 
+  def write_ruled_page
+    File.write(File.join(dir, 'ruby.yml'), <<~YAML)
+      name: ruby
+      url: #{url}
+      selectors:
+        title:
+          css: "#t"
+          pattern: ".+"
+    YAML
+  end
+
+  def failed_expectation
+    write_ruled_page
+    stub_html('<html><h1 id="t">Ruby</h1></html>')
+    collect
+    stub_html('<html><h1 id="t"></h1></html>')
+    collect
+    latest.selector_results.first
+  end
+
+  it 'stores detail when an expectation fails' do
+    result = failed_expectation
+
+    expect([result['status'], result['detail']]).to eq(
+      ['unexpected', 'pattern ".+" failed for 1 of 1 matches, found ""']
+    )
+  end
+
   it 'records a missing selector on the second run' do
     prepare(html)
     collect

@@ -7,9 +7,6 @@ module LayoutDrift
   module Wayback
     # Writes comparison files from saved captures. It does not fetch pages.
     class Evaluation
-      # Header row for the comparison table.
-      CSV_HEADER = %w[page baseline_timestamp new_timestamp verdict page_changed broken_count].freeze
-
       # @param pages_dir [String]
       # @param capture_dir [String]
       # @param results_dir [String]
@@ -89,48 +86,25 @@ module LayoutDrift
         {
           'comparison_count' => rows.length,
           'changed_count' => rows.count { |row| row['page_changed'] },
-          'broken_comparison_count' => rows.count { |row| broken?(row) }
+          'broken_comparison_count' => rows.count { |row| broken?(row) },
+          'changed_comparison_count' => rows.count { |row| selector_changed?(row) }
         }
       end
 
       def broken?(row)
-        row['selectors'].any? { |selector| selector['status'] != 'ok' }
+        count_statuses(row, Report::BROKEN_STATUSES).positive?
+      end
+
+      def selector_changed?(row)
+        count_statuses(row, Report::CHANGED_STATUSES).positive?
+      end
+
+      def count_statuses(row, statuses)
+        row['selectors'].count { |selector| statuses.include?(selector['status']) }
       end
 
       def write_csv(payloads)
-        Files.write(File.join(@results, 'summary.csv'), csv_text(payloads))
-      end
-
-      def csv_text(payloads)
-        lines = [csv_line(CSV_HEADER)]
-        payloads.each { |payload| lines.concat(csv_body(payload)) }
-        lines.join
-      end
-
-      def csv_body(payload)
-        payload['comparisons'].map { |row| csv_line(csv_row(payload, row)) }
-      end
-
-      def csv_line(fields)
-        "#{fields.map { |field| csv_field(field) }.join(',')}\n"
-      end
-
-      def csv_field(field)
-        text = field.to_s
-        return text unless text.match?(/[",\n\r]/)
-
-        %("#{text.gsub('"', '""')}")
-      end
-
-      def csv_row(payload, row)
-        [
-          payload['page'], row['baseline_timestamp'], row['new_timestamp'],
-          row['verdict'], row['page_changed'], broken_count(row)
-        ]
-      end
-
-      def broken_count(row)
-        row['selectors'].count { |selector| selector['status'] != 'ok' }
+        SummaryCsv.write(File.join(@results, 'summary.csv'), payloads)
       end
     end
   end

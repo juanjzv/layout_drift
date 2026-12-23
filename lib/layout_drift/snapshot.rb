@@ -19,7 +19,8 @@ module LayoutDrift
   # @!attribute page
   #   @return [String, nil] the page name from `pages/`
   # @!attribute selector_results
-  #   @return [Array<Hash>, nil] name, status, baseline_count and new_count for each selector
+  #   @return [Array<Hash>, nil] name, status, baseline_count, and new_count for each selector.
+  #     `detail` is included only when an expectation failed.
   # @!attribute verdict
   #   @return [String, nil] `baseline` for a first capture, otherwise the report verdict
   class Snapshot

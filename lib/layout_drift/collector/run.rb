@@ -95,12 +95,14 @@ module LayoutDrift
       end
 
       def result_hash(result)
-        {
+        stored = {
           'name' => result.name,
           'status' => result.status,
           'baseline_count' => result.baseline_count,
           'new_count' => result.new_count
         }
+        stored['detail'] = result.detail unless result.detail.nil?
+        stored
       end
 
       def trim(url)

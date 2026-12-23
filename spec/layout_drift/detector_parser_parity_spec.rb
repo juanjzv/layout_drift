@@ -101,11 +101,24 @@ RSpec.describe LayoutDrift::Detector do
     [[rows, lex_diff, true, verdict], [rows, noko_diff, true, verdict]]
   end
 
+  def pattern_row(parser)
+    selectors = { 'title' => { 'css' => 'h1', 'pattern' => 'Ruby' } }
+    set = LayoutDrift::SelectorSet.from_hash('name' => 'parity', 'selectors' => selectors)
+    result = described_class.new(set, parser: parser).compare('<h1>Ruby</h1>', '<h1>Python</h1>').results.first
+    [result.status, result.detail]
+  end
+
+  it 'applies a pattern the same way on both parsers' do
+    rows = %i[nokolexbor nokogiri].map { |parser| pattern_row(parser) }
+
+    expect(rows.uniq).to eq([['unexpected', 'pattern "Ruby" failed for 1 of 1 matches, found "Python"']])
+  end
+
   it 'matches the Wikipedia selector rows and verdict on both parsers' do
     drifts = %i[nokolexbor nokogiri].map { |parser| wikipedia_drift(parser) }
     observed = drifts.map { |item| [item[0], item[2], item[3]] }
 
-    expect(observed).to eq([[wikipedia_rows, true, 'page changed, 6 selectors broke']] * 2)
+    expect(observed).to eq([[wikipedia_rows, true, 'page changed, 1 selector broke, 5 selectors changed']] * 2)
   end
 
   # Nokolexbor stores noscript contents as text. Nokogiri::HTML5 builds the img.
@@ -134,14 +147,14 @@ RSpec.describe LayoutDrift::Detector do
     observed = paired([%w[sections xpath //h2]], '<h2>History</h2><h2>Syntax</h2>', '<h2>History</h2>')
     expected = [[['sections', 'count_changed', 2, 1]],
                 { 'tags' => { 'changed' => { 'h2' => { 'from' => 2, 'to' => 1 } } } },
-                true, 'page changed, 1 selector broke']
+                true, 'page changed, 1 selector changed']
 
     expect_parity(observed, expected)
   end
 
   it 'reports a selector whose text changed on both parsers' do
     observed = paired([%w[title css h1]], '<h1 id="title">Ruby</h1>', '<h1 id="title">Ruby language</h1>')
-    expected = [[['title', 'content_changed', 1, 1]], {}, false, 'layout unchanged, 1 selector broke']
+    expected = [[['title', 'content_changed', 1, 1]], {}, false, 'layout unchanged, 1 selector changed']
 
     expect_parity(observed, expected)
   end
@@ -149,7 +162,7 @@ RSpec.describe LayoutDrift::Detector do
   it 'reports unclosed tags on both parsers' do
     observed = paired(*malformed.fetch(:unclosed))
     expected = [[['box', 'content_changed', 1, 1]], { 'tags' => { 'added' => { 'span' => 1 } }, 'depth' => 1 },
-                true, 'page changed, 1 selector broke']
+                true, 'page changed, 1 selector changed']
 
     expect_parity(observed, expected)
   end
@@ -157,21 +170,21 @@ RSpec.describe LayoutDrift::Detector do
   it 'reports a stray end tag on both parsers' do
     observed = paired(*malformed.fetch(:stray_end))
     expected = [[['box', 'content_changed', 1, 1]], { 'tags' => { 'added' => { 'p' => 1 } }, 'depth' => 1 },
-                true, 'page changed, 1 selector broke']
+                true, 'page changed, 1 selector changed']
 
     expect_parity(observed, expected)
   end
 
   it 'reports broken nesting on both parsers' do
     observed = paired(*malformed.fetch(:nesting))
-    expected = [[['bold', 'content_changed', 1, 1]], {}, false, 'layout unchanged, 1 selector broke']
+    expected = [[['bold', 'content_changed', 1, 1]], {}, false, 'layout unchanged, 1 selector changed']
 
     expect_parity(observed, expected)
   end
 
   it 'reports a broken attribute on both parsers' do
     observed = paired(*malformed.fetch(:bad_attribute))
-    expected = [[['box', 'content_changed', 1, 1]], {}, false, 'layout unchanged, 1 selector broke']
+    expected = [[['box', 'content_changed', 1, 1]], {}, false, 'layout unchanged, 1 selector changed']
 
     expect_parity(observed, expected)
   end
