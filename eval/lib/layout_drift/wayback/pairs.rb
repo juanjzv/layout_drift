@@ -94,12 +94,14 @@ module LayoutDrift
       end
 
       def selector_row(result)
-        {
+        row = {
           'name' => result.name,
           'status' => result.status,
           'baseline_count' => result.baseline_count,
           'new_count' => result.new_count
         }
+        row['detail'] = result.detail unless result.detail.nil?
+        row
       end
     end
   end

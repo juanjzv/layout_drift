@@ -6,13 +6,15 @@ module LayoutDrift
   # @!attribute name
   #   @return [String]
   # @!attribute status
-  #   @return [String] `ok`, `missing`, `count_changed`, or `content_changed`
+  #   @return [String] `ok`, `missing`, `unexpected`, `count_changed`, or `content_changed`
   # @!attribute baseline_count
   #   @return [Integer]
   # @!attribute new_count
   #   @return [Integer]
+  # @!attribute detail
+  #   @return [String, nil] why an expectation failed, or nil
   SelectorResult = Struct.new(
-    :name, :status, :baseline_count, :new_count,
+    :name, :status, :baseline_count, :new_count, :detail,
     keyword_init: true
   )
 
@@ -31,26 +33,52 @@ module LayoutDrift
       @diff = diff
     end
 
+    # @return [Array<String>]
+    BROKEN_STATUSES = %w[missing unexpected].freeze
+
+    # @return [Array<String>]
+    CHANGED_STATUSES = %w[count_changed content_changed].freeze
+
     # @return [Boolean]
     def page_changed?
       !diff.empty?
     end
 
-    # Selectors with status `missing`, `count_changed`, or `content_changed`.
     # @return [Array<LayoutDrift::SelectorResult>]
     def broken
-      results.reject { |result| result.status == 'ok' }
+      results.select { |result| BROKEN_STATUSES.include?(result.status) }
+    end
+
+    # @return [Array<LayoutDrift::SelectorResult>]
+    def changed
+      results.select { |result| CHANGED_STATUSES.include?(result.status) }
     end
 
     # @return [String]
     def verdict
-      count = broken.length
-      label = count == 1 ? 'selector' : 'selectors'
-      return 'layout unchanged' if !page_changed? && count.zero?
-      return 'page changed, selectors still match' if page_changed? && count.zero?
-      return "page changed, #{count} #{label} broke" if page_changed?
+      return calm_verdict if broken.empty? && changed.empty?
 
-      "layout unchanged, #{count} #{label} broke"
+      "#{verdict_prefix}, #{change_list}"
+    end
+
+    private
+
+    def calm_verdict
+      page_changed? ? 'page changed, selectors still match' : 'layout unchanged'
+    end
+
+    def verdict_prefix
+      page_changed? ? 'page changed' : 'layout unchanged'
+    end
+
+    def change_list
+      [count_clause(broken.length, 'broke'), count_clause(changed.length, 'changed')].compact.join(', ')
+    end
+
+    def count_clause(count, verb)
+      return if count.zero?
+
+      "#{count} #{count == 1 ? 'selector' : 'selectors'} #{verb}"
     end
   end
 
@@ -75,7 +103,8 @@ module LayoutDrift
     # @param baseline_html [String]
     # @param new_html [String]
     # @return [LayoutDrift::Report]
-    # @raise [LayoutDrift::Error] if a selector kind is unknown or an XPath does not return nodes
+    # @raise [LayoutDrift::Error] if a selector kind is unknown, an XPath does not return nodes,
+    #   or a pattern match times out
     # @raise [Nokolexbor::XPath::SyntaxError] if the Nokolexbor backend rejects the XPath
     # @raise [Nokogiri::XML::XPath::SyntaxError] if the Nokogiri backend rejects the XPath
     def compare(baseline_html, new_html)
@@ -91,15 +120,22 @@ module LayoutDrift
     def evaluate(selector, baseline, current)
       before_nodes = nodes(baseline, selector)
       after_nodes = nodes(current, selector)
-      status = classify(before_nodes.length, after_nodes.length, texts(before_nodes) == texts(after_nodes))
-      SelectorResult.new(
-        name: selector.name,
-        status: status,
-        baseline_count: before_nodes.length,
-        new_count: after_nodes.length
-      )
+      SelectorResult.new(**result_fields(selector, before_nodes, after_nodes))
     end
     private :evaluate
+
+    def result_fields(selector, before_nodes, after_nodes)
+      before_texts = texts(before_nodes)
+      after_texts = texts(after_nodes)
+      status, detail = Classifier.call(
+        selector, before_nodes.length, after_nodes.length, before_texts == after_texts, after_texts
+      )
+      {
+        name: selector.name, status: status, detail: detail,
+        baseline_count: before_nodes.length, new_count: after_nodes.length
+      }
+    end
+    private :result_fields
 
     def nodes(document, selector)
       case selector.kind
@@ -144,14 +180,5 @@ module LayoutDrift
       nodes.map { |node| node.text.to_s.gsub(/\s+/, ' ').strip }
     end
     private :texts
-
-    def classify(baseline_count, new_count, same_text)
-      return 'missing' if baseline_count.zero? || new_count.zero?
-      return 'count_changed' if baseline_count != new_count
-      return 'content_changed' unless same_text
-
-      'ok'
-    end
-    private :classify
   end
 end

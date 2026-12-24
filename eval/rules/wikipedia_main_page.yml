@@ -1,0 +1,26 @@
+name: wikipedia_main_page
+url: https://en.wikipedia.org/wiki/Main_Page
+selectors:
+  featured_article:
+    css: "#mp-tfa"
+    min: 1
+    max: 1
+  in_the_news:
+    css: "#mp-itn"
+    min: 1
+    max: 1
+  on_this_day:
+    css: "#mp-otd"
+    min: 1
+    max: 1
+  did_you_know:
+    css: "#mp-dyk"
+    min: 1
+    max: 1
+  search:
+    css: "#searchInput"
+    min: 1
+    max: 1
+  section_headings:
+    css: "h2.mp-h2"
+    min: 1

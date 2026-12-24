@@ -1,0 +1,641 @@
+{
+  "page": "wikipedia_ruby",
+  "url": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+  "weeks_in_window": 15,
+  "captures_found": 15,
+  "captures_fetched": 15,
+  "gaps": [],
+  "excluded": [],
+  "comparisons": [
+    {
+      "baseline_timestamp": "20260901090603",
+      "new_timestamp": "20260908090342",
+      "verdict": "page changed, 2 selectors changed",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "title",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "site_sub",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "infobox",
+          "status": "content_changed",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "lead",
+          "status": "content_changed",
+          "baseline_count": 63,
+          "new_count": 63
+        },
+        {
+          "name": "section_headings",
+          "status": "ok",
+          "baseline_count": 12,
+          "new_count": 12
+        },
+        {
+          "name": "toc",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 2 selectors changed\n\ntitle                        ok               1 -> 1\nsite_sub                     ok               1 -> 1\ninfobox                      content_changed  1 -> 1\nlead                         content_changed  63 -> 63\nsection_headings             ok               12 -> 12\ntoc                          ok               1 -> 1\n\ntags changed\n  a 1620 -> 1621\n  i 78 -> 77\nids added\n  Programming_languages1975\nids removed\n  Programming_languages1971"
+    },
+    {
+      "baseline_timestamp": "20260908090342",
+      "new_timestamp": "20260914063239",
+      "verdict": "page changed, 1 selector changed",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "title",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "site_sub",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "infobox",
+          "status": "content_changed",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "lead",
+          "status": "ok",
+          "baseline_count": 63,
+          "new_count": 63
+        },
+        {
+          "name": "section_headings",
+          "status": "ok",
+          "baseline_count": 12,
+          "new_count": 12
+        },
+        {
+          "name": "toc",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 1 selector changed\n\ntitle                        ok               1 -> 1\nsite_sub                     ok               1 -> 1\ninfobox                      content_changed  1 -> 1\nlead                         ok               63 -> 63\nsection_headings             ok               12 -> 12\ntoc                          ok               1 -> 1\n\ntags changed\n  a 1621 -> 1656\n  li 1010 -> 1046\nids added\n  Free_and_open-source_software4726\n  International_Organization_for_Standardization_(ISO)_standards12464\nids removed\n  Free_and_open-source_software4744\n  International_Organization_for_Standardization_(ISO)_standards11658"
+    },
+    {
+      "baseline_timestamp": "20260914063239",
+      "new_timestamp": "20260921040705",
+      "verdict": "page changed, 1 selector changed",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "title",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "site_sub",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "infobox",
+          "status": "content_changed",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "lead",
+          "status": "ok",
+          "baseline_count": 63,
+          "new_count": 63
+        },
+        {
+          "name": "section_headings",
+          "status": "ok",
+          "baseline_count": 12,
+          "new_count": 12
+        },
+        {
+          "name": "toc",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 1 selector changed\n\ntitle                        ok               1 -> 1\nsite_sub                     ok               1 -> 1\ninfobox                      content_changed  1 -> 1\nlead                         ok               63 -> 63\nsection_headings             ok               12 -> 12\ntoc                          ok               1 -> 1\n\ntags changed\n  a 1656 -> 1655\n  li 1046 -> 1045\nids added\n  Programming_languages1936\nids removed\n  Programming_languages1975"
+    },
+    {
+      "baseline_timestamp": "20260921040705",
+      "new_timestamp": "20260928003214",
+      "verdict": "page changed, 1 selector changed",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "title",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "site_sub",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "infobox",
+          "status": "content_changed",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "lead",
+          "status": "ok",
+          "baseline_count": 63,
+          "new_count": 63
+        },
+        {
+          "name": "section_headings",
+          "status": "ok",
+          "baseline_count": 12,
+          "new_count": 12
+        },
+        {
+          "name": "toc",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 1 selector changed\n\ntitle                        ok               1 -> 1\nsite_sub                     ok               1 -> 1\ninfobox                      content_changed  1 -> 1\nlead                         ok               63 -> 63\nsection_headings             ok               12 -> 12\ntoc                          ok               1 -> 1\n\nids added\n  parsermigration-switch-to-legacy"
+    },
+    {
+      "baseline_timestamp": "20260928003214",
+      "new_timestamp": "20261005053008",
+      "verdict": "layout unchanged, 1 selector changed",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "title",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "site_sub",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "infobox",
+          "status": "content_changed",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "lead",
+          "status": "ok",
+          "baseline_count": 63,
+          "new_count": 63
+        },
+        {
+          "name": "section_headings",
+          "status": "ok",
+          "baseline_count": 12,
+          "new_count": 12
+        },
+        {
+          "name": "toc",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged, 1 selector changed\n\ntitle                        ok               1 -> 1\nsite_sub                     ok               1 -> 1\ninfobox                      content_changed  1 -> 1\nlead                         ok               63 -> 63\nsection_headings             ok               12 -> 12\ntoc                          ok               1 -> 1\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261005053008",
+      "new_timestamp": "20261012001418",
+      "verdict": "page changed, 1 selector changed",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "title",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "site_sub",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "infobox",
+          "status": "content_changed",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "lead",
+          "status": "ok",
+          "baseline_count": 63,
+          "new_count": 63
+        },
+        {
+          "name": "section_headings",
+          "status": "ok",
+          "baseline_count": 12,
+          "new_count": 12
+        },
+        {
+          "name": "toc",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 1 selector changed\n\ntitle                        ok               1 -> 1\nsite_sub                     ok               1 -> 1\ninfobox                      content_changed  1 -> 1\nlead                         ok               63 -> 63\nsection_headings             ok               12 -> 12\ntoc                          ok               1 -> 1\n\ntags changed\n  link 155 -> 156"
+    },
+    {
+      "baseline_timestamp": "20261012001418",
+      "new_timestamp": "20261019010202",
+      "verdict": "page changed, 1 selector changed",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "title",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "site_sub",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "infobox",
+          "status": "content_changed",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "lead",
+          "status": "ok",
+          "baseline_count": 63,
+          "new_count": 63
+        },
+        {
+          "name": "section_headings",
+          "status": "ok",
+          "baseline_count": 12,
+          "new_count": 12
+        },
+        {
+          "name": "toc",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 1 selector changed\n\ntitle                        ok               1 -> 1\nsite_sub                     ok               1 -> 1\ninfobox                      content_changed  1 -> 1\nlead                         ok               63 -> 63\nsection_headings             ok               12 -> 12\ntoc                          ok               1 -> 1\n\nids added\n  Free_and_open-source_software4742\n  International_Organization_for_Standardization_(ISO)_standards12467\nids removed\n  Free_and_open-source_software4726\n  International_Organization_for_Standardization_(ISO)_standards12464"
+    },
+    {
+      "baseline_timestamp": "20261019010202",
+      "new_timestamp": "20261027102711",
+      "verdict": "page changed, 4 selectors changed",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "title",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "site_sub",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "infobox",
+          "status": "content_changed",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "lead",
+          "status": "count_changed",
+          "baseline_count": 63,
+          "new_count": 59
+        },
+        {
+          "name": "section_headings",
+          "status": "count_changed",
+          "baseline_count": 12,
+          "new_count": 11
+        },
+        {
+          "name": "toc",
+          "status": "content_changed",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 4 selectors changed\n\ntitle                        ok               1 -> 1\nsite_sub                     ok               1 -> 1\ninfobox                      content_changed  1 -> 1\nlead                         count_changed    63 -> 59\nsection_headings             count_changed    12 -> 11\ntoc                          content_changed  1 -> 1\n\ntags removed\n  pre 4\ntags changed\n  a 1655 -> 1627\n  button 15 -> 14\n  cite 82 -> 77\n  code 33 -> 21\n  div 252 -> 240\n  h2 13 -> 12\n  h3 12 -> 9\n  i 77 -> 67\n  (8 more)\nids added\n  CITEREFAnderson2025\n  mwBH0\n  mwBH4\n  mwBH8\n  mwBHM\n  mwBHQ\n  mwBHU\n  mwBHY\n  (204 more)\nids removed\n  CITEREFCooper2010\n  CITEREFGrimm2010\n  CITEREFRonacher2008\n  CITEREFathityakumar\n  Critique\n  Multiple_comparison_operators\n  Significant_whitespace\n  Strings_and_Symbols\n  (495 more)"
+    },
+    {
+      "baseline_timestamp": "20261027102711",
+      "new_timestamp": "20261102093746",
+      "verdict": "layout unchanged, 1 selector changed",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "title",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "site_sub",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "infobox",
+          "status": "content_changed",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "lead",
+          "status": "ok",
+          "baseline_count": 59,
+          "new_count": 59
+        },
+        {
+          "name": "section_headings",
+          "status": "ok",
+          "baseline_count": 11,
+          "new_count": 11
+        },
+        {
+          "name": "toc",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged, 1 selector changed\n\ntitle                        ok               1 -> 1\nsite_sub                     ok               1 -> 1\ninfobox                      content_changed  1 -> 1\nlead                         ok               59 -> 59\nsection_headings             ok               11 -> 11\ntoc                          ok               1 -> 1\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261102093746",
+      "new_timestamp": "20261109110745",
+      "verdict": "page changed, 1 selector changed",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "title",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "site_sub",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "infobox",
+          "status": "content_changed",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "lead",
+          "status": "ok",
+          "baseline_count": 59,
+          "new_count": 59
+        },
+        {
+          "name": "section_headings",
+          "status": "ok",
+          "baseline_count": 11,
+          "new_count": 11
+        },
+        {
+          "name": "toc",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 1 selector changed\n\ntitle                        ok               1 -> 1\nsite_sub                     ok               1 -> 1\ninfobox                      content_changed  1 -> 1\nlead                         ok               59 -> 59\nsection_headings             ok               11 -> 11\ntoc                          ok               1 -> 1\n\ntags changed\n  a 1627 -> 1630\n  li 1033 -> 1036\n  span 1194 -> 1185\n  style 14 -> 13\nids added\n  International_Organization_for_Standardization_(ISO)_standards12487\n  ca-bookmark\n  ca-bookmark-more\nids removed\n  International_Organization_for_Standardization_(ISO)_standards12467"
+    },
+    {
+      "baseline_timestamp": "20261109110745",
+      "new_timestamp": "20261116011628",
+      "verdict": "layout unchanged, 1 selector changed",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "title",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "site_sub",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "infobox",
+          "status": "content_changed",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "lead",
+          "status": "ok",
+          "baseline_count": 59,
+          "new_count": 59
+        },
+        {
+          "name": "section_headings",
+          "status": "ok",
+          "baseline_count": 11,
+          "new_count": 11
+        },
+        {
+          "name": "toc",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged, 1 selector changed\n\ntitle                        ok               1 -> 1\nsite_sub                     ok               1 -> 1\ninfobox                      content_changed  1 -> 1\nlead                         ok               59 -> 59\nsection_headings             ok               11 -> 11\ntoc                          ok               1 -> 1\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261116011628",
+      "new_timestamp": "20261123082124",
+      "verdict": "layout unchanged, 1 selector changed",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "title",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "site_sub",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "infobox",
+          "status": "content_changed",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "lead",
+          "status": "ok",
+          "baseline_count": 59,
+          "new_count": 59
+        },
+        {
+          "name": "section_headings",
+          "status": "ok",
+          "baseline_count": 11,
+          "new_count": 11
+        },
+        {
+          "name": "toc",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged, 1 selector changed\n\ntitle                        ok               1 -> 1\nsite_sub                     ok               1 -> 1\ninfobox                      content_changed  1 -> 1\nlead                         ok               59 -> 59\nsection_headings             ok               11 -> 11\ntoc                          ok               1 -> 1\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261123082124",
+      "new_timestamp": "20261130052200",
+      "verdict": "page changed, 2 selectors changed",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "title",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "site_sub",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "infobox",
+          "status": "content_changed",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "lead",
+          "status": "content_changed",
+          "baseline_count": 59,
+          "new_count": 59
+        },
+        {
+          "name": "section_headings",
+          "status": "ok",
+          "baseline_count": 11,
+          "new_count": 11
+        },
+        {
+          "name": "toc",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 2 selectors changed\n\ntitle                        ok               1 -> 1\nsite_sub                     ok               1 -> 1\ninfobox                      content_changed  1 -> 1\nlead                         content_changed  59 -> 59\nsection_headings             ok               11 -> 11\ntoc                          ok               1 -> 1\n\ntags changed\n  a 1630 -> 1827\n  abbr 12 -> 15\n  div 240 -> 247\n  li 1036 -> 1233\n  link 151 -> 155\n  span 1185 -> 1187\n  table 8 -> 9\n  tbody 8 -> 9\n  (4 more)\nids added\n  IEC_standards4718\n  International_Organization_for_Standardization_(ISO)_standards12796\n  mwB48\n  mwB6E\n  mwB6I\nids removed\n  International_Organization_for_Standardization_(ISO)_standards12487\n  mwB5E"
+    },
+    {
+      "baseline_timestamp": "20261130052200",
+      "new_timestamp": "20261207183556",
+      "verdict": "layout unchanged, 1 selector changed",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "title",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "site_sub",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "infobox",
+          "status": "content_changed",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "lead",
+          "status": "ok",
+          "baseline_count": 59,
+          "new_count": 59
+        },
+        {
+          "name": "section_headings",
+          "status": "ok",
+          "baseline_count": 11,
+          "new_count": 11
+        },
+        {
+          "name": "toc",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged, 1 selector changed\n\ntitle                        ok               1 -> 1\nsite_sub                     ok               1 -> 1\ninfobox                      content_changed  1 -> 1\nlead                         ok               59 -> 59\nsection_headings             ok               11 -> 11\ntoc                          ok               1 -> 1\n\nstructure identical"
+    }
+  ]
+}

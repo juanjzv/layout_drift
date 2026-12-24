@@ -76,10 +76,79 @@ RSpec.describe LayoutDrift::SelectorSet do
     expect(yaml_error(text)).to eq('selector title needs one css or xpath query')
   end
 
-  it 'rejects a selector kind the document does not allow' do
+  it 'rejects a selector key the file does not allow' do
     text = "name: n\nselectors:\n  title:\n    text: h1\n"
 
-    expect(yaml_error(text)).to eq('Kind is not included in the list')
+    expect(yaml_error(text)).to eq('selector title has unknown key text')
+  end
+
+  def expectation_of(text)
+    selector = described_class.from_file(write_yaml(text)).selectors.first
+    [selector.min, selector.max, selector.pattern]
+  end
+
+  it 'loads a selector that sets no expectations' do
+    expect(expectation_of(sample_yaml)).to eq([nil, nil, nil])
+  end
+
+  it 'keeps a minimum of zero' do
+    text = "name: n\nselectors:\n  title:\n    css: h1\n    min: 0\n"
+
+    expect(expectation_of(text)).to eq([0, nil, nil])
+  end
+
+  it 'loads min, max, and pattern' do
+    text = "name: n\nselectors:\n  title:\n    css: h1\n    min: 1\n    max: 2\n    pattern: Ruby\n"
+
+    expect(expectation_of(text)).to eq([1, 2, 'Ruby'])
+  end
+
+  it 'rejects an unknown key beside a query' do
+    text = "name: n\nselectors:\n  toc:\n    css: \"#toc\"\n    maximum: 1\n"
+
+    expect(yaml_error(text)).to eq('selector toc has unknown key maximum')
+  end
+
+  it 'rejects a minimum that is not a whole number' do
+    text = "name: n\nselectors:\n  title:\n    css: h1\n    min: 1.5\n"
+
+    expect(yaml_error(text)).to eq('selector title min is not a whole number >= 0')
+  end
+
+  it 'rejects a negative minimum' do
+    text = "name: n\nselectors:\n  title:\n    css: h1\n    min: -1\n"
+
+    expect(yaml_error(text)).to eq('selector title min is not a whole number >= 0')
+  end
+
+  it 'rejects a maximum that is not a whole number' do
+    text = "name: n\nselectors:\n  title:\n    css: h1\n    max: 1.5\n"
+
+    expect(yaml_error(text)).to eq('selector title max is not a whole number >= 0')
+  end
+
+  it 'rejects a minimum greater than the maximum' do
+    text = "name: n\nselectors:\n  title:\n    css: h1\n    min: 4\n    max: 1\n"
+
+    expect(yaml_error(text)).to eq('selector title min is greater than max')
+  end
+
+  it 'rejects a pattern that is not a string' do
+    text = "name: n\nselectors:\n  title:\n    css: h1\n    pattern: 1\n"
+
+    expect(yaml_error(text)).to eq('selector title pattern is not a string')
+  end
+
+  it 'rejects a pattern that is not a valid regexp' do
+    text = "name: n\nselectors:\n  title:\n    css: h1\n    pattern: \"[\"\n"
+
+    expect(yaml_error(text)).to eq('selector title pattern is not a valid regex')
+  end
+
+  it 'rejects a pattern with unbalanced parentheses that would escape the anchors' do
+    text = "name: n\nselectors:\n  title:\n    css: h1\n    pattern: 'a)|(?:b'\n"
+
+    expect(yaml_error(text)).to eq('selector title pattern is not a valid regex')
   end
 
   def save_selector_set

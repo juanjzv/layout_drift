@@ -128,10 +128,55 @@ RSpec.describe LayoutDrift::Wayback::Evaluation do
     expect(endpoint_facts(tree)).to eq(expected_endpoints)
   end
 
+  def summary_counts(tree)
+    page = read_json(tree, 'summary.json').fetch('pages').first
+    [page['changed_count'], page['broken_comparison_count'], page['changed_comparison_count']]
+  end
+
+  def pattern_page_yaml
+    page_yaml.sub("css: h1\n", "css: h1\n    pattern: One\n")
+  end
+
+  def pattern_tree
+    tree = build_tree
+    File.write(File.join(tree[:pages], 'sample.yml'), pattern_page_yaml)
+    tree
+  end
+
+  it 'counts a content change as changed and not broken' do
+    tree = build_tree
+    run_eval(tree)
+
+    expect(summary_counts(tree)).to eq([0, 0, 1])
+  end
+
+  it 'appends the changed selector count to the csv row as changed_selector_count' do
+    tree = build_tree
+    run_eval(tree)
+    line = File.read(File.join(tree[:results], 'summary.csv')).lines.last.chomp
+
+    expect(line).to end_with('false,0,1')
+  end
+
+  it 'counts a failed pattern as broken' do
+    tree = pattern_tree
+    run_eval(tree)
+
+    expect(summary_counts(tree)).to eq([0, 1, 0])
+  end
+
+  it 'writes pattern detail on a failed expectation' do
+    tree = pattern_tree
+    run_eval(tree)
+    detail = read_json(tree, 'sample.json').fetch('comparisons').first.fetch('selectors').first['detail']
+
+    expect(detail).to eq('pattern "One" failed for 1 of 1 matches, found "Two"')
+  end
+
   def expected_endpoints
     [
       [%w[20260902000000 20260920000000]],
-      'page,baseline_timestamp,new_timestamp,verdict,page_changed,broken_count',
+      'page,baseline_timestamp,new_timestamp,verdict,page_changed,broken_count,changed_selector_count',
       %w[sample 20260902000000 20260920000000]
     ]
   end

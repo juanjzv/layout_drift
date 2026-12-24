@@ -1,0 +1,520 @@
+{
+  "page": "rubygems",
+  "url": "https://rubygems.org/",
+  "weeks_in_window": 15,
+  "captures_found": 14,
+  "captures_fetched": 14,
+  "gaps": [
+    "2026-W38"
+  ],
+  "excluded": [],
+  "comparisons": [
+    {
+      "baseline_timestamp": "20260901051416",
+      "new_timestamp": "20260907233119",
+      "verdict": "page changed, selectors still match",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "header_links",
+          "status": "ok",
+          "baseline_count": 25,
+          "new_count": 25
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 2,
+          "new_count": 2
+        },
+        {
+          "name": "footer",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, selectors still match\n\nheading                      ok               1 -> 1\nsearch                       ok               1 -> 1\nheader_links                 ok               25 -> 25\nsections                     ok               2 -> 2\nfooter                       ok               1 -> 1\n\ntags changed\n  button 8 -> 9\n  div 32 -> 33\n  link 56 -> 54\n  p 6 -> 7\n  span 13 -> 15\n  svg 27 -> 29\n  use 27 -> 29\nids added\n  flash_alert"
+    },
+    {
+      "baseline_timestamp": "20260907233119",
+      "new_timestamp": "20260921122915",
+      "verdict": "page changed, selectors still match",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "header_links",
+          "status": "ok",
+          "baseline_count": 25,
+          "new_count": 25
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 2,
+          "new_count": 2
+        },
+        {
+          "name": "footer",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, selectors still match\n\nheading                      ok               1 -> 1\nsearch                       ok               1 -> 1\nheader_links                 ok               25 -> 25\nsections                     ok               2 -> 2\nfooter                       ok               1 -> 1\n\ntags changed\n  button 9 -> 8\n  div 33 -> 32\n  p 7 -> 6\n  span 15 -> 13\n  svg 29 -> 27\n  use 29 -> 27\nids removed\n  flash_alert"
+    },
+    {
+      "baseline_timestamp": "20260921122915",
+      "new_timestamp": "20261001112033",
+      "verdict": "page changed, 2 selectors changed",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "header_links",
+          "status": "count_changed",
+          "baseline_count": 25,
+          "new_count": 23
+        },
+        {
+          "name": "sections",
+          "status": "content_changed",
+          "baseline_count": 2,
+          "new_count": 2
+        },
+        {
+          "name": "footer",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 2 selectors changed\n\nheading                      ok               1 -> 1\nsearch                       ok               1 -> 1\nheader_links                 count_changed    25 -> 23\nsections                     content_changed  2 -> 2\nfooter                       ok               1 -> 1\n\ntags changed\n  button 8 -> 5\n  div 32 -> 31\n  form 2 -> 1\n  input 2 -> 1\n  label 2 -> 1\n  li 6 -> 11\n  p 6 -> 8\n  section 2 -> 3\n  (4 more)\nids added\n  homepage_gem_query_suggestions\n  mobile-about-heading\nids removed\n  query\n  querylabel\n  search_submit\n  suggestion"
+    },
+    {
+      "baseline_timestamp": "20261001112033",
+      "new_timestamp": "20261006074456",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "header_links",
+          "status": "ok",
+          "baseline_count": 23,
+          "new_count": 23
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 2,
+          "new_count": 2
+        },
+        {
+          "name": "footer",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nheading                      ok               1 -> 1\nsearch                       ok               1 -> 1\nheader_links                 ok               23 -> 23\nsections                     ok               2 -> 2\nfooter                       ok               1 -> 1\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261006074456",
+      "new_timestamp": "20261012231339",
+      "verdict": "page changed, selectors still match",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "header_links",
+          "status": "ok",
+          "baseline_count": 23,
+          "new_count": 23
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 2,
+          "new_count": 2
+        },
+        {
+          "name": "footer",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, selectors still match\n\nheading                      ok               1 -> 1\nsearch                       ok               1 -> 1\nheader_links                 ok               23 -> 23\nsections                     ok               2 -> 2\nfooter                       ok               1 -> 1\n\ntags changed\n  button 5 -> 6\n  div 31 -> 32\n  p 8 -> 9\n  span 9 -> 11\n  svg 24 -> 26\n  use 24 -> 26\nids added\n  flash_alert"
+    },
+    {
+      "baseline_timestamp": "20261012231339",
+      "new_timestamp": "20261019134002",
+      "verdict": "page changed, 1 selector changed",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "header_links",
+          "status": "count_changed",
+          "baseline_count": 23,
+          "new_count": 25
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 2,
+          "new_count": 2
+        },
+        {
+          "name": "footer",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 1 selector changed\n\nheading                      ok               1 -> 1\nsearch                       ok               1 -> 1\nheader_links                 count_changed    23 -> 25\nsections                     ok               2 -> 2\nfooter                       ok               1 -> 1\n\ntags changed\n  a 45 -> 47\n  button 6 -> 5\n  link 54 -> 56\n  p 9 -> 8\n  span 11 -> 9\n  svg 26 -> 24\n  use 26 -> 24\nids removed\n  flash_alert"
+    },
+    {
+      "baseline_timestamp": "20261019134002",
+      "new_timestamp": "20261029075918",
+      "verdict": "page changed, 2 selectors changed",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "header_links",
+          "status": "count_changed",
+          "baseline_count": 25,
+          "new_count": 27
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 2,
+          "new_count": 2
+        },
+        {
+          "name": "footer",
+          "status": "content_changed",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 2 selectors changed\n\nheading                      ok               1 -> 1\nsearch                       ok               1 -> 1\nheader_links                 count_changed    25 -> 27\nsections                     ok               2 -> 2\nfooter                       content_changed  1 -> 1\n\ntags changed\n  a 47 -> 50\n  li 11 -> 13"
+    },
+    {
+      "baseline_timestamp": "20261029075918",
+      "new_timestamp": "20261104041710",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "header_links",
+          "status": "ok",
+          "baseline_count": 27,
+          "new_count": 27
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 2,
+          "new_count": 2
+        },
+        {
+          "name": "footer",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nheading                      ok               1 -> 1\nsearch                       ok               1 -> 1\nheader_links                 ok               27 -> 27\nsections                     ok               2 -> 2\nfooter                       ok               1 -> 1\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261104041710",
+      "new_timestamp": "20261109014230",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "header_links",
+          "status": "ok",
+          "baseline_count": 27,
+          "new_count": 27
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 2,
+          "new_count": 2
+        },
+        {
+          "name": "footer",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nheading                      ok               1 -> 1\nsearch                       ok               1 -> 1\nheader_links                 ok               27 -> 27\nsections                     ok               2 -> 2\nfooter                       ok               1 -> 1\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261109014230",
+      "new_timestamp": "20261116155918",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "header_links",
+          "status": "ok",
+          "baseline_count": 27,
+          "new_count": 27
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 2,
+          "new_count": 2
+        },
+        {
+          "name": "footer",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nheading                      ok               1 -> 1\nsearch                       ok               1 -> 1\nheader_links                 ok               27 -> 27\nsections                     ok               2 -> 2\nfooter                       ok               1 -> 1\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261116155918",
+      "new_timestamp": "20261123043116",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "header_links",
+          "status": "ok",
+          "baseline_count": 27,
+          "new_count": 27
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 2,
+          "new_count": 2
+        },
+        {
+          "name": "footer",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nheading                      ok               1 -> 1\nsearch                       ok               1 -> 1\nheader_links                 ok               27 -> 27\nsections                     ok               2 -> 2\nfooter                       ok               1 -> 1\n\nstructure identical"
+    },
+    {
+      "baseline_timestamp": "20261123043116",
+      "new_timestamp": "20261130112022",
+      "verdict": "page changed, 2 selectors changed",
+      "page_changed": true,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "header_links",
+          "status": "ok",
+          "baseline_count": 27,
+          "new_count": 27
+        },
+        {
+          "name": "sections",
+          "status": "count_changed",
+          "baseline_count": 2,
+          "new_count": 5
+        },
+        {
+          "name": "footer",
+          "status": "content_changed",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "page changed, 2 selectors changed\n\nheading                      ok               1 -> 1\nsearch                       ok               1 -> 1\nheader_links                 ok               27 -> 27\nsections                     count_changed    2 -> 5\nfooter                       content_changed  1 -> 1\n\ntags added\n  hr 2\ntags changed\n  a 50 -> 56\n  div 32 -> 43\n  h2 2 -> 5\n  p 8 -> 7\n  span 9 -> 10\n  svg 24 -> 29\n  use 24 -> 29"
+    },
+    {
+      "baseline_timestamp": "20261130112022",
+      "new_timestamp": "20261208194404",
+      "verdict": "layout unchanged",
+      "page_changed": false,
+      "selectors": [
+        {
+          "name": "heading",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "search",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        },
+        {
+          "name": "header_links",
+          "status": "ok",
+          "baseline_count": 27,
+          "new_count": 27
+        },
+        {
+          "name": "sections",
+          "status": "ok",
+          "baseline_count": 5,
+          "new_count": 5
+        },
+        {
+          "name": "footer",
+          "status": "ok",
+          "baseline_count": 1,
+          "new_count": 1
+        }
+      ],
+      "diff_summary": "layout unchanged\n\nheading                      ok               1 -> 1\nsearch                       ok               1 -> 1\nheader_links                 ok               27 -> 27\nsections                     ok               5 -> 5\nfooter                       ok               1 -> 1\n\nstructure identical"
+    }
+  ]
+}

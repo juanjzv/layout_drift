@@ -22,10 +22,27 @@ RSpec.describe LayoutDrift::CLI do
 
   def key_lines
     [
-      'page changed, 6 selectors broke',
+      'page changed, 1 selector broke, 5 selectors changed',
       'title                        ok               1 -> 1',
       'toc                          missing          1 -> 0'
     ]
+  end
+
+  def rules_report
+    args = %w[before.html after.html selectors_with_rules.yml].map { |name| File.join(fixture, name) }
+    stdout, stderr, status = run_cli('check', *args)
+    [status.exitstatus, stderr, stdout.lines.map(&:rstrip).values_at(0, 8)]
+  end
+
+  def sidebar_line
+    detail = 'pattern ".+" failed for 1 of 1 matches, found ""'
+    "sidebar                      unexpected       1 -> 1  #{detail}"
+  end
+
+  it 'prints the Wikipedia rules file and exits 1' do
+    verdict = 'page changed, 2 selectors broke, 4 selectors changed'
+
+    expect(rules_report).to eq([1, '', [verdict, sidebar_line]])
   end
 
   it 'prints the fixture report and exits 1 when a selector broke' do
@@ -75,6 +92,104 @@ RSpec.describe LayoutDrift::CLI do
             "usage: layout_drift collect PAGES_DIR\n"
 
     expect([status.exitstatus, stdout, stderr]).to eq([2, '', usage])
+  end
+
+  def check_yaml(body)
+    dir = Dir.mktmpdir
+    base = File.join(dir, 'a.html')
+    current = File.join(dir, 'b.html')
+    selectors = File.join(dir, 'selectors.yml')
+    File.write(base, '<h1>Ruby</h1>')
+    File.write(current, '<h1>Python</h1>')
+    File.write(selectors, body)
+    run_cli('check', base, current, selectors)
+  end
+
+  def yaml_status(body)
+    _stdout, stderr, status = check_yaml(body)
+    [status.exitstatus, stderr]
+  end
+
+  it 'exits 0 when selectors changed and none broke' do
+    stdout, stderr, status = check_yaml("name: n\nselectors:\n  title:\n    css: h1\n")
+
+    expect([status.exitstatus, stderr, stdout.lines.first&.rstrip]).to eq(
+      [0, '', 'layout unchanged, 1 selector changed']
+    )
+  end
+
+  it 'exits 1 when a selector is missing' do
+    stdout, _stderr, status = check_yaml("name: n\nselectors:\n  toc:\n    css: \"#toc\"\n")
+
+    expect([status.exitstatus, stdout.lines.first&.rstrip]).to eq([1, 'layout unchanged, 1 selector broke'])
+  end
+
+  it 'exits 2 when a selector has an unknown key' do
+    body = "name: n\nselectors:\n  toc:\n    css: h1\n    maximum: 1\n"
+
+    expect(yaml_status(body)).to eq([2, "selector toc has unknown key maximum\n"])
+  end
+
+  it 'exits 2 when a pattern is not a valid regexp' do
+    body = "name: n\nselectors:\n  title:\n    css: h1\n    pattern: \"[\"\n"
+
+    expect(yaml_status(body)).to eq([2, "selector title pattern is not a valid regex\n"])
+  end
+
+  it 'exits 2 when a pattern has unbalanced parentheses' do
+    body = "name: n\nselectors:\n  title:\n    css: h1\n    pattern: 'a)|(?:b'\n"
+
+    expect(yaml_status(body)).to eq([2, "selector title pattern is not a valid regex\n"])
+  end
+
+  it 'exits 2 when min is greater than max' do
+    body = "name: n\nselectors:\n  title:\n    css: h1\n    min: 4\n    max: 1\n"
+
+    expect(yaml_status(body)).to eq([2, "selector title min is greater than max\n"])
+  end
+
+  it 'exits 2 when min is not a whole number' do
+    body = "name: n\nselectors:\n  title:\n    css: h1\n    min: 1.5\n"
+
+    expect(yaml_status(body)).to eq([2, "selector title min is not a whole number >= 0\n"])
+  end
+
+  it 'exits 2 when min is negative' do
+    body = "name: n\nselectors:\n  title:\n    css: h1\n    min: -1\n"
+
+    expect(yaml_status(body)).to eq([2, "selector title min is not a whole number >= 0\n"])
+  end
+
+  def slow_pattern_check
+    dir = Dir.mktmpdir
+    html = File.join(dir, 'slow.html')
+    selectors = File.join(dir, 'selectors.yml')
+    File.write(html, "<p>#{'a' * 50_000}x</p>")
+    File.write(selectors, "name: n\nselectors:\n  body:\n    css: p\n    pattern: '^a*b?a*()\\1$'\n")
+    run_cli('check', html, html, selectors)
+  end
+
+  it 'exits 2 when a pattern match times out' do
+    _stdout, stderr, status = slow_pattern_check
+
+    expect([status.exitstatus, stderr]).to eq([2, "selector body pattern timed out\n"])
+  end
+
+  it 'exits 2 when a pattern is not a string' do
+    body = "name: n\nselectors:\n  title:\n    css: h1\n    pattern: 1\n"
+
+    expect(yaml_status(body)).to eq([2, "selector title pattern is not a string\n"])
+  end
+
+  def detail_line
+    detail = 'pattern "Ruby" failed for 1 of 1 matches, found "Python"'
+    "title                        unexpected       1 -> 1  #{detail}"
+  end
+
+  it 'prints expectation detail after the counts' do
+    stdout, _stderr, status = check_yaml("name: n\nselectors:\n  title:\n    css: h1\n    pattern: Ruby\n")
+
+    expect([status.exitstatus, stdout.lines[2]&.rstrip]).to eq([1, detail_line])
   end
 
   it 'exits 2 with a message, without crashing, when an XPath selector returns a string' do
